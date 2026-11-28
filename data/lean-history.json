@@ -1929,6 +1929,25 @@
    "toolchain": "leanprover/lean4:v4.32.0",
    "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-11-28T16:18:38Z",
+   "commit": "e19120259ddec972c5c5fa451cf6ea3a9f4a4d79",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9182,
+   "declarations": {
+    "theorems": 2426,
+    "definitions": 354,
+    "types": 16,
+    "axioms": 0
+   },
+   "build_seconds": 1854,
+   "lean_files": 679,
+   "lean_lines": 156768,
+   "toolchain": "leanprover/lean4:v4.32.0",
+   "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+   "axiom_count": 0
   }
  ],
  "nitromannitol/FPP-variance": [
@@ -1944,6 +1963,20 @@
    "lean_lines": null,
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
    "mathlib": null,
+   "axiom_count": null
+  },
+  {
+   "checked_at": "2026-11-28T16:18:38Z",
+   "commit": "f0295f5697b9e7237d2f3de57ee19c58b94adc26",
+   "status": "sorry",
+   "sorries": 20,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 755,
+   "lean_files": 990,
+   "lean_lines": 147533,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
    "axiom_count": null
   }
  ],
@@ -1961,6 +1994,25 @@
     "axioms": 0
    },
    "build_seconds": 967,
+   "lean_files": 625,
+   "lean_lines": 94886,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-11-28T16:18:38Z",
+   "commit": "77358b4b3763481b96a76b520cc4e9e29743a2f8",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 5954,
+   "declarations": {
+    "theorems": 3209,
+    "definitions": 455,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 982,
    "lean_files": 625,
    "lean_lines": 94886,
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
