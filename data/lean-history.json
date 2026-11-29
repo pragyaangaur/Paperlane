@@ -1093,6 +1093,25 @@
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-11-29T16:42:27Z",
+   "commit": "a3a51a9a224d344aa31d9b111d31490921931661",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9718,
+   "declarations": {
+    "theorems": 5450,
+    "definitions": 1397,
+    "types": 56,
+    "axioms": 0
+   },
+   "build_seconds": 681,
+   "lean_files": 3502,
+   "lean_lines": 349468,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
   }
  ],
  "david44hello/paper_smale-mean-value-constant-equals-4": [

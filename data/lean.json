@@ -812,11 +812,11 @@
  "chenle02/stratonovich-ham-second-moment-lean": {
   "repo": "chenle02/stratonovich-ham-second-moment-lean",
   "path": "",
-  "commit": "06bda0f397275b8592f0190a398fd0b2f12c7cdc",
+  "commit": "a3a51a9a224d344aa31d9b111d31490921931661",
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 749,
+  "seconds": 768,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -837,10 +837,10 @@
   },
   "lean_files": 3502,
   "lean_lines": 349468,
-  "build_seconds": 644,
+  "build_seconds": 681,
   "challenge_sorries": 0,
-  "checked_at": "2026-11-24T20:48:26Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/45471734784"
+  "checked_at": "2026-11-29T16:42:27Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46284019931"
  },
  "david44hello/paper_smale-mean-value-constant-equals-4": {
   "repo": "david44hello/paper_smale-mean-value-constant-equals-4",
