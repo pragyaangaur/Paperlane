@@ -419,3 +419,24 @@ def test_challenge_module_is_read_from_comparator():
     assert lc.challenge_module(proj) == ("Challenge", ["a"])
     (proj / "comparator.json").write_text(_json.dumps({"challenge_module": "../evil"}))
     assert lc.challenge_module(proj) == (None, [])
+
+
+def test_statement_files_without_comparator_are_set_aside():
+    import tempfile
+    from pathlib import Path as _P
+    from paperlane import leancheck as lc
+    proj = _P(tempfile.mkdtemp())
+    (proj / "Kaplansky").mkdir()
+    (proj / "Kaplansky" / "Challenge.lean").write_text(
+        "theorem a : True := by sorry\n@[simp] theorem b : True := by sorry\nlemma c : True := by sorry\n")
+    (proj / "Main.lean").write_text("theorem gap : True := by sorry\n")
+    log = ("warning: Kaplansky/Challenge.lean:1:8: declaration uses `sorry`\n"
+           "warning: Kaplansky/Challenge.lean:2:8: declaration uses `sorry`\n"
+           "warning: Kaplansky/Challenge.lean:3:6: declaration uses `sorry`\n"
+           "warning: Main.lean:1:8: declaration uses `sorry`\n")
+    assert lc.challenge_sorries(proj, log) == 3
+    # A statements file with more sorries than theorem statements hides nothing.
+    log += "warning: Kaplansky/Challenge.lean:9:8: declaration uses `sorry`\n"
+    assert lc.challenge_sorries(proj, log) == 0
+    assert "Kaplansky/Challenge.lean" in lc.statement_files(proj)
+    assert "Main.lean" not in lc.statement_files(proj)

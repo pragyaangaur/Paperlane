@@ -36,19 +36,56 @@ def challenge_module(proj):
     return mod, names
 
 
-def challenge_sorries(proj, text):
-    """Sorry warnings from a Palomar challenge file, which states theorems with sorry on purpose.
+# Files that conventionally hold statements only, with sorry on purpose, as in Palomar's challenge
+# format. The solution lives in other modules, so these sorries are not gaps in the proofs.
+STATEMENT_NAMES = {"challenge", "statement", "statements", "challengestatement", "challengestatements"}
+THEOREM_RE = re.compile(r"^\s*(?:@\[[^\]]*\]\s*)?(?:private\s+|protected\s+)?(?:theorem|lemma)\s", re.M)
 
-    comparator.json names the challenge module, and the solution module proves each statement.
-    They are set aside only when the file has no more of them than comparator.json lists theorems,
-    so a project cannot hide real gaps by naming its main file the challenge.
+
+def statement_files(proj):
+    """Project-relative paths of statements-only files: the Palomar challenge module from
+    comparator.json, and any file named Challenge or Statement(s).lean.
+
+    Returns {path: allowed sorry count}, where the count is the number of theorem statements
+    the file has (comparator.json's theorem_names for the Palomar module).
     """
+    proj = Path(proj)
+    found = {}
     mod, names = challenge_module(proj)
-    if not mod:
-        return 0
-    want = mod.replace(".", "/") + ".lean"
-    n = sum(1 for f in SORRY_AT_RE.findall(text) if re.sub(r"^(\./)+", "", f) == want)
-    return n if n <= len(names) else 0
+    if mod:
+        found[mod.replace(".", "/") + ".lean"] = len(names)
+    try:
+        for f in proj.rglob("*.lean"):
+            rel = f.relative_to(proj)
+            if f.stem.lower() not in STATEMENT_NAMES or any(part.startswith(".") or part in ("lake-packages", "build") for part in rel.parts):
+                continue
+            key = rel.as_posix()
+            if key not in found:
+                found[key] = len(THEOREM_RE.findall(f.read_text(errors="replace")))
+    except OSError:
+        pass
+    return found
+
+
+def challenge_sorries(proj, text):
+    """Sorry warnings from statements-only files, which state theorems with sorry on purpose.
+
+    They are set aside only when a file has no more of them than it has theorem statements
+    (or than comparator.json lists theorems), so a project cannot hide real gaps by naming
+    its main file Challenge.
+    """
+    total = 0
+    counts = {}
+    for f in SORRY_AT_RE.findall(text):
+        f = re.sub(r"^(\./)+", "", f)
+        counts[f] = counts.get(f, 0) + 1
+    for path, allowed in statement_files(proj).items():
+        n = counts.get(path, 0)
+        if n <= allowed:
+            total += n
+    return total
+
+
 # A repository that was checked once is checked again only when a new version of a paper links it.
 RECHECK_AFTER = timedelta(days=7)
 MAX_PER_RUN = 20
@@ -233,9 +270,9 @@ def mathlib_rev(manifest):
 def check_axioms(proj, log):
     """Runs the axiom script inside the built project. Returns (theorems, axioms, note)."""
     # A Palomar challenge restates the solution's theorems under the same names, so importing
-    # both would clash. Its statements are sorry by design, so it is left out of the check.
-    skip, _ = challenge_module(proj)
-    mods = [m for m in project_modules(proj) if m != skip]
+    # both would clash. Statements-only files are sorry by design, so they are left out of the check.
+    skip = {p[:-5].replace("/", ".") for p in statement_files(proj)}
+    mods = [m for m in project_modules(proj) if m not in skip]
     if not mods:
         return None, None, "no compiled modules were found"
     script = proj / ".paperlane_axioms.lean"
