@@ -971,6 +971,20 @@
    "toolchain": "leanprover/lean4:v4.15.0",
    "mathlib": null,
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-11-29T15:49:00Z",
+   "commit": "e71cb15e6931e7935e7a62c38d9423eda2b64f4c",
+   "status": "fails",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": 1,
+   "lean_lines": 258,
+   "toolchain": "leanprover/lean4:v4.15.0",
+   "mathlib": null,
+   "axiom_count": null
   }
  ],
  "bishara74/lowhalf-mul3": [
