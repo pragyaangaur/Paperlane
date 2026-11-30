@@ -5,6 +5,12 @@
   "name": "BSD 3-Clause \"New\" or \"Revised\" License",
   "url": "https://github.com/ANRGUSC/TINA/blob/main/LICENSE"
  },
+ "Apsiape/domain-nonembedding": {
+  "checked_at": "2026-11-30T21:12:17Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/Apsiape/domain-nonembedding/blob/main/LICENSE-MIT.txt"
+ },
  "Apsiape/kaplansky-conjectures-hyperbolic-groups": {
   "checked_at": "2026-11-19T15:39:22Z",
   "spdx": "other",
@@ -34,6 +40,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/BitMiracle-AI/detailed-balance-gac/blob/main/LICENSE"
+ },
+ "Bronxproject/lattice-trapezoids-prime-gaps": {
+  "checked_at": "2026-11-30T21:12:18Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/Bronxproject/lattice-trapezoids-prime-gaps/blob/main/LICENSE"
  },
  "DrZhouKarl/SharpContractionCutJohnEllipsoid": {
   "checked_at": "2026-11-24T09:51:45Z",
@@ -82,6 +94,18 @@
   "spdx": "MIT",
   "name": "MIT License",
   "url": "https://github.com/JaTaSn/exterior-convex/blob/main/LICENSE"
+ },
+ "JaTaSn/young-lattice-multichains": {
+  "checked_at": "2026-11-30T21:12:18Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/JaTaSn/young-lattice-multichains/blob/main/LICENSE"
+ },
+ "KhaiHoanMath/arithmetic-of-jacobi-polynomials": {
+  "checked_at": "2026-11-30T21:12:19Z",
+  "spdx": null,
+  "name": null,
+  "url": null
  },
  "LeGenAI/llm_guided_EAQECC_search": {
   "checked_at": "2026-11-19T15:39:44Z",
@@ -175,6 +199,24 @@
  },
  "aguevara22/gluon-knot-lean": {
   "checked_at": "2026-11-19T15:39:58Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "akuncu/MaxCoeff": {
+  "checked_at": "2026-11-30T21:12:19Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "alex-reysa/gauss-group-function-lean": {
+  "checked_at": "2026-11-30T21:12:19Z",
+  "spdx": "other",
+  "name": "a licence GitHub could not identify",
+  "url": "https://github.com/alex-reysa/gauss-group-function-lean/blob/main/LICENSE"
+ },
+ "alexlegeartis/RudinConjecture": {
+  "checked_at": "2026-11-30T21:12:20Z",
   "spdx": null,
   "name": null,
   "url": null
@@ -346,6 +388,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/magbenji/discrete-modified-gradient-lean/blob/main/LICENSE"
+ },
+ "maximilian-janisch/berry-esseen-dependency-graphs": {
+  "checked_at": "2026-11-30T21:12:20Z",
+  "spdx": null,
+  "name": null,
+  "url": null
  },
  "mcoiculescu/NonUniqueEuler": {
   "checked_at": "2026-11-19T15:40:58Z",
@@ -545,11 +593,23 @@
   "name": "MIT License",
   "url": "https://github.com/whyihaveyou/ising3d-critical-interval/blob/main/LICENSE"
  },
+ "whyihaveyou/rp-rotation-lean": {
+  "checked_at": "2026-11-30T21:12:20Z",
+  "spdx": "CC-BY-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://github.com/whyihaveyou/rp-rotation-lean/blob/main/LICENSE"
+ },
  "willmfeldman/bernoulli-perron-variational": {
   "checked_at": "2026-11-19T15:42:04Z",
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/willmfeldman/bernoulli-perron-variational/blob/main/LICENSE"
+ },
+ "xarryzero/kinetic-rate-resolution": {
+  "checked_at": "2026-11-30T21:12:21Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/xarryzero/kinetic-rate-resolution/blob/main/LICENSE"
  },
  "xyzw/pf_ucp": {
   "checked_at": "2026-11-19T15:42:06Z",
