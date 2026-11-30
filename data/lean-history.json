@@ -57,6 +57,22 @@
    "axiom_count": null
   }
  ],
+ "Apsiape/domain-nonembedding": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "ce1b3932d5bd7de0d0708cbb66a30e2a9c1faf28",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 55,
+   "lean_files": 1,
+   "lean_lines": 16,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": null,
+   "axiom_count": null
+  }
+ ],
  "Apsiape/kaplansky-conjectures-hyperbolic-groups": [
   {
    "checked_at": "2026-11-04T05:54:36Z",
@@ -209,6 +225,25 @@
    "toolchain": "leanprover/lean4:v4.34.0-rc2",
    "mathlib": null,
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "6884ed06c32788e0e27f48ccf4eb9a63616d7ecb",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1410,
+   "declarations": {
+    "theorems": 1016,
+    "definitions": 88,
+    "types": 7,
+    "axioms": 0
+   },
+   "build_seconds": 807,
+   "lean_files": 231,
+   "lean_lines": 30081,
+   "toolchain": "leanprover/lean4:v4.34.0-rc2",
+   "mathlib": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+   "axiom_count": 0
   }
  ],
  "BitMiracle-AI/detailed-balance-gac": [
@@ -225,6 +260,27 @@
    "toolchain": "leanprover/lean4:v4.34.1",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "Bronxproject/lattice-trapezoids-prime-gaps": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "1c2f7e5b09bc5ce7fd99f90553bd86217fc47f96",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 19,
+   "declarations": {
+    "theorems": 14,
+    "definitions": 5,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 8,
+   "lean_files": 5,
+   "lean_lines": 1144,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
   }
  ],
  "DrZhouKarl/SharpContractionCutJohnEllipsoid": [
@@ -462,6 +518,43 @@
    "toolchain": "leanprover/lean4:v4.34.0-rc2",
    "mathlib": "3a8a89422e16d67b7ae57698f6d96e389e4d4202",
    "axiom_count": 0
+  }
+ ],
+ "JaTaSn/young-lattice-multichains": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "5848e94d47e909c2b7eb3c55d5df9dd296af1d0e",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 446,
+   "declarations": {
+    "theorems": 174,
+    "definitions": 61,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 46,
+   "lean_files": 20,
+   "lean_lines": 3658,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
+  }
+ ],
+ "KhaiHoanMath/arithmetic-of-jacobi-polynomials": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "4dcebb408099c46e16258b0129e8d108299f3a93",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 357,
+   "lean_lines": 102021,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": null
   }
  ],
  "LeGenAI/llm_guided_EAQECC_search": [
@@ -839,6 +932,69 @@
    "axiom_count": null
   }
  ],
+ "akuncu/MaxCoeff": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "a7cce4764e2eea3d5055534ccaa362e66c5764d1",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 24,
+   "declarations": {
+    "theorems": 18,
+    "definitions": 8,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 241,
+   "lean_files": 15,
+   "lean_lines": 9501,
+   "toolchain": "leanprover/lean4:v4.15.0",
+   "mathlib": "9837ca9d65d9de6fad1ef4381750ca688774e608",
+   "axiom_count": 1
+  }
+ ],
+ "alex-reysa/gauss-group-function-lean": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "e1f1b6a6fc523836e624c8ee680528e3b7b60296",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 880,
+   "declarations": {
+    "theorems": 219,
+    "definitions": 55,
+    "types": 2,
+    "axioms": 0
+   },
+   "build_seconds": 109,
+   "lean_files": 10,
+   "lean_lines": 9645,
+   "toolchain": "leanprover/lean4:v4.20.0",
+   "mathlib": "c211948581bde9846a99e32d97a03f0d5307c31e",
+   "axiom_count": 0
+  }
+ ],
+ "alexlegeartis/RudinConjecture": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "cf80b3fe137d004675a69ae360ed6f1a9cf80534",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 370,
+   "declarations": {
+    "theorems": 180,
+    "definitions": 69,
+    "types": 2,
+    "axioms": 0
+   },
+   "build_seconds": 26,
+   "lean_files": 26,
+   "lean_lines": 3230,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+   "axiom_count": 0
+  }
+ ],
  "anastasiosfragkosmath/Pointwise-Ergodic-Theorems-Along-floor-p-c-Palomar-Submission": [
   {
    "checked_at": "2026-11-10T15:47:17Z",
@@ -1107,6 +1263,25 @@
     "axioms": 0
    },
    "build_seconds": 681,
+   "lean_files": 3502,
+   "lean_lines": 349468,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "8775ef61abe48fb3a29248cc991362e16cba80fb",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9718,
+   "declarations": {
+    "theorems": 5450,
+    "definitions": 1397,
+    "types": 56,
+    "axioms": 0
+   },
+   "build_seconds": 656,
    "lean_files": 3502,
    "lean_lines": 349468,
    "toolchain": "leanprover/lean4:v4.35.0",
@@ -1685,6 +1860,27 @@
    "axiom_count": 0
   }
  ],
+ "maximilian-janisch/berry-esseen-dependency-graphs": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "8a2c9e9a4eee068413f0a5fdfbf8e16172870c8a",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 216,
+   "declarations": {
+    "theorems": 115,
+    "definitions": 38,
+    "types": 2,
+    "axioms": 0
+   },
+   "build_seconds": 63,
+   "lean_files": 20,
+   "lean_lines": 2253,
+   "toolchain": "leanprover/lean4:v4.24.0",
+   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+   "axiom_count": 0
+  }
+ ],
  "mcoiculescu/NonUniqueEuler": [
   {
    "checked_at": "2026-10-27T11:34:52Z",
@@ -2000,6 +2196,25 @@
    "toolchain": "leanprover/lean4:v4.32.0",
    "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "0dfebbaa5680bbae706c4df674b54a38f7b5bdf2",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9157,
+   "declarations": {
+    "theorems": 2426,
+    "definitions": 295,
+    "types": 16,
+    "axioms": 0
+   },
+   "build_seconds": 1588,
+   "lean_files": 679,
+   "lean_lines": 156780,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
   }
  ],
  "nitromannitol/FPP-variance": [
@@ -2030,6 +2245,25 @@
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "6ddaf009554a73948ca42a71685af8fac44bca8c",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9381,
+   "declarations": {
+    "theorems": 5267,
+    "definitions": 1179,
+    "types": 46,
+    "axioms": 0
+   },
+   "build_seconds": 1103,
+   "lean_files": 997,
+   "lean_lines": 148846,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
   }
  ],
  "nitromannitol/critical-long-range-conductance": [
@@ -2067,6 +2301,25 @@
    "build_seconds": 982,
    "lean_files": 625,
    "lean_lines": 94886,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "1038857454811a0a2b5dac967f93a820f975ec5c",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 5967,
+   "declarations": {
+    "theorems": 3215,
+    "definitions": 455,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 956,
+   "lean_files": 626,
+   "lean_lines": 95160,
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
    "axiom_count": 0
@@ -2679,6 +2932,27 @@
    "axiom_count": null
   }
  ],
+ "whyihaveyou/rp-rotation-lean": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "371626b2359e5b23be0e87f1473fa389364db8a7",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 4642,
+   "declarations": {
+    "theorems": 1425,
+    "definitions": 653,
+    "types": 25,
+    "axioms": 0
+   },
+   "build_seconds": 301,
+   "lean_files": 189,
+   "lean_lines": 42617,
+   "toolchain": "leanprover/lean4:v4.34.0-rc2",
+   "mathlib": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+   "axiom_count": 0
+  }
+ ],
  "willmfeldman/bernoulli-perron-variational": [
   {
    "checked_at": "2026-10-27T10:51:24Z",
@@ -2693,6 +2967,27 @@
    "toolchain": "leanprover/lean4:v4.35.0-rc3",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "xarryzero/kinetic-rate-resolution": [
+  {
+   "checked_at": "2026-11-30T21:12:15Z",
+   "commit": "342b47fb0fad212eb24aec4d2fa40d35477c7e08",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 627,
+   "declarations": {
+    "theorems": 357,
+    "definitions": 147,
+    "types": 3,
+    "axioms": 0
+   },
+   "build_seconds": 193,
+   "lean_files": 29,
+   "lean_lines": 9227,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": 0
   }
  ],
  "xyzw/pf_ucp": [
