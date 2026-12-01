@@ -620,6 +620,27 @@
    "axiom_count": 0
   }
  ],
+ "LeGenAI/nmds-four-designs": [
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "36eca7902806f5b664955809baa852271992f35d",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1906,
+   "declarations": {
+    "theorems": 688,
+    "definitions": 126,
+    "types": 1,
+    "axioms": 6
+   },
+   "build_seconds": 297,
+   "lean_files": 46,
+   "lean_lines": 15301,
+   "toolchain": "leanprover/lean4:v4.29.0-rc6",
+   "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
+   "axiom_count": 6
+  }
+ ],
  "LexiaoLai/Nonsmooth-BFGS-Nonstationary": [
   {
    "checked_at": "2026-11-05T07:06:21Z",
@@ -1438,6 +1459,27 @@
    "axiom_count": 0
   }
  ],
+ "ehariri/optimal-matrix-completion": [
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "e8cf555b70926ac27ba4fda9a83442ac85005eb7",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 435,
+   "declarations": {
+    "theorems": 92,
+    "definitions": 83,
+    "types": 2,
+    "axioms": 0
+   },
+   "build_seconds": 221,
+   "lean_files": 63,
+   "lean_lines": 4415,
+   "toolchain": "leanprover/lean4:v4.24.0",
+   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+   "axiom_count": 0
+  }
+ ],
  "ewaingwynne/complex-sle": [
   {
    "checked_at": "2026-11-05T07:06:21Z",
@@ -1500,6 +1542,27 @@
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "haroldosfilho/HammingUDG": [
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "10d366bd634746f171b52848dcc120b3027976a4",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 384,
+   "declarations": {
+    "theorems": 179,
+    "definitions": 63,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 67,
+   "lean_files": 6,
+   "lean_lines": 2579,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
   }
  ],
  "haruhisa-enomoto/third-brauer-thrall-conjecture": [
@@ -1583,6 +1646,27 @@
    "toolchain": "leanprover/lean4:v4.33.0-rc1",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "janhubicka/lean-BANANA": [
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "0cdbf99cbc208e9f8a50ed46af255540993f91e4",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 5136,
+   "declarations": {
+    "theorems": 2102,
+    "definitions": 1014,
+    "types": 84,
+    "axioms": 0
+   },
+   "build_seconds": 439,
+   "lean_files": 903,
+   "lean_lines": 72404,
+   "toolchain": "leanprover/lean4:v4.35.0-rc3",
+   "mathlib": "5bd58ac291422a21f412ae354c91e7d172255a2c",
+   "axiom_count": 0
   }
  ],
  "jfairfaxball-348/Inverse-Greedy": [
@@ -1804,6 +1888,27 @@
    "axiom_count": null
   }
  ],
+ "leonardo-rastelli/N2LagrangianGaugeTheoriesClassification": [
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "3d638de1772cea16c6c4a9e111aa32e2c72282bf",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 16143,
+   "declarations": {
+    "theorems": 3487,
+    "definitions": 1244,
+    "types": 71,
+    "axioms": 0
+   },
+   "build_seconds": 1240,
+   "lean_files": 872,
+   "lean_lines": 149503,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": null,
+   "axiom_count": 0
+  }
+ ],
  "lukasniebel/fast_dynamo_lean": [
   {
    "checked_at": "2026-11-17T11:58:57Z",
@@ -1981,6 +2086,27 @@
    "lean_lines": 14645,
    "toolchain": "leanprover/lean4:v4.28.0",
    "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+   "axiom_count": 0
+  }
+ ],
+ "morley988/warings-problem": [
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "e38e63f9c312ca8189fef6e3f1f01899a9df18a4",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 62509,
+   "declarations": {
+    "theorems": 25158,
+    "definitions": 2201,
+    "types": 39,
+    "axioms": 0
+   },
+   "build_seconds": 3682,
+   "lean_files": 2675,
+   "lean_lines": 657387,
+   "toolchain": "leanprover/lean4:v4.24.0",
+   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
    "axiom_count": 0
   }
  ],
@@ -2339,6 +2465,27 @@
    "axiom_count": 0
   }
  ],
+ "nitromannitol/stationary-harmonic-lean": [
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "53b71e912866af9b2fc0f2f540bcfd9106dc5494",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 8060,
+   "declarations": {
+    "theorems": 3873,
+    "definitions": 915,
+    "types": 32,
+    "axioms": 0
+   },
+   "build_seconds": 739,
+   "lean_files": 159,
+   "lean_lines": 75432,
+   "toolchain": "leanprover/lean4:v4.32.0",
+   "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+   "axiom_count": 0
+  }
+ ],
  "oasisss6666/pure-semisimplicity-lean": [
   {
    "checked_at": "2026-10-30T13:51:27Z",
@@ -2472,6 +2619,25 @@
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "5753f1dae48276a630db6d70a0ec6ec6280cd6fc",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 990,
+   "declarations": {
+    "theorems": 185,
+    "definitions": 62,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 78,
+   "lean_files": 24,
+   "lean_lines": 3395,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
   }
  ],
  "pxwu24/additivity-of-classical-communication": [
@@ -2504,6 +2670,27 @@
    "toolchain": "leanprover/lean4:v4.32.1",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "rewere143-cell/fgst-strong-clique": [
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "c1b0f89f93869df5075e2cb8643bae42601803a1",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 971,
+   "declarations": {
+    "theorems": 244,
+    "definitions": 203,
+    "types": 15,
+    "axioms": 0
+   },
+   "build_seconds": 10,
+   "lean_files": 29,
+   "lean_lines": 7222,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": null,
+   "axiom_count": 0
   }
  ],
  "ritsumei-aoi/osp-odd-deformations": [
@@ -3054,6 +3241,27 @@
    "lean_lines": 47359,
    "toolchain": "leanprover/lean4:v4.36.0",
    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  }
+ ],
+ "yjwang00/SteinTomasCircle": [
+  {
+   "checked_at": "2026-12-01T12:22:49Z",
+   "commit": "12acd609393af20280099a088e3b185a3d040720",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 934,
+   "declarations": {
+    "theorems": 447,
+    "definitions": 122,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 179,
+   "lean_files": 41,
+   "lean_lines": 10135,
+   "toolchain": "leanprover/lean4:v4.37.0-rc1",
+   "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
    "axiom_count": 0
   }
  ],
