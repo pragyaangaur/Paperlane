@@ -113,6 +113,12 @@
   "name": "MIT License",
   "url": "https://github.com/LeGenAI/llm_guided_EAQECC_search/blob/main/LICENSE"
  },
+ "LeGenAI/nmds-four-designs": {
+  "checked_at": "2026-12-01T12:22:51Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/LeGenAI/nmds-four-designs/blob/main/LICENSE"
+ },
  "LexiaoLai/Nonsmooth-BFGS-Nonstationary": {
   "checked_at": "2026-11-19T15:39:45Z",
   "spdx": "MIT",
@@ -293,6 +299,12 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/drjanosch42/rational_quivers/blob/main/LICENSE"
  },
+ "ehariri/optimal-matrix-completion": {
+  "checked_at": "2026-12-01T12:22:51Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
  "ewaingwynne/complex-sle": {
   "checked_at": "2026-11-19T15:40:29Z",
   "spdx": null,
@@ -317,6 +329,12 @@
   "name": null,
   "url": null
  },
+ "haroldosfilho/HammingUDG": {
+  "checked_at": "2026-12-01T12:22:51Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/haroldosfilho/HammingUDG/blob/main/LICENSE"
+ },
  "haruhisa-enomoto/third-brauer-thrall-conjecture": {
   "checked_at": "2026-11-19T15:40:38Z",
   "spdx": "Apache-2.0",
@@ -340,6 +358,12 @@
   "spdx": null,
   "name": null,
   "url": null
+ },
+ "janhubicka/lean-BANANA": {
+  "checked_at": "2026-12-01T12:22:52Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/janhubicka/lean-BANANA/blob/main/LICENSE"
  },
  "jfairfaxball-348/Inverse-Greedy": {
   "checked_at": "2026-11-23T09:22:24Z",
@@ -377,6 +401,12 @@
   "name": null,
   "url": null
  },
+ "leonardo-rastelli/N2LagrangianGaugeTheoriesClassification": {
+  "checked_at": "2026-12-01T12:22:52Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/leonardo-rastelli/N2LagrangianGaugeTheoriesClassification/blob/main/LICENSE"
+ },
  "lukasniebel/fast_dynamo_lean": {
   "checked_at": "2026-11-19T15:40:52Z",
   "spdx": "Apache-2.0",
@@ -406,6 +436,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/mjarret/products-of-unitaries-lean/blob/main/LICENSE"
+ },
+ "morley988/warings-problem": {
+  "checked_at": "2026-12-01T12:22:52Z",
+  "spdx": "other",
+  "name": "a licence GitHub could not identify",
+  "url": "https://github.com/morley988/warings-problem/blob/main/LICENSE"
  },
  "mtoenisk/hereditary-atomicity-and-accp": {
   "checked_at": "2026-11-25T06:17:59Z",
@@ -467,6 +503,12 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/nitromannitol/critical-long-range-conductance/blob/main/LICENSE"
  },
+ "nitromannitol/stationary-harmonic-lean": {
+  "checked_at": "2026-12-01T12:22:53Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/nitromannitol/stationary-harmonic-lean/blob/main/LICENSE"
+ },
  "oasisss6666/pure-semisimplicity-lean": {
   "checked_at": "2026-11-19T15:41:34Z",
   "spdx": null,
@@ -499,6 +541,12 @@
  },
  "qiangwu2/approximate-counting-spin-glasses": {
   "checked_at": "2026-11-19T15:41:40Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "rewere143-cell/fgst-strong-clique": {
+  "checked_at": "2026-12-01T12:22:53Z",
   "spdx": null,
   "name": null,
   "url": null
@@ -625,6 +673,12 @@
  },
  "xyzw/tsga_sdft": {
   "checked_at": "2026-11-26T09:15:24Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "yjwang00/SteinTomasCircle": {
+  "checked_at": "2026-12-01T12:22:53Z",
   "spdx": null,
   "name": null,
   "url": null
