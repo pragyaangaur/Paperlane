@@ -1082,11 +1082,11 @@
  "chenle02/stratonovich-ham-second-moment-lean": {
   "repo": "chenle02/stratonovich-ham-second-moment-lean",
   "path": "",
-  "commit": "8775ef61abe48fb3a29248cc991362e16cba80fb",
+  "commit": "f7d8a93708735b9dcd3a9814750e821668abfb9f",
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 749,
+  "seconds": 781,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -1107,10 +1107,10 @@
   },
   "lean_files": 3502,
   "lean_lines": 349468,
-  "build_seconds": 656,
+  "build_seconds": 698,
   "challenge_sorries": 0,
-  "checked_at": "2026-11-30T21:12:15Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46497091071"
+  "checked_at": "2026-12-02T03:48:41Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46801246601"
  },
  "david44hello/paper_smale-mean-value-constant-equals-4": {
   "repo": "david44hello/paper_smale-mean-value-constant-equals-4",
@@ -1996,11 +1996,11 @@
  "nitromannitol/Centrally-Excited-Random-Walk": {
   "repo": "nitromannitol/Centrally-Excited-Random-Walk",
   "path": "",
-  "commit": "0dfebbaa5680bbae706c4df674b54a38f7b5bdf2",
+  "commit": "a8009cf5cf2c0b6e05873fcd3a0e9a8ccf0160e1",
   "toolchain": "leanprover/lean4:v4.35.0-rc2",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1690,
+  "seconds": 1723,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -2021,19 +2021,19 @@
   },
   "lean_files": 679,
   "lean_lines": 156780,
-  "build_seconds": 1588,
+  "build_seconds": 1635,
   "challenge_sorries": 0,
-  "checked_at": "2026-11-30T21:12:15Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46497091071"
+  "checked_at": "2026-12-02T03:48:41Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46801246601"
  },
  "nitromannitol/FPP-variance": {
   "repo": "nitromannitol/FPP-variance",
   "path": "",
-  "commit": "6ddaf009554a73948ca42a71685af8fac44bca8c",
+  "commit": "8744d7136e352ef0f0529c560566e126cf47cdeb",
   "toolchain": "leanprover/lean4:v4.35.0-rc2",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1209,
+  "seconds": 804,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -2055,19 +2055,19 @@
   },
   "lean_files": 997,
   "lean_lines": 148846,
-  "build_seconds": 1103,
+  "build_seconds": 712,
   "challenge_sorries": 20,
-  "checked_at": "2026-11-30T21:12:15Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46497091071"
+  "checked_at": "2026-12-02T03:48:41Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46801246601"
  },
  "nitromannitol/critical-long-range-conductance": {
   "repo": "nitromannitol/critical-long-range-conductance",
   "path": "",
-  "commit": "1038857454811a0a2b5dac967f93a820f975ec5c",
+  "commit": "b0f3009e765d3e653c5a835f1697363a4544786b",
   "toolchain": "leanprover/lean4:v4.35.0-rc2",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1051,
+  "seconds": 1031,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -2086,10 +2086,10 @@
   },
   "lean_files": 626,
   "lean_lines": 95160,
-  "build_seconds": 956,
+  "build_seconds": 948,
   "challenge_sorries": 0,
-  "checked_at": "2026-11-30T21:12:15Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46497091071"
+  "checked_at": "2026-12-02T03:48:41Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46801246601"
  },
  "nitromannitol/stationary-harmonic-lean": {
   "repo": "nitromannitol/stationary-harmonic-lean",
