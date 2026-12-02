@@ -24,6 +24,7 @@ from .categories import math_categories
 
 RSS_URL = "https://rss.arxiv.org/rss/math"
 API_URL = "https://export.arxiv.org/api/query"
+LIST_URL = "https://arxiv.org/list/math/new?skip=0&show=2000"  # robots.txt allows /list
 API_PAUSE = 3.1  # arXiv asks for at most one API request every three seconds
 ID_BATCH = 100
 
@@ -136,6 +137,47 @@ def parse_api(xml_bytes):
     return int(total or 0), entries
 
 
+def parse_list(html_text):
+    """Entries from arXiv's own listing page for the night (title, authors, abstract, comments, categories).
+
+    This is the fallback when the API refuses requests. The page is meant for readers, lists every new,
+    cross-listed and replaced paper in one request, and has no version numbers, DOIs or licences.
+    """
+    import html as _html
+
+    def text(frag):
+        return clean(_html.unescape(re.sub(r"<[^>]+>", " ", frag or "")))
+
+    out = {}
+    for dt, dd in re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", html_text, re.S):
+        m = re.search(r'href ?= ?"/abs/([^"]+)"', dt)
+        if not m:
+            continue
+        aid, _v = split_id(m.group(1))
+        def grab(cls):
+            g = re.search(r"<div class='list-%s[^']*'>(.*?)</div>" % cls, dd, re.S)
+            return re.sub(r"^\s*(Title|Comments|Subjects):", "", text(g.group(1))) .strip() if g else ""
+        authors = re.search(r"<div class='list-authors'>(.*?)</div>", dd, re.S)
+        subj = re.search(r"<div class='list-subjects'>(.*?)</div>", dd, re.S)
+        cats = re.findall(r"\(([^()\s]+)\)", text(subj.group(1))) if subj else []
+        prim = re.search(r'primary-subject">(.*?)</span>', subj.group(1), re.S) if subj else None
+        pcat = (re.findall(r"\(([^()\s]+)\)", text(prim.group(1))) or [None])[0] if prim else None
+        abstract = re.search(r"<p class='mathjax'>(.*?)</p>", dd, re.S)
+        out[aid] = {
+            "id": aid, "version": 1, "title": grab("title"),
+            "authors": [text(a) for a in re.findall(r"<a [^>]*>(.*?)</a>", authors.group(1), re.S)] if authors else [],
+            "abstract": text(abstract.group(1)) if abstract else "", "comments": grab("comments") or None,
+            "journal_ref": None, "doi": None, "primary_category": pcat, "categories": cats,
+            "published": None, "updated": None,
+        }
+    return out
+
+
+def list_details():
+    print("API unavailable, reading arXiv's listing page instead")
+    return parse_list(http_get(LIST_URL).decode("utf-8", "replace"))
+
+
 def api_by_ids(ids):
     out = {}
     for i in range(0, len(ids), ID_BATCH):
@@ -216,7 +258,11 @@ def fetch_rss_day(rss=None):
     day, items = rss or read_rss()
     if not items:
         return None
-    details = api_by_ids([i["id"] for i in items])
+    try:
+        details = api_by_ids([i["id"] for i in items])
+    except (urllib.error.URLError, TimeoutError) as e:
+        print(f"API failed ({e})")
+        details = {k: dict(v, version=next((i["version"] for i in items if i["id"] == k), 1)) for k, v in list_details().items()}
     papers = []
     for item in items:
         api = details.get(item["id"])
