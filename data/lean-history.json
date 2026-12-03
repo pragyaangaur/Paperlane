@@ -283,6 +283,43 @@
    "axiom_count": 0
   }
  ],
+ "Crazykimwipe/target-ramsey-counterexamples": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "01fcde39795c5407704888c9d2112734bfc3c4ae",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 91,
+   "declarations": {
+    "theorems": 21,
+    "definitions": 25,
+    "types": 2,
+    "axioms": 0
+   },
+   "build_seconds": 1,
+   "lean_files": 3,
+   "lean_lines": 503,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": null,
+   "axiom_count": 0
+  }
+ ],
+ "DataDotFoundation/Hook-RH": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "4538757eb0ba0c5b9de6cdaca481639cc2c12858",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 73,
+   "lean_lines": 12245,
+   "toolchain": "leanprover/lean4:v4.37.0-rc1",
+   "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+   "axiom_count": null
+  }
+ ],
  "DrZhouKarl/SharpContractionCutJohnEllipsoid": [
   {
    "checked_at": "2026-11-24T09:51:43Z",
@@ -571,6 +608,27 @@
    "axiom_count": null
   }
  ],
+ "KoksalBerkay/bounded-integrated-discrepancy": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "3b903ff6acaefae705b4b4d5cf8bf916b7780ac7",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 3723,
+   "declarations": {
+    "theorems": 1177,
+    "definitions": 247,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 402,
+   "lean_files": 110,
+   "lean_lines": 34875,
+   "toolchain": "leanprover/lean4:v4.31.0",
+   "mathlib": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+   "axiom_count": 0
+  }
+ ],
  "LeGenAI/llm_guided_EAQECC_search": [
   {
    "checked_at": "2026-11-02T06:31:11Z",
@@ -634,6 +692,25 @@
     "axioms": 6
    },
    "build_seconds": 297,
+   "lean_files": 46,
+   "lean_lines": 15301,
+   "toolchain": "leanprover/lean4:v4.29.0-rc6",
+   "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
+   "axiom_count": 6
+  },
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "48a367aa11e45825ef4a25ccb4d7f8613aa8025e",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1906,
+   "declarations": {
+    "theorems": 688,
+    "definitions": 126,
+    "types": 1,
+    "axioms": 6
+   },
+   "build_seconds": 288,
    "lean_files": 46,
    "lean_lines": 15301,
    "toolchain": "leanprover/lean4:v4.29.0-rc6",
@@ -1176,6 +1253,20 @@
    "toolchain": "leanprover/lean4:v4.15.0",
    "mathlib": null,
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "8a663fa25b25e0f795d3270e292f220e3720e598",
+   "status": "fails",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": 1,
+   "lean_lines": 258,
+   "toolchain": "leanprover/lean4:v4.15.0",
+   "mathlib": null,
+   "axiom_count": null
   }
  ],
  "bishara74/lowhalf-mul3": [
@@ -1211,6 +1302,27 @@
    "toolchain": "leanprover/lean4:v4.35.0-rc3",
    "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
    "axiom_count": 0
+  }
+ ],
+ "cavit99/hadwiger-k7": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "1d9fa028d31735a782086cf7f92580580690ed68",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1639,
+   "declarations": {
+    "theorems": 375,
+    "definitions": 173,
+    "types": 25,
+    "axioms": 0
+   },
+   "build_seconds": 126,
+   "lean_files": 85,
+   "lean_lines": 16085,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": 1
   }
  ],
  "chenle02/stratonovich-ham-second-moment-lean": [
@@ -1338,6 +1450,27 @@
    "build_seconds": 698,
    "lean_files": 3502,
    "lean_lines": 349468,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  }
+ ],
+ "david44hello/paper_erdos-1974-distance-product": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "3991a792a8a61ab26d8e8111c09f44c50c5d472a",
+   "status": "sorry",
+   "sorries": 1,
+   "theorems": 520,
+   "declarations": {
+    "theorems": 171,
+    "definitions": 100,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 117,
+   "lean_files": 22,
+   "lean_lines": 7613,
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
    "axiom_count": 0
@@ -1497,6 +1630,25 @@
    "toolchain": "leanprover/lean4:v4.24.0",
    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "d1ba7d2032dd94120fd86e4f673b685832a8e8d0",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 436,
+   "declarations": {
+    "theorems": 93,
+    "definitions": 83,
+    "types": 2,
+    "axioms": 0
+   },
+   "build_seconds": 143,
+   "lean_files": 63,
+   "lean_lines": 4399,
+   "toolchain": "leanprover/lean4:v4.24.0",
+   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+   "axiom_count": 0
   }
  ],
  "ewaingwynne/complex-sle": [
@@ -1529,6 +1681,27 @@
    "toolchain": "leanprover/lean4:v4.36.0-rc2",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "eyusd/recaman-growth": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "d3263e19cf43ea9cd0d83c04cb07f83b714d81dc",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 344,
+   "declarations": {
+    "theorems": 83,
+    "definitions": 27,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 57,
+   "lean_files": 10,
+   "lean_lines": 1264,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
   }
  ],
  "hanyi162013-Yihan/Poisson_Statistic_1dAndersonBernoulli": [
@@ -1807,6 +1980,27 @@
    "axiom_count": 0
   }
  ],
+ "johnamcleod/reflective-lattices-real-quadratic": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "f2976a75a253f794612152c2cf9d5d80694c14b6",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 807,
+   "declarations": {
+    "theorems": 329,
+    "definitions": 201,
+    "types": 10,
+    "axioms": 0
+   },
+   "build_seconds": 79,
+   "lean_files": 2722,
+   "lean_lines": 719060,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  }
+ ],
  "lacey-gatech/CantorSzemeredi": [
   {
    "checked_at": "2026-10-30T13:51:27Z",
@@ -1925,6 +2119,48 @@
    "lean_lines": 149503,
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": null,
+   "axiom_count": 0
+  }
+ ],
+ "liuweid95-hash/ctln-unbounded-thresholds": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "d737d6419cb00d46bf7a17624782146d9cf8a380",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 219,
+   "declarations": {
+    "theorems": 119,
+    "definitions": 115,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 30,
+   "lean_files": 11,
+   "lean_lines": 3430,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+   "axiom_count": 0
+  }
+ ],
+ "liuweid95-hash/neural-codes-six-neurons": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "6b981afd1e2f9829d6834342e6fc5d410ff2a16d",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 253,
+   "declarations": {
+    "theorems": 48,
+    "definitions": 55,
+    "types": 3,
+    "axioms": 0
+   },
+   "build_seconds": 105,
+   "lean_files": 4,
+   "lean_lines": 3394,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
    "axiom_count": 0
   }
  ],
@@ -2051,6 +2287,27 @@
    "lean_lines": 170857,
    "toolchain": "leanprover/lean4:v4.34.0-rc2",
    "mathlib": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+   "axiom_count": 0
+  }
+ ],
+ "mit-zardini-lab/leanncd": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "6aa907970b5a133527ce37142153bd8286736c94",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 3803,
+   "declarations": {
+    "theorems": 1569,
+    "definitions": 1291,
+    "types": 114,
+    "axioms": 0
+   },
+   "build_seconds": 73,
+   "lean_files": 112,
+   "lean_lines": 31441,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
   }
  ],
@@ -2301,6 +2558,27 @@
    "toolchain": "leanprover/lean4:v4.34.0-rc2",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "nitromannitol/Bressan-Mixing": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "71096431d7207b7f39696080fdd9e3c958cf574c",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9672,
+   "declarations": {
+    "theorems": 4424,
+    "definitions": 1208,
+    "types": 62,
+    "axioms": 0
+   },
+   "build_seconds": 1376,
+   "lean_files": 448,
+   "lean_lines": 80756,
+   "toolchain": "leanprover/lean4:v4.32.0",
+   "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+   "axiom_count": 0
   }
  ],
  "nitromannitol/Centrally-Excited-Random-Walk": [
@@ -2557,6 +2835,25 @@
    "build_seconds": 739,
    "lean_files": 159,
    "lean_lines": 75432,
+   "toolchain": "leanprover/lean4:v4.32.0",
+   "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "0d774cb8afb717358436b49bfb8ded0356a3f3db",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 8126,
+   "declarations": {
+    "theorems": 3916,
+    "definitions": 928,
+    "types": 32,
+    "axioms": 0
+   },
+   "build_seconds": 561,
+   "lean_files": 170,
+   "lean_lines": 76463,
    "toolchain": "leanprover/lean4:v4.32.0",
    "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
    "axiom_count": 0
@@ -3137,6 +3434,27 @@
    "axiom_count": 0
   }
  ],
+ "tvdlinde/snake-lean": [
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "a89ae0ee9ae4a3d636dbadabd0a3b78b3bd69a64",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1131,
+   "declarations": {
+    "theorems": 758,
+    "definitions": 219,
+    "types": 41,
+    "axioms": 0
+   },
+   "build_seconds": 60,
+   "lean_files": 43,
+   "lean_lines": 12998,
+   "toolchain": "leanprover/lean4:v4.28.0",
+   "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+   "axiom_count": 0
+  }
+ ],
  "uda-lab/degree-labeling": [
   {
    "checked_at": "2026-11-26T09:15:21Z",
@@ -3244,6 +3562,25 @@
    "toolchain": "leanprover/lean4:v4.35.0-rc3",
    "mathlib": null,
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "ae2303c0ba5ab67249f0ab05efa94f0e7c065686",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 3667,
+   "declarations": {
+    "theorems": 2523,
+    "definitions": 342,
+    "types": 14,
+    "axioms": 0
+   },
+   "build_seconds": 367,
+   "lean_files": 173,
+   "lean_lines": 59577,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
   }
  ],
  "xarryzero/kinetic-rate-resolution": [
@@ -3262,6 +3599,25 @@
    "build_seconds": 193,
    "lean_files": 29,
    "lean_lines": 9227,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-03T07:33:33Z",
+   "commit": "20cae0423a84329d6e865ebe1a6804a351fc8507",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 661,
+   "declarations": {
+    "theorems": 380,
+    "definitions": 155,
+    "types": 3,
+    "axioms": 0
+   },
+   "build_seconds": 137,
+   "lean_files": 30,
+   "lean_lines": 9278,
    "toolchain": "leanprover/lean4:v4.19.0",
    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
    "axiom_count": 0
