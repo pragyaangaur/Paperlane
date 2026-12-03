@@ -318,6 +318,25 @@
    "toolchain": "leanprover/lean4:v4.37.0-rc1",
    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-03T10:14:32Z",
+   "commit": "4538757eb0ba0c5b9de6cdaca481639cc2c12858",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1466,
+   "declarations": {
+    "theorems": 601,
+    "definitions": 144,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 9336,
+   "lean_files": 73,
+   "lean_lines": 12245,
+   "toolchain": "leanprover/lean4:v4.37.0-rc1",
+   "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+   "axiom_count": 0
   }
  ],
  "DrZhouKarl/SharpContractionCutJohnEllipsoid": [
