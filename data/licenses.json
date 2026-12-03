@@ -47,6 +47,18 @@
   "name": "MIT License",
   "url": "https://github.com/Bronxproject/lattice-trapezoids-prime-gaps/blob/main/LICENSE"
  },
+ "Crazykimwipe/target-ramsey-counterexamples": {
+  "checked_at": "2026-12-03T07:33:35Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "DataDotFoundation/Hook-RH": {
+  "checked_at": "2026-12-03T07:33:36Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/DataDotFoundation/Hook-RH/blob/main/LICENSE"
+ },
  "DrZhouKarl/SharpContractionCutJohnEllipsoid": {
   "checked_at": "2026-11-24T09:51:45Z",
   "spdx": "MIT",
@@ -106,6 +118,12 @@
   "spdx": null,
   "name": null,
   "url": null
+ },
+ "KoksalBerkay/bounded-integrated-discrepancy": {
+  "checked_at": "2026-12-03T07:33:36Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/KoksalBerkay/bounded-integrated-discrepancy/blob/main/LICENSE"
  },
  "LeGenAI/llm_guided_EAQECC_search": {
   "checked_at": "2026-11-19T15:39:44Z",
@@ -269,11 +287,23 @@
   "name": "MIT License",
   "url": "https://github.com/bishara74/lowhalf-mul3/blob/main/LICENSE"
  },
+ "cavit99/hadwiger-k7": {
+  "checked_at": "2026-12-03T07:33:36Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/cavit99/hadwiger-k7/blob/main/LICENSE"
+ },
  "chenle02/stratonovich-ham-second-moment-lean": {
   "checked_at": "2026-11-19T15:40:08Z",
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/chenle02/stratonovich-ham-second-moment-lean/blob/main/LICENSE"
+ },
+ "david44hello/paper_erdos-1974-distance-product": {
+  "checked_at": "2026-12-03T07:33:37Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/david44hello/paper_erdos-1974-distance-product/blob/main/LICENSE"
  },
  "david44hello/paper_smale-mean-value-constant-equals-4": {
   "checked_at": "2026-11-19T15:40:10Z",
@@ -316,6 +346,12 @@
   "spdx": null,
   "name": null,
   "url": null
+ },
+ "eyusd/recaman-growth": {
+  "checked_at": "2026-12-03T07:33:37Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/eyusd/recaman-growth/blob/main/LICENSE"
  },
  "hanyi162013-Yihan/Poisson_Statistic_1dAndersonBernoulli": {
   "checked_at": "2026-11-19T15:40:36Z",
@@ -383,6 +419,12 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/joaquimortega/MR1949832/blob/main/LICENSE"
  },
+ "johnamcleod/reflective-lattices-real-quadratic": {
+  "checked_at": "2026-12-03T07:33:37Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/johnamcleod/reflective-lattices-real-quadratic/blob/main/LICENSE"
+ },
  "lacey-gatech/CantorSzemeredi": {
   "checked_at": "2026-11-19T15:40:49Z",
   "spdx": "Apache-2.0",
@@ -407,6 +449,18 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/leonardo-rastelli/N2LagrangianGaugeTheoriesClassification/blob/main/LICENSE"
  },
+ "liuweid95-hash/ctln-unbounded-thresholds": {
+  "checked_at": "2026-12-03T07:33:38Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "liuweid95-hash/neural-codes-six-neurons": {
+  "checked_at": "2026-12-03T07:33:38Z",
+  "spdx": "other",
+  "name": "a licence GitHub could not identify",
+  "url": "https://github.com/liuweid95-hash/neural-codes-six-neurons/blob/main/LICENSE"
+ },
  "lukasniebel/fast_dynamo_lean": {
   "checked_at": "2026-11-19T15:40:52Z",
   "spdx": "Apache-2.0",
@@ -430,6 +484,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/mcoiculescu/NonUniqueEuler/blob/main/LICENSE"
+ },
+ "mit-zardini-lab/leanncd": {
+  "checked_at": "2026-12-03T07:33:38Z",
+  "spdx": null,
+  "name": null,
+  "url": null
  },
  "mjarret/products-of-unitaries-lean": {
   "checked_at": "2026-11-19T15:41:00Z",
@@ -484,6 +544,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/nawafbourabee/persistence-pays-lean/blob/main/LICENSE"
+ },
+ "nitromannitol/Bressan-Mixing": {
+  "checked_at": "2026-12-03T07:33:39Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/nitromannitol/Bressan-Mixing/blob/main/LICENSE"
  },
  "nitromannitol/Centrally-Excited-Random-Walk": {
   "checked_at": "2026-11-19T15:41:31Z",
@@ -622,6 +688,12 @@
   "spdx": null,
   "name": null,
   "url": null
+ },
+ "tvdlinde/snake-lean": {
+  "checked_at": "2026-12-03T07:33:39Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/tvdlinde/snake-lean/blob/master/LICENSE"
  },
  "uda-lab/degree-labeling": {
   "checked_at": "2026-11-26T09:15:23Z",
