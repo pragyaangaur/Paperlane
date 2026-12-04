@@ -1103,6 +1103,25 @@
    "toolchain": "leanprover/lean4:v4.20.0",
    "mathlib": "c211948581bde9846a99e32d97a03f0d5307c31e",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-04T08:27:03Z",
+   "commit": "424fc52896941cc99f890189e5be11f3f8c11480",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 880,
+   "declarations": {
+    "theorems": 219,
+    "definitions": 55,
+    "types": 2,
+    "axioms": 0
+   },
+   "build_seconds": 86,
+   "lean_files": 10,
+   "lean_lines": 9645,
+   "toolchain": "leanprover/lean4:v4.20.0",
+   "mathlib": "c211948581bde9846a99e32d97a03f0d5307c31e",
+   "axiom_count": 0
   }
  ],
  "alexlegeartis/RudinConjecture": [
@@ -1514,6 +1533,27 @@
    "axiom_count": 0
   }
  ],
+ "david44hello/paper_papadimitriou-yannakakis-1982-exact-matching": [
+  {
+   "checked_at": "2026-12-04T08:27:03Z",
+   "commit": "b5bf1d6417629fc44e12acbd3cff83beaa9b7e66",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 11448,
+   "declarations": {
+    "theorems": 3774,
+    "definitions": 1650,
+    "types": 104,
+    "axioms": 0
+   },
+   "build_seconds": 640,
+   "lean_files": 326,
+   "lean_lines": 90311,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  }
+ ],
  "david44hello/paper_smale-mean-value-constant-equals-4": [
   {
    "checked_at": "2026-11-16T17:09:00Z",
@@ -1687,6 +1727,22 @@
    "toolchain": "leanprover/lean4:v4.24.0",
    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
    "axiom_count": 0
+  }
+ ],
+ "erenup/bds-ternary-pythagoras-numbers": [
+  {
+   "checked_at": "2026-12-04T08:27:03Z",
+   "commit": null,
+   "status": "error",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": null,
+   "lean_lines": null,
+   "toolchain": null,
+   "mathlib": null,
+   "axiom_count": null
   }
  ],
  "ewaingwynne/complex-sle": [
@@ -2272,6 +2328,22 @@
    "axiom_count": 0
   }
  ],
+ "maksym-fedorchuk-math/maksym-fedorchuk-math-N8_full_lp_certificates": [
+  {
+   "checked_at": "2026-12-04T08:27:03Z",
+   "commit": "66bdd3f2e39e9405dea37de07185406c4a60bc94",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 0,
+   "lean_files": 95,
+   "lean_lines": 8446,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": null
+  }
+ ],
  "maximilian-janisch/berry-esseen-dependency-graphs": [
   {
    "checked_at": "2026-11-30T21:12:15Z",
@@ -2290,6 +2362,27 @@
    "lean_lines": 2253,
    "toolchain": "leanprover/lean4:v4.24.0",
    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+   "axiom_count": 0
+  }
+ ],
+ "mayankkejriwal/small-ramsey-lean": [
+  {
+   "checked_at": "2026-12-04T08:27:03Z",
+   "commit": "8b95565298eb8dc503310ae7ba4ee92bc1373f85",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 674,
+   "declarations": {
+    "theorems": 343,
+    "definitions": 37,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 185,
+   "lean_files": 36,
+   "lean_lines": 5866,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
   }
  ],
@@ -2440,6 +2533,25 @@
    "build_seconds": 1132,
    "lean_files": 795,
    "lean_lines": 112847,
+   "toolchain": "leanprover/lean4:v4.34.1",
+   "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-04T08:27:03Z",
+   "commit": "93c28f6c79dc87192672ca9ed2de9384aec44571",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 25819,
+   "declarations": {
+    "theorems": 12298,
+    "definitions": 4214,
+    "types": 312,
+    "axioms": 0
+   },
+   "build_seconds": 4087,
+   "lean_files": 1990,
+   "lean_lines": 264678,
    "toolchain": "leanprover/lean4:v4.34.1",
    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
    "axiom_count": 0
@@ -3124,6 +3236,22 @@
    "axiom_count": null
   }
  ],
+ "pxwu24/superadditivity-of-classical-communication": [
+  {
+   "checked_at": "2026-12-04T08:27:03Z",
+   "commit": null,
+   "status": "error",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": null,
+   "lean_lines": null,
+   "toolchain": null,
+   "mathlib": null,
+   "axiom_count": null
+  }
+ ],
  "qiangwu2/approximate-counting-spin-glasses": [
   {
    "checked_at": "2026-10-28T07:33:12Z",
@@ -3370,6 +3498,25 @@
     "axioms": 0
    },
    "build_seconds": 1647,
+   "lean_files": 103,
+   "lean_lines": 23696,
+   "toolchain": "leanprover/lean4:v4.32.2",
+   "mathlib": null,
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-04T08:27:03Z",
+   "commit": "4bf50d7630336a1908c29257bb24455668eb835b",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 558,
+   "declarations": {
+    "theorems": 266,
+    "definitions": 264,
+    "types": 9,
+    "axioms": 0
+   },
+   "build_seconds": 1333,
    "lean_files": 103,
    "lean_lines": 23696,
    "toolchain": "leanprover/lean4:v4.32.2",

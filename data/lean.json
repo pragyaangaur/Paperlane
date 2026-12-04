@@ -970,11 +970,11 @@
  "alex-reysa/gauss-group-function-lean": {
   "repo": "alex-reysa/gauss-group-function-lean",
   "path": "",
-  "commit": "e1f1b6a6fc523836e624c8ee680528e3b7b60296",
+  "commit": "424fc52896941cc99f890189e5be11f3f8c11480",
   "toolchain": "leanprover/lean4:v4.20.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 193,
+  "seconds": 160,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -995,10 +995,10 @@
   },
   "lean_files": 10,
   "lean_lines": 9645,
-  "build_seconds": 109,
+  "build_seconds": 86,
   "challenge_sorries": 0,
-  "checked_at": "2026-11-30T21:12:15Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46497091071"
+  "checked_at": "2026-12-04T08:27:03Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
  },
  "alexlegeartis/RudinConjecture": {
   "repo": "alexlegeartis/RudinConjecture",
@@ -1269,6 +1269,37 @@
   "checked_at": "2026-12-03T07:33:33Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
  },
+ "david44hello/paper_papadimitriou-yannakakis-1982-exact-matching": {
+  "repo": "david44hello/paper_papadimitriou-yannakakis-1982-exact-matching",
+  "path": "lean",
+  "commit": "b5bf1d6417629fc44e12acbd3cff83beaa9b7e66",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "status": "builds",
+  "sorries": 0,
+  "seconds": 717,
+  "detail": "",
+  "minutes": 90,
+  "assumptions": [],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "source": "default branch",
+  "theorems": 11448,
+  "axioms": [],
+  "axiom_note": "",
+  "declarations": {
+   "theorems": 3774,
+   "definitions": 1650,
+   "types": 104,
+   "axioms": 0
+  },
+  "lean_files": 326,
+  "lean_lines": 90311,
+  "build_seconds": 640,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-04T08:27:03Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
+ },
  "david44hello/paper_smale-mean-value-constant-equals-4": {
   "repo": "david44hello/paper_smale-mean-value-constant-equals-4",
   "path": "lean",
@@ -1401,6 +1432,19 @@
   "challenge_sorries": 0,
   "checked_at": "2026-12-03T07:33:33Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
+ },
+ "erenup/bds-ternary-pythagoras-numbers": {
+  "repo": "erenup/bds-ternary-pythagoras-numbers",
+  "path": "",
+  "commit": null,
+  "toolchain": null,
+  "status": "error",
+  "sorries": 0,
+  "seconds": 0,
+  "detail": "the build machine stopped before the build finished",
+  "checked_at": "2026-12-04T08:27:03Z",
+  "tries": 1,
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
  },
  "ewaingwynne/complex-sle": {
   "repo": "ewaingwynne/complex-sle",
@@ -1960,6 +2004,32 @@
   "checked_at": "2026-11-19T18:50:20Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/44577588459"
  },
+ "maksym-fedorchuk-math/maksym-fedorchuk-math-N8_full_lp_certificates": {
+  "repo": "maksym-fedorchuk-math/maksym-fedorchuk-math-N8_full_lp_certificates",
+  "path": "n8-replay",
+  "commit": "66bdd3f2e39e9405dea37de07185406c4a60bc94",
+  "toolchain": "leanprover/lean4:v4.19.0",
+  "status": "builds",
+  "sorries": 0,
+  "seconds": 74,
+  "detail": "",
+  "minutes": 90,
+  "assumptions": [],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "source": "default branch",
+  "theorems": null,
+  "axioms": null,
+  "axiom_note": "no compiled modules were found",
+  "declarations": null,
+  "lean_files": 95,
+  "lean_lines": 8446,
+  "build_seconds": 0,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-04T08:27:03Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
+ },
  "maximilian-janisch/berry-esseen-dependency-graphs": {
   "repo": "maximilian-janisch/berry-esseen-dependency-graphs",
   "path": "",
@@ -1990,6 +2060,37 @@
   "challenge_sorries": 0,
   "checked_at": "2026-11-30T21:12:15Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46497091071"
+ },
+ "mayankkejriwal/small-ramsey-lean": {
+  "repo": "mayankkejriwal/small-ramsey-lean",
+  "path": "",
+  "commit": "8b95565298eb8dc503310ae7ba4ee92bc1373f85",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "status": "builds",
+  "sorries": 0,
+  "seconds": 265,
+  "detail": "",
+  "minutes": 90,
+  "assumptions": [],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source": "default branch",
+  "theorems": 674,
+  "axioms": [],
+  "axiom_note": "",
+  "declarations": {
+   "theorems": 343,
+   "definitions": 37,
+   "types": 1,
+   "axioms": 0
+  },
+  "lean_files": 36,
+  "lean_lines": 5866,
+  "build_seconds": 185,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-04T08:27:03Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
  },
  "mcoiculescu/NonUniqueEuler": {
   "repo": "mcoiculescu/NonUniqueEuler",
@@ -2118,11 +2219,11 @@
  "mtoenisk/hereditary-atomicity-and-accp": {
   "repo": "mtoenisk/hereditary-atomicity-and-accp",
   "path": "lean",
-  "commit": "5f3442833468cb20ceab396ea2d391d71d12c780",
+  "commit": "93c28f6c79dc87192672ca9ed2de9384aec44571",
   "toolchain": "leanprover/lean4:v4.34.1",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1252,
+  "seconds": 4221,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -2132,21 +2233,21 @@
   "lean_errors": 0,
   "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
   "source": "default branch",
-  "theorems": 12716,
+  "theorems": 25819,
   "axioms": [],
   "axiom_note": "",
   "declarations": {
-   "theorems": 6315,
-   "definitions": 2195,
-   "types": 189,
+   "theorems": 12298,
+   "definitions": 4214,
+   "types": 312,
    "axioms": 0
   },
-  "lean_files": 795,
-  "lean_lines": 112847,
-  "build_seconds": 1132,
+  "lean_files": 1990,
+  "lean_lines": 264678,
+  "build_seconds": 4087,
   "challenge_sorries": 0,
-  "checked_at": "2026-11-25T06:17:56Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/45554410463"
+  "checked_at": "2026-12-04T08:27:03Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
  },
  "muchenju-math/positivity-lean": {
   "repo": "muchenju-math/positivity-lean",
@@ -2550,6 +2651,19 @@
   "checked_at": "2026-10-30T13:51:27Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/41062050897"
  },
+ "pxwu24/superadditivity-of-classical-communication": {
+  "repo": "pxwu24/superadditivity-of-classical-communication",
+  "path": "",
+  "commit": null,
+  "toolchain": null,
+  "status": "error",
+  "sorries": 0,
+  "seconds": 0,
+  "detail": "the build machine stopped before the build finished",
+  "checked_at": "2026-12-04T08:27:03Z",
+  "tries": 1,
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
+ },
  "qiangwu2/approximate-counting-spin-glasses": {
   "repo": "qiangwu2/approximate-counting-spin-glasses",
   "path": "",
@@ -2671,11 +2785,11 @@
  "sashakolpakov/CoxeterPolytopes": {
   "repo": "sashakolpakov/CoxeterPolytopes",
   "path": "formal",
-  "commit": "d4bb44c53b43782925bac14f1f33a6af0a57ef33",
+  "commit": "4bf50d7630336a1908c29257bb24455668eb835b",
   "toolchain": "leanprover/lean4:v4.32.2",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1688,
+  "seconds": 1377,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -2697,10 +2811,10 @@
   },
   "lean_files": 103,
   "lean_lines": 23696,
-  "build_seconds": 1647,
+  "build_seconds": 1333,
   "challenge_sorries": 0,
-  "checked_at": "2026-11-27T20:08:40Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46058042882"
+  "checked_at": "2026-12-04T08:27:03Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
  },
  "sashakolpakov/PseudoArithmetic": {
   "repo": "sashakolpakov/PseudoArithmetic",
