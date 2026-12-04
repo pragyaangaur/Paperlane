@@ -2156,11 +2156,11 @@
  "mjarret/products-of-unitaries-lean": {
   "repo": "mjarret/products-of-unitaries-lean",
   "path": "",
-  "commit": "4a9e698fb30af637370e23bff18e96d4c8d0a06f",
+  "commit": "373c33f2dd79546c8fef8b99b70d2ad57709b659",
   "toolchain": "leanprover/lean4:v4.28.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 286,
+  "seconds": 236,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -2170,20 +2170,21 @@
   "lean_errors": 0,
   "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
   "source": "default branch",
-  "theorems": 956,
+  "theorems": 951,
   "axioms": [],
   "axiom_note": "",
   "declarations": {
-   "theorems": 521,
-   "definitions": 136,
+   "theorems": 490,
+   "definitions": 142,
    "types": 0,
    "axioms": 0
   },
-  "lean_files": 75,
-  "lean_lines": 14645,
-  "build_seconds": 197,
-  "checked_at": "2026-11-24T09:51:43Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/45365024643"
+  "lean_files": 67,
+  "lean_lines": 13300,
+  "build_seconds": 149,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-04T17:17:56Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47383975305"
  },
  "morley988/warings-problem": {
   "repo": "morley988/warings-problem",

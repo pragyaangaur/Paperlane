@@ -2612,6 +2612,25 @@
    "toolchain": "leanprover/lean4:v4.28.0",
    "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-04T17:17:56Z",
+   "commit": "373c33f2dd79546c8fef8b99b70d2ad57709b659",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 951,
+   "declarations": {
+    "theorems": 490,
+    "definitions": 142,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 149,
+   "lean_files": 67,
+   "lean_lines": 13300,
+   "toolchain": "leanprover/lean4:v4.28.0",
+   "mathlib": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+   "axiom_count": 0
   }
  ],
  "morley988/warings-problem": [
