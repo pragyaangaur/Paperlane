@@ -305,6 +305,12 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/david44hello/paper_erdos-1974-distance-product/blob/main/LICENSE"
  },
+ "david44hello/paper_papadimitriou-yannakakis-1982-exact-matching": {
+  "checked_at": "2026-12-04T08:27:05Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/david44hello/paper_papadimitriou-yannakakis-1982-exact-matching/blob/main/LICENSE"
+ },
  "david44hello/paper_smale-mean-value-constant-equals-4": {
   "checked_at": "2026-11-19T15:40:10Z",
   "spdx": "Apache-2.0",
@@ -334,6 +340,12 @@
   "spdx": null,
   "name": null,
   "url": null
+ },
+ "erenup/bds-ternary-pythagoras-numbers": {
+  "checked_at": "2026-12-04T08:27:06Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/erenup/bds-ternary-pythagoras-numbers/blob/main/LICENSE"
  },
  "ewaingwynne/complex-sle": {
   "checked_at": "2026-11-19T15:40:29Z",
@@ -473,11 +485,23 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/magbenji/discrete-modified-gradient-lean/blob/main/LICENSE"
  },
+ "maksym-fedorchuk-math/maksym-fedorchuk-math-N8_full_lp_certificates": {
+  "checked_at": "2026-12-04T08:27:06Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
  "maximilian-janisch/berry-esseen-dependency-graphs": {
   "checked_at": "2026-11-30T21:12:20Z",
   "spdx": null,
   "name": null,
   "url": null
+ },
+ "mayankkejriwal/small-ramsey-lean": {
+  "checked_at": "2026-12-04T08:27:07Z",
+  "spdx": "other",
+  "name": "a licence GitHub could not identify",
+  "url": "https://github.com/mayankkejriwal/small-ramsey-lean/blob/main/LICENSE"
  },
  "mcoiculescu/NonUniqueEuler": {
   "checked_at": "2026-11-19T15:40:58Z",
@@ -601,6 +625,12 @@
  },
  "pxwu24/additivity-of-classical-communication": {
   "checked_at": "2026-11-19T15:41:38Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "pxwu24/superadditivity-of-classical-communication": {
+  "checked_at": "2026-12-04T08:27:07Z",
   "spdx": null,
   "name": null,
   "url": null
