@@ -1119,7 +1119,7 @@
  "armandorodado/weierstrass-delaunay": {
   "repo": "armandorodado/weierstrass-delaunay",
   "path": "paper1-genus2-combinatorics",
-  "commit": "8a663fa25b25e0f795d3270e292f220e3720e598",
+  "commit": "6bf59186495715bb0107fb723bdfea9b5c4dd8b0",
   "toolchain": "leanprover/lean4:v4.15.0",
   "status": "fails",
   "sorries": 0,
@@ -1139,8 +1139,8 @@
   "lean_lines": 258,
   "build_seconds": null,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-03T07:33:33Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
+  "checked_at": "2026-12-04T16:04:53Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
  },
  "bishara74/lowhalf-mul3": {
   "repo": "bishara74/lowhalf-mul3",
@@ -1175,11 +1175,11 @@
  "cavit99/hadwiger-k7": {
   "repo": "cavit99/hadwiger-k7",
   "path": "paper/k7minus-six-colour/lean",
-  "commit": "1d9fa028d31735a782086cf7f92580580690ed68",
+  "commit": "350b66b103f2fef991dd5520e21c51c512915990",
   "toolchain": "leanprover/lean4:v4.19.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 219,
+  "seconds": 154,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -1200,19 +1200,19 @@
   },
   "lean_files": 85,
   "lean_lines": 16085,
-  "build_seconds": 126,
+  "build_seconds": 87,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-03T07:33:33Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
+  "checked_at": "2026-12-04T16:04:53Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
  },
  "chenle02/stratonovich-ham-second-moment-lean": {
   "repo": "chenle02/stratonovich-ham-second-moment-lean",
   "path": "",
-  "commit": "14c91f75ca053aee56f9682d37f35488a36b836f",
+  "commit": "32d78c0d78e1b9614193f52363b8ec7656a3ed1e",
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 747,
+  "seconds": 902,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -1233,10 +1233,10 @@
   },
   "lean_files": 3502,
   "lean_lines": 349468,
-  "build_seconds": 658,
+  "build_seconds": 780,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-03T08:30:24Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47062356322"
+  "checked_at": "2026-12-04T16:04:53Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
  },
  "david44hello/paper_erdos-1974-distance-product": {
   "repo": "david44hello/paper_erdos-1974-distance-product",
@@ -1405,11 +1405,11 @@
  "ehariri/optimal-matrix-completion": {
   "repo": "ehariri/optimal-matrix-completion",
   "path": "",
-  "commit": "d1ba7d2032dd94120fd86e4f673b685832a8e8d0",
+  "commit": "b6c2033706133954362be8e41a0fea81e5a20ebc",
   "toolchain": "leanprover/lean4:v4.24.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 220,
+  "seconds": 212,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -1428,10 +1428,10 @@
   },
   "lean_files": 63,
   "lean_lines": 4399,
-  "build_seconds": 143,
+  "build_seconds": 136,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-03T07:33:33Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
+  "checked_at": "2026-12-04T16:04:53Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
  },
  "erenup/bds-ternary-pythagoras-numbers": {
   "repo": "erenup/bds-ternary-pythagoras-numbers",
@@ -1442,9 +1442,9 @@
   "sorries": 0,
   "seconds": 0,
   "detail": "the build machine stopped before the build finished",
-  "checked_at": "2026-12-04T08:27:03Z",
-  "tries": 1,
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
+  "checked_at": "2026-12-04T16:04:53Z",
+  "tries": 2,
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
  },
  "ewaingwynne/complex-sle": {
   "repo": "ewaingwynne/complex-sle",
@@ -1473,11 +1473,11 @@
  "eyusd/recaman-growth": {
   "repo": "eyusd/recaman-growth",
   "path": "lean",
-  "commit": "d3263e19cf43ea9cd0d83c04cb07f83b714d81dc",
+  "commit": "a4ead171af5be0f5cc199d4d7eadb16b3afcb75f",
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 170,
+  "seconds": 128,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -1498,10 +1498,10 @@
   },
   "lean_files": 10,
   "lean_lines": 1264,
-  "build_seconds": 57,
+  "build_seconds": 56,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-03T07:33:33Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
+  "checked_at": "2026-12-04T16:04:53Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
  },
  "hanyi162013-Yihan/Poisson_Statistic_1dAndersonBernoulli": {
   "repo": "hanyi162013-Yihan/Poisson_Statistic_1dAndersonBernoulli",
@@ -2411,11 +2411,11 @@
  "nitromannitol/Bressan-Mixing": {
   "repo": "nitromannitol/Bressan-Mixing",
   "path": "lean",
-  "commit": "71096431d7207b7f39696080fdd9e3c958cf574c",
+  "commit": "6ae3a2f4e4c7eca81130b012033ae5a098ee0dc1",
   "toolchain": "leanprover/lean4:v4.32.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1505,
+  "seconds": 1016,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -2436,10 +2436,10 @@
   },
   "lean_files": 448,
   "lean_lines": 80756,
-  "build_seconds": 1376,
+  "build_seconds": 923,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-03T07:33:33Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
+  "checked_at": "2026-12-04T16:04:53Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
  },
  "nitromannitol/Centrally-Excited-Random-Walk": {
   "repo": "nitromannitol/Centrally-Excited-Random-Walk",
@@ -2660,9 +2660,9 @@
   "sorries": 0,
   "seconds": 0,
   "detail": "the build machine stopped before the build finished",
-  "checked_at": "2026-12-04T08:27:03Z",
-  "tries": 1,
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
+  "checked_at": "2026-12-04T16:04:53Z",
+  "tries": 2,
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
  },
  "qiangwu2/approximate-counting-spin-glasses": {
   "repo": "qiangwu2/approximate-counting-spin-glasses",
