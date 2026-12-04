@@ -1828,6 +1828,20 @@
    "toolchain": null,
    "mathlib": null,
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-04T17:09:00Z",
+   "commit": null,
+   "status": "error",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": null,
+   "lean_lines": null,
+   "toolchain": null,
+   "mathlib": null,
+   "axiom_count": null
   }
  ],
  "ewaingwynne/complex-sle": [
@@ -2963,6 +2977,25 @@
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-04T17:09:00Z",
+   "commit": "f234e36c2ca3684757a4928c5b42bef18f21ed3a",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9187,
+   "declarations": {
+    "theorems": 2430,
+    "definitions": 295,
+    "types": 16,
+    "axioms": 0
+   },
+   "build_seconds": 1545,
+   "lean_files": 682,
+   "lean_lines": 157517,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
   }
  ],
  "nitromannitol/FPP-variance": [
@@ -3144,6 +3177,25 @@
    "build_seconds": 982,
    "lean_files": 636,
    "lean_lines": 95772,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-04T17:09:00Z",
+   "commit": "9ab499d3bbfa47fffd5f024bcf6922c365039a65",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 5984,
+   "declarations": {
+    "theorems": 3229,
+    "definitions": 455,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 1191,
+   "lean_files": 637,
+   "lean_lines": 95808,
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
    "axiom_count": 0
@@ -3376,6 +3428,20 @@
   },
   {
    "checked_at": "2026-12-04T16:04:53Z",
+   "commit": null,
+   "status": "error",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": null,
+   "lean_lines": null,
+   "toolchain": null,
+   "mathlib": null,
+   "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-04T17:09:00Z",
    "commit": null,
    "status": "error",
    "sorries": 0,
