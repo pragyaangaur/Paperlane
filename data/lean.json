@@ -2786,11 +2786,11 @@
  "sashakolpakov/CoxeterPolytopes": {
   "repo": "sashakolpakov/CoxeterPolytopes",
   "path": "formal",
-  "commit": "4bf50d7630336a1908c29257bb24455668eb835b",
+  "commit": "03656ba1cd4dc7ae2a8029dce635fd4080e95106",
   "toolchain": "leanprover/lean4:v4.32.2",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1377,
+  "seconds": 1780,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -2801,21 +2801,21 @@
   "lean_errors": 0,
   "mathlib": null,
   "source": "default branch",
-  "theorems": 558,
+  "theorems": 618,
   "axioms": [],
   "axiom_note": "",
   "declarations": {
-   "theorems": 266,
-   "definitions": 264,
-   "types": 9,
+   "theorems": 285,
+   "definitions": 296,
+   "types": 17,
    "axioms": 0
   },
-  "lean_files": 103,
-  "lean_lines": 23696,
-  "build_seconds": 1333,
+  "lean_files": 107,
+  "lean_lines": 24213,
+  "build_seconds": 1739,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-04T08:27:03Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
+  "checked_at": "2026-12-05T16:22:46Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47538474343"
  },
  "sashakolpakov/PseudoArithmetic": {
   "repo": "sashakolpakov/PseudoArithmetic",
@@ -2862,14 +2862,42 @@
  "so-okada/kronecker-euler-sources": {
   "repo": "so-okada/kronecker-euler-sources",
   "path": "",
-  "commit": "16bc3d52d484fbb83e1b0e3506169630c88d46a9",
+  "commit": "84a6eb88024d65c38536fd7b117e2bede92e1039",
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 963,
+  "seconds": 812,
   "detail": "",
-  "checked_at": "2026-11-04T05:54:36Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/41780328296"
+  "minutes": 90,
+  "assumptions": [],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "source": "default branch",
+  "theorems": 14900,
+  "axioms": [
+   "KroneckerCitedGeometry.king_dimca_realization",
+   "KroneckerFiniteEnumerationSourceSplit.blmmr_theorem_3_2",
+   "KroneckerFiniteEnumerationSourceSplit.blmmr_theorem_4_10",
+   "KroneckerFiniteEnumerationSourceSplit.reineke_weist_theorem_12_1",
+   "KroneckerPublishedInputBoundary.king_walter_positive",
+   "KroneckerPublishedInputBoundary.weist_adjacent",
+   "KroneckerPublishedInputBoundary.weist_localization",
+   "KroneckerSchofieldNonemptiness.schofield_imaginary_stable"
+  ],
+  "axiom_note": "",
+  "declarations": {
+   "theorems": 6226,
+   "definitions": 3316,
+   "types": 178,
+   "axioms": 8
+  },
+  "lean_files": 738,
+  "lean_lines": 110547,
+  "build_seconds": 728,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-05T16:22:46Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47538474343"
  },
  "stacks-ai/papers": {
   "repo": "stacks-ai/papers",

@@ -3744,6 +3744,25 @@
    "toolchain": "leanprover/lean4:v4.32.2",
    "mathlib": null,
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-05T16:22:46Z",
+   "commit": "03656ba1cd4dc7ae2a8029dce635fd4080e95106",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 618,
+   "declarations": {
+    "theorems": 285,
+    "definitions": 296,
+    "types": 17,
+    "axioms": 0
+   },
+   "build_seconds": 1739,
+   "lean_files": 107,
+   "lean_lines": 24213,
+   "toolchain": "leanprover/lean4:v4.32.2",
+   "mathlib": null,
+   "axiom_count": 0
   }
  ],
  "sashakolpakov/PseudoArithmetic": [
@@ -3811,6 +3830,25 @@
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": null,
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-05T16:22:46Z",
+   "commit": "84a6eb88024d65c38536fd7b117e2bede92e1039",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 14900,
+   "declarations": {
+    "theorems": 6226,
+    "definitions": 3316,
+    "types": 178,
+    "axioms": 8
+   },
+   "build_seconds": 728,
+   "lean_files": 738,
+   "lean_lines": 110547,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 8
   }
  ],
  "stacks-ai/papers": [
