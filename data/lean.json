@@ -1208,11 +1208,11 @@
  "chenle02/stratonovich-ham-second-moment-lean": {
   "repo": "chenle02/stratonovich-ham-second-moment-lean",
   "path": "",
-  "commit": "32d78c0d78e1b9614193f52363b8ec7656a3ed1e",
+  "commit": "9a65c7c4f41911ca63ee2329541181d8c66720ee",
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 902,
+  "seconds": 784,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -1233,10 +1233,10 @@
   },
   "lean_files": 3502,
   "lean_lines": 349468,
-  "build_seconds": 780,
+  "build_seconds": 684,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-04T16:04:53Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
+  "checked_at": "2026-12-05T16:44:55Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47542310064"
  },
  "david44hello/paper_erdos-1974-distance-product": {
   "repo": "david44hello/paper_erdos-1974-distance-product",

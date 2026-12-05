@@ -1562,6 +1562,25 @@
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-05T16:44:55Z",
+   "commit": "9a65c7c4f41911ca63ee2329541181d8c66720ee",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9718,
+   "declarations": {
+    "theorems": 5450,
+    "definitions": 1397,
+    "types": 56,
+    "axioms": 0
+   },
+   "build_seconds": 684,
+   "lean_files": 3502,
+   "lean_lines": 349468,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
   }
  ],
  "david44hello/paper_erdos-1974-distance-product": [
