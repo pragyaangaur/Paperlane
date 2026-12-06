@@ -2393,6 +2393,25 @@
    "toolchain": "leanprover/lean4:v4.33.1",
    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-06T15:59:42Z",
+   "commit": "34852c283374ed276e727c6acd9b5cf5ba4d3c85",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 253,
+   "declarations": {
+    "theorems": 48,
+    "definitions": 55,
+    "types": 3,
+    "axioms": 0
+   },
+   "build_seconds": 151,
+   "lean_files": 4,
+   "lean_lines": 3394,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+   "axiom_count": 0
   }
  ],
  "lukasniebel/fast_dynamo_lean": [
