@@ -753,11 +753,11 @@
  "TTony2019/OptPaper": {
   "repo": "TTony2019/OptPaper",
   "path": "",
-  "commit": "1bde49b1bdcb673657585049509e033ffcb57726",
+  "commit": "bbc92175fdeb1f6b668d46bea793004067828058",
   "toolchain": "leanprover/lean4:v4.30.0-rc2",
   "status": "builds",
   "sorries": 0,
-  "seconds": 105,
+  "seconds": 116,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -774,11 +774,12 @@
    "types": 0,
    "axioms": 0
   },
-  "lean_files": 558,
-  "lean_lines": 158967,
-  "build_seconds": 11,
-  "checked_at": "2026-11-20T15:12:41Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/44758335932"
+  "lean_files": 1469,
+  "lean_lines": 386816,
+  "build_seconds": 10,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-07T20:38:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47906282146"
  },
  "TokyoProbabilityGroup/SYK_CLT": {
   "repo": "TokyoProbabilityGroup/SYK_CLT",
@@ -866,6 +867,39 @@
   "challenge_sorries": 2,
   "checked_at": "2026-11-27T20:08:40Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46058042882"
+ },
+ "YinkaiYu/pi-base-b-irrationality-exponent": {
+  "repo": "YinkaiYu/pi-base-b-irrationality-exponent",
+  "path": "",
+  "commit": "96ae451c6e9d88c68289832334c981ebd6b1bf74",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "status": "builds",
+  "sorries": 0,
+  "seconds": 2036,
+  "detail": "",
+  "minutes": 90,
+  "assumptions": [
+   "verification/axioms.txt"
+  ],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source": "default branch",
+  "theorems": 9687,
+  "axioms": [],
+  "axiom_note": "",
+  "declarations": {
+   "theorems": 5242,
+   "definitions": 1867,
+   "types": 28,
+   "axioms": 0
+  },
+  "lean_files": 873,
+  "lean_lines": 97075,
+  "build_seconds": 1925,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-07T20:38:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47906282146"
  },
  "adamtilepe/Annular_Counterexamples_and_Skew-Shape_Block_Identities": {
   "repo": "adamtilepe/Annular_Counterexamples_and_Skew-Shape_Block_Identities",
@@ -1175,11 +1209,11 @@
  "cavit99/hadwiger-k7": {
   "repo": "cavit99/hadwiger-k7",
   "path": "paper/k7minus-six-colour/lean",
-  "commit": "350b66b103f2fef991dd5520e21c51c512915990",
+  "commit": "c0a6a472cbb0855129596b26feeed41e2e4f2476",
   "toolchain": "leanprover/lean4:v4.19.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 154,
+  "seconds": 153,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -1200,10 +1234,10 @@
   },
   "lean_files": 85,
   "lean_lines": 16085,
-  "build_seconds": 87,
+  "build_seconds": 84,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-04T16:04:53Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47361980709"
+  "checked_at": "2026-12-07T20:38:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47906282146"
  },
  "chenle02/stratonovich-ham-second-moment-lean": {
   "repo": "chenle02/stratonovich-ham-second-moment-lean",
@@ -1401,6 +1435,37 @@
   "build_seconds": 416,
   "checked_at": "2026-11-19T16:54:03Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/44564345673"
+ },
+ "dxogrp/morew": {
+  "repo": "dxogrp/morew",
+  "path": "",
+  "commit": "2d45f05926b79babb07e7c3a4f958356a6b430cc",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "status": "builds",
+  "sorries": 0,
+  "seconds": 951,
+  "detail": "",
+  "minutes": 90,
+  "assumptions": [],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source": "default branch",
+  "theorems": 12588,
+  "axioms": [],
+  "axiom_note": "",
+  "declarations": {
+   "theorems": 765,
+   "definitions": 3182,
+   "types": 140,
+   "axioms": 0
+  },
+  "lean_files": 550,
+  "lean_lines": 88130,
+  "build_seconds": 837,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-07T20:38:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47906282146"
  },
  "ehariri/optimal-matrix-completion": {
   "repo": "ehariri/optimal-matrix-completion",
@@ -1603,6 +1668,40 @@
   "checked_at": "2026-10-28T07:33:12Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/40649524970"
  },
+ "hjmartik/ZygmundConjecture": {
+  "repo": "hjmartik/ZygmundConjecture",
+  "path": "lean",
+  "commit": "09029b868cdcbf5fd836e715ca709a7cb496f891",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "status": "builds",
+  "sorries": 0,
+  "seconds": 544,
+  "detail": "",
+  "minutes": 90,
+  "assumptions": [
+   "verification/comparator/AXIOMS.json",
+   "docs/files/verification/comparator/AXIOMS.json"
+  ],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source": "default branch",
+  "theorems": 9423,
+  "axioms": [],
+  "axiom_note": "",
+  "declarations": {
+   "theorems": 4752,
+   "definitions": 1425,
+   "types": 41,
+   "axioms": 0
+  },
+  "lean_files": 730,
+  "lean_lines": 164224,
+  "build_seconds": 455,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-07T20:38:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47906282146"
+ },
  "jacopoborga/DLQG1-bipolar-triangulations-Lean": {
   "repo": "jacopoborga/DLQG1-bipolar-triangulations-Lean",
   "path": "",
@@ -1753,11 +1852,11 @@
  "johnamcleod/reflective-lattices-real-quadratic": {
   "repo": "johnamcleod/reflective-lattices-real-quadratic",
   "path": "lean",
-  "commit": "f2976a75a253f794612152c2cf9d5d80694c14b6",
+  "commit": "056f6c7b0cd2052aba0cd84c0d78728ec1402f49",
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 164,
+  "seconds": 200,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -1776,10 +1875,10 @@
   },
   "lean_files": 2722,
   "lean_lines": 719060,
-  "build_seconds": 79,
+  "build_seconds": 97,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-03T07:33:33Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
+  "checked_at": "2026-12-07T20:38:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47906282146"
  },
  "lacey-gatech/CantorSzemeredi": {
   "repo": "lacey-gatech/CantorSzemeredi",
@@ -2029,6 +2128,37 @@
   "challenge_sorries": 0,
   "checked_at": "2026-12-04T08:27:03Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47286553206"
+ },
+ "max-otc/crx-erdos-881": {
+  "repo": "max-otc/crx-erdos-881",
+  "path": "",
+  "commit": "bd6644769b5e3418aa46d217088dfafccaaa08f7",
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "status": "builds",
+  "sorries": 0,
+  "seconds": 145,
+  "detail": "",
+  "minutes": 90,
+  "assumptions": [],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "source": "default branch",
+  "theorems": 553,
+  "axioms": [],
+  "axiom_note": "",
+  "declarations": {
+   "theorems": 200,
+   "definitions": 48,
+   "types": 4,
+   "axioms": 0
+  },
+  "lean_files": 24,
+  "lean_lines": 5203,
+  "build_seconds": 59,
+  "challenge_sorries": 2,
+  "checked_at": "2026-12-07T20:38:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47906282146"
  },
  "maximilian-janisch/berry-esseen-dependency-graphs": {
   "repo": "maximilian-janisch/berry-esseen-dependency-graphs",
@@ -2937,6 +3067,37 @@
   "checked_at": "2026-11-17T11:58:57Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/44066953118"
  },
+ "tatashbar/cyclic-three-sided-small-instances": {
+  "repo": "tatashbar/cyclic-three-sided-small-instances",
+  "path": "lean",
+  "commit": "c19b5258095cee9c413292c2b63b3c78c1875308",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "status": "builds",
+  "sorries": 0,
+  "seconds": 38,
+  "detail": "",
+  "minutes": 90,
+  "assumptions": [],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": null,
+  "source": "default branch",
+  "theorems": 129,
+  "axioms": [],
+  "axiom_note": "",
+  "declarations": {
+   "theorems": 33,
+   "definitions": 33,
+   "types": 1,
+   "axioms": 0
+  },
+  "lean_files": 10,
+  "lean_lines": 1195,
+  "build_seconds": 22,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-07T20:38:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47906282146"
+ },
  "tilenmarc/braid-bruhat-mutation-distance": {
   "repo": "tilenmarc/braid-bruhat-mutation-distance",
   "path": "lean",
@@ -3191,6 +3352,37 @@
   "challenge_sorries": 0,
   "checked_at": "2026-12-03T07:33:33Z",
   "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
+ },
+ "xyzw/kin_grad": {
+  "repo": "xyzw/kin_grad",
+  "path": "lean",
+  "commit": "d7f8a6e6329099dcff23fd1aa34057da095b66a2",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "status": "builds",
+  "sorries": 0,
+  "seconds": 140,
+  "detail": "",
+  "minutes": 90,
+  "assumptions": [],
+  "reason": null,
+  "lean_errors": 0,
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source": "default branch",
+  "theorems": 1864,
+  "axioms": [],
+  "axiom_note": "",
+  "declarations": {
+   "theorems": 752,
+   "definitions": 496,
+   "types": 82,
+   "axioms": 0
+  },
+  "lean_files": 65,
+  "lean_lines": 12302,
+  "build_seconds": 60,
+  "challenge_sorries": 0,
+  "checked_at": "2026-12-07T20:38:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47906282146"
  },
  "xyzw/pf_ucp": {
   "repo": "xyzw/pf_ucp",

@@ -881,6 +881,25 @@
    "toolchain": "leanprover/lean4:v4.30.0-rc2",
    "mathlib": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-07T20:38:13Z",
+   "commit": "bbc92175fdeb1f6b668d46bea793004067828058",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 0,
+   "declarations": {
+    "theorems": 0,
+    "definitions": 0,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 10,
+   "lean_files": 1469,
+   "lean_lines": 386816,
+   "toolchain": "leanprover/lean4:v4.30.0-rc2",
+   "mathlib": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+   "axiom_count": 0
   }
  ],
  "TokyoProbabilityGroup/SYK_CLT": [
@@ -982,6 +1001,27 @@
    "lean_lines": 30984,
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  }
+ ],
+ "YinkaiYu/pi-base-b-irrationality-exponent": [
+  {
+   "checked_at": "2026-12-07T20:38:13Z",
+   "commit": "96ae451c6e9d88c68289832334c981ebd6b1bf74",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9687,
+   "declarations": {
+    "theorems": 5242,
+    "definitions": 1867,
+    "types": 28,
+    "axioms": 0
+   },
+   "build_seconds": 1925,
+   "lean_files": 873,
+   "lean_lines": 97075,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
   }
  ],
@@ -1394,6 +1434,25 @@
    "toolchain": "leanprover/lean4:v4.19.0",
    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
    "axiom_count": 1
+  },
+  {
+   "checked_at": "2026-12-07T20:38:13Z",
+   "commit": "c0a6a472cbb0855129596b26feeed41e2e4f2476",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1639,
+   "declarations": {
+    "theorems": 375,
+    "definitions": 173,
+    "types": 25,
+    "axioms": 0
+   },
+   "build_seconds": 84,
+   "lean_files": 85,
+   "lean_lines": 16085,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": 1
   }
  ],
  "chenle02/stratonovich-ham-second-moment-lean": [
@@ -1760,6 +1819,27 @@
    "axiom_count": 0
   }
  ],
+ "dxogrp/morew": [
+  {
+   "checked_at": "2026-12-07T20:38:13Z",
+   "commit": "2d45f05926b79babb07e7c3a4f958356a6b430cc",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 12588,
+   "declarations": {
+    "theorems": 765,
+    "definitions": 3182,
+    "types": 140,
+    "axioms": 0
+   },
+   "build_seconds": 837,
+   "lean_files": 550,
+   "lean_lines": 88130,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  }
+ ],
  "ehariri/optimal-matrix-completion": [
   {
    "checked_at": "2026-12-01T12:22:49Z",
@@ -2039,6 +2119,27 @@
    "axiom_count": null
   }
  ],
+ "hjmartik/ZygmundConjecture": [
+  {
+   "checked_at": "2026-12-07T20:38:13Z",
+   "commit": "09029b868cdcbf5fd836e715ca709a7cb496f891",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9423,
+   "declarations": {
+    "theorems": 4752,
+    "definitions": 1425,
+    "types": 41,
+    "axioms": 0
+   },
+   "build_seconds": 455,
+   "lean_files": 730,
+   "lean_lines": 164224,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  }
+ ],
  "jacopoborga/DLQG1-bipolar-triangulations-Lean": [
   {
    "checked_at": "2026-11-16T17:09:00Z",
@@ -2225,6 +2326,25 @@
     "axioms": 0
    },
    "build_seconds": 79,
+   "lean_files": 2722,
+   "lean_lines": 719060,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-07T20:38:13Z",
+   "commit": "056f6c7b0cd2052aba0cd84c0d78728ec1402f49",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 807,
+   "declarations": {
+    "theorems": 329,
+    "definitions": 201,
+    "types": 10,
+    "axioms": 0
+   },
+   "build_seconds": 97,
    "lean_files": 2722,
    "lean_lines": 719060,
    "toolchain": "leanprover/lean4:v4.35.0",
@@ -2498,6 +2618,27 @@
    "toolchain": "leanprover/lean4:v4.19.0",
    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
    "axiom_count": null
+  }
+ ],
+ "max-otc/crx-erdos-881": [
+  {
+   "checked_at": "2026-12-07T20:38:13Z",
+   "commit": "bd6644769b5e3418aa46d217088dfafccaaa08f7",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 553,
+   "declarations": {
+    "theorems": 200,
+    "definitions": 48,
+    "types": 4,
+    "axioms": 0
+   },
+   "build_seconds": 59,
+   "lean_files": 24,
+   "lean_lines": 5203,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
   }
  ],
  "maximilian-janisch/berry-esseen-dependency-graphs": [
@@ -3937,6 +4078,27 @@
    "axiom_count": null
   }
  ],
+ "tatashbar/cyclic-three-sided-small-instances": [
+  {
+   "checked_at": "2026-12-07T20:38:13Z",
+   "commit": "c19b5258095cee9c413292c2b63b3c78c1875308",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 129,
+   "declarations": {
+    "theorems": 33,
+    "definitions": 33,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 22,
+   "lean_files": 10,
+   "lean_lines": 1195,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": null,
+   "axiom_count": 0
+  }
+ ],
  "tilenmarc/braid-bruhat-mutation-distance": [
   {
    "checked_at": "2026-10-27T11:41:41Z",
@@ -4160,6 +4322,27 @@
    "lean_lines": 9278,
    "toolchain": "leanprover/lean4:v4.19.0",
    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": 0
+  }
+ ],
+ "xyzw/kin_grad": [
+  {
+   "checked_at": "2026-12-07T20:38:13Z",
+   "commit": "d7f8a6e6329099dcff23fd1aa34057da095b66a2",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1864,
+   "declarations": {
+    "theorems": 752,
+    "definitions": 496,
+    "types": 82,
+    "axioms": 0
+   },
+   "build_seconds": 60,
+   "lean_files": 65,
+   "lean_lines": 12302,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
   }
  ],
