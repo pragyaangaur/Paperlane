@@ -1337,11 +1337,11 @@
  "david44hello/paper_smale-mean-value-constant-equals-4": {
   "repo": "david44hello/paper_smale-mean-value-constant-equals-4",
   "path": "lean",
-  "commit": "f0cbc9f7f5179d2755709c458b879db1e1a5a967",
+  "commit": "3f9cd9214bac592e6ca9a27ef32afec8b551170b",
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 195,
+  "seconds": 262,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -1360,10 +1360,10 @@
   },
   "lean_files": 26,
   "lean_lines": 7264,
-  "build_seconds": 106,
+  "build_seconds": 160,
   "challenge_sorries": 0,
-  "checked_at": "2026-11-26T09:15:21Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/45782909283"
+  "checked_at": "2026-12-07T21:03:45Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47917199350"
  },
  "david44hello/papers_supporting_materials": {
   "repo": "david44hello/papers_supporting_materials",
