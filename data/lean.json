@@ -618,7 +618,10 @@
   "build_seconds": 288,
   "challenge_sorries": 0,
   "checked_at": "2026-12-03T07:33:33Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873"
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873",
+  "reports": [
+   "verification"
+  ]
  },
  "LexiaoLai/Nonsmooth-BFGS-Nonstationary": {
   "repo": "LexiaoLai/Nonsmooth-BFGS-Nonstationary",
