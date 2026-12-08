@@ -171,6 +171,19 @@ def live_date(site):
         return None
 
 
+def arxiv_published_nothing():
+    """True when arXiv's feed is readable and has no entries (a holiday or a stalled announcement).
+
+    A feed that cannot be read counts as "published something", so a real outage on our side still fails.
+    """
+    try:
+        _, items = arxiv.read_rss()
+    except (urllib.error.URLError, TimeoutError, ValueError) as e:
+        print(f"Could not read the arXiv feed: {e}")
+        return False
+    return not items
+
+
 def cmd_check(args):
     """Compare the newest stored day with the live site.
 
@@ -188,8 +201,12 @@ def cmd_check(args):
     today = datetime.now(timezone.utc).date()
     problems = []
     if today.weekday() < 5:
+        if newest != today.isoformat() and arxiv_published_nothing():
+            # A holiday or an arXiv outage. There is nothing to store, so this is not a failure.
+            print(f"::notice title=No arXiv announcement::arXiv's feed is empty on {today}, so no issue is expected.")
+            return
         if newest != today.isoformat():
-            problems.append(f"No issue was stored for {today}. Every run today failed to fetch it, or arXiv had a holiday.")
+            problems.append(f"No issue was stored for {today}. arXiv's feed has papers, but every run today failed to fetch them.")
         elif live != newest:
             problems.append(f"The issue for {today} is stored but the live site still shows {live}. The deploy failed.")
     elif live != newest:

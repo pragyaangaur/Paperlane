@@ -440,3 +440,41 @@ def test_statement_files_without_comparator_are_set_aside():
     assert lc.challenge_sorries(proj, log) == 0
     assert "Kaplansky/Challenge.lean" in lc.statement_files(proj)
     assert "Main.lean" not in lc.statement_files(proj)
+
+
+class FinalCheckTest(unittest.TestCase):
+    """`check --final` must stay quiet on a day when arXiv publishes nothing, and fail on a real miss."""
+
+    def run_check(self, weekday_date, stored, feed_items, live=None):
+        import argparse
+        from unittest import mock
+        from paperlane import __main__ as cli
+        folder = Path(tempfile.mkdtemp())
+        for d in stored:
+            (folder / f"{d}.json").write_text("{}")
+        args = argparse.Namespace(data=str(folder), site="https://example.test", final=True)
+
+        class FakeNow:
+            @staticmethod
+            def now(tz=None):
+                from datetime import datetime
+                return datetime(weekday_date.year, weekday_date.month, weekday_date.day, 10, tzinfo=tz)
+
+        with mock.patch.object(cli, "live_date", return_value=live or (stored[-1] if stored else None)), \
+             mock.patch.object(cli.arxiv, "read_rss", return_value=(weekday_date, feed_items)), \
+             mock.patch.object(cli, "datetime", FakeNow):
+            try:
+                cli.cmd_check(args)
+                return 0
+            except SystemExit as e:
+                return e.code
+
+    def test_empty_feed_on_a_weekday_is_not_a_failure(self):
+        # Tuesday 8 December 2026, nothing stored for it, arXiv's feed is empty.
+        self.assertEqual(self.run_check(date(2026, 12, 8), ["2026-12-07"], []), 0)
+
+    def test_feed_with_papers_but_no_stored_issue_fails(self):
+        self.assertEqual(self.run_check(date(2026, 12, 8), ["2026-12-07"], [{"id": "2612.00001"}]), 1)
+
+    def test_stored_issue_passes(self):
+        self.assertEqual(self.run_check(date(2026, 12, 8), ["2026-12-08"], [{"id": "2612.00001"}]), 0)
