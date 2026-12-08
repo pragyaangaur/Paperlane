@@ -703,4 +703,4 @@ header nav a { white-space: nowrap; }
 .lean-history { border-collapse: collapse; width: 100%; font-size: 0.9rem; margin: 8px 0 8px; }
 .lean-history th { text-align: left; font-family: var(--mono); font-weight: 400; font-size: 0.75rem; color: var(--muted); border-bottom: 1px solid var(--ink); padding: 6px 8px; }
 .lean-history td { border-bottom: 1px solid var(--rule); padding: 6px 8px; }
-.lean-history .num { text-align: right; font-variant-numeric: tabular-nums; }
+.lean-history .fig { text-align: right; font-variant-numeric: tabular-nums; }

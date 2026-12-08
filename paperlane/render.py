@@ -913,8 +913,8 @@ def history_html(hist):
         lines = "" if h.get("lean_lines") is None else f"{h['lean_lines']:,}"
         rows.append(f'<tr><td class="mono">{esc((h.get("checked_at") or "")[:10])}</td>'
                     f'<td class="mono">{esc((h.get("commit") or "")[:8])}</td><td>{esc(h.get("status") or "")}</td>'
-                    f'<td class="num">{h.get("sorries") or 0}</td><td class="num">{d.get("theorems", "")}</td>'
-                    f'<td class="num">{lines}</td></tr>')
+                    f'<td class="fig">{h.get("sorries") or 0}</td><td class="fig">{d.get("theorems", "")}</td>'
+                    f'<td class="fig">{lines}</td></tr>')
     return ('<h2>History</h2><p>Every check of this project, newest first. A new commit on the default branch is built again within a few days.</p>'
             '<table class="lean-history"><thead><tr><th>checked</th><th>commit</th><th>result</th><th>sorry</th><th>theorems</th><th>lines</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table>')
