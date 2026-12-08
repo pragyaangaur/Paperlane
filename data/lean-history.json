@@ -57,6 +57,48 @@
    "axiom_count": null
   }
  ],
+ "Aargau/petersen-asymptotic-rank": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "d532187323bdef4e75af0778c5a5aa50dbc97e3c",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 227,
+   "declarations": {
+    "theorems": 7,
+    "definitions": 62,
+    "types": 3,
+    "axioms": 0
+   },
+   "build_seconds": 83,
+   "lean_files": 3,
+   "lean_lines": 2493,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  }
+ ],
+ "Altifina-Dev/conformability-lean": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "82218031cd5cddf7e9720061a0f56093ab61151a",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 4895,
+   "declarations": {
+    "theorems": 913,
+    "definitions": 283,
+    "types": 27,
+    "axioms": 0
+   },
+   "build_seconds": 462,
+   "lean_files": 464,
+   "lean_lines": 44979,
+   "toolchain": "leanprover/lean4:v4.34.1",
+   "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+   "axiom_count": 0
+  }
+ ],
  "Apsiape/domain-nonembedding": [
   {
    "checked_at": "2026-11-30T21:12:15Z",
@@ -192,6 +234,22 @@
    "lean_lines": null,
    "toolchain": null,
    "mathlib": null,
+   "axiom_count": null
+  }
+ ],
+ "Arno-Fehm/Fpt": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "2eb38d76dd71150928e1010718b60445dfc0e92c",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 1248,
+   "lean_lines": 106224,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
    "axiom_count": null
   }
  ],
@@ -466,6 +524,27 @@
    "build_seconds": 113,
    "lean_files": 84,
    "lean_lines": 13518,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": 0
+  }
+ ],
+ "HamedMousaviMath/lean4-nil-bohr-szemeredi-formalization": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "738fd8297089d7cb8dc8b7c312a5c3e652ccc36c",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 2926,
+   "declarations": {
+    "theorems": 1108,
+    "definitions": 335,
+    "types": 17,
+    "axioms": 0
+   },
+   "build_seconds": 640,
+   "lean_files": 161,
+   "lean_lines": 40040,
    "toolchain": "leanprover/lean4:v4.19.0",
    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
    "axiom_count": 0
@@ -921,6 +1000,27 @@
    "axiom_count": 0
   }
  ],
+ "SR123/square-term-bijectivity": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "7a2b1ea6004f68a40df9844a304ebddad6507493",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 421,
+   "declarations": {
+    "theorems": 65,
+    "definitions": 80,
+    "types": 4,
+    "axioms": 0
+   },
+   "build_seconds": 14,
+   "lean_files": 8,
+   "lean_lines": 1150,
+   "toolchain": "leanprover/lean4:v4.26.0",
+   "mathlib": "2df2f0150c275ad53cb3c90f7c98ec15a56a1a67",
+   "axiom_count": 0
+  }
+ ],
  "TTony2019/OptPaper": [
   {
    "checked_at": "2026-11-20T15:12:41Z",
@@ -1063,6 +1163,22 @@
    "axiom_count": 0
   }
  ],
+ "YCL95/six-vertex-airy-lean": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "9e6b8dd11ea50337a49209352a9624c0ba61f7a5",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 3341,
+   "lean_lines": 561704,
+   "toolchain": "leanprover/lean4:v4.24.0",
+   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+   "axiom_count": null
+  }
+ ],
  "YinkaiYu/pi-base-b-irrationality-exponent": [
   {
    "checked_at": "2026-12-07T20:38:13Z",
@@ -1079,6 +1195,27 @@
    "build_seconds": 1925,
    "lean_files": 873,
    "lean_lines": 97075,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  }
+ ],
+ "YinkaiYu/pi-ridout-theorem": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "cd15c3cb954bcfae74d765b29ef142d2dbb22352",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 10452,
+   "declarations": {
+    "theorems": 5458,
+    "definitions": 1991,
+    "types": 36,
+    "axioms": 0
+   },
+   "build_seconds": 1238,
+   "lean_files": 928,
+   "lean_lines": 102844,
    "toolchain": "leanprover/lean4:v4.36.0",
    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
@@ -1130,6 +1267,27 @@
    "axiom_count": null
   }
  ],
+ "adamtilepe/Kahanes-Skew-Shape-Block-Conjecture-Exponential-Transfers-and-Diagonal-Bounds-for-Order-Polynomials": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "c897e484378519bbe0304e58bec703bc8bc75b69",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 8217,
+   "declarations": {
+    "theorems": 4118,
+    "definitions": 1610,
+    "types": 22,
+    "axioms": 0
+   },
+   "build_seconds": 375,
+   "lean_files": 1,
+   "lean_lines": 104633,
+   "toolchain": "leanprover/lean4:v4.35.0-rc4",
+   "mathlib": "1f414401f69059aa7eead47b53ee40bd38455eeb",
+   "axiom_count": 0
+  }
+ ],
  "adamtilepe/RootedTrailTrapHeterogeneousBouquets": [
   {
    "checked_at": "2026-11-02T06:31:11Z",
@@ -1160,6 +1318,27 @@
    "toolchain": "leanprover/lean4:v4.34.0-rc2",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "ai-math-edu-lab/BurnsideOdd": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "bbc11672f5efd803257e02ed103f8b1320585f98",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 29914,
+   "declarations": {
+    "theorems": 5371,
+    "definitions": 1260,
+    "types": 98,
+    "axioms": 0
+   },
+   "build_seconds": 3103,
+   "lean_files": 702,
+   "lean_lines": 196170,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
   }
  ],
  "akuncu/MaxCoeff": [
@@ -1717,6 +1896,27 @@
    "lean_lines": 349468,
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  }
+ ],
+ "daizisheng/erdos-168": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "4e5caecd7ae3fc5f0a2bd89462fbe74a692caa77",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 3737,
+   "declarations": {
+    "theorems": 419,
+    "definitions": 1115,
+    "types": 7,
+    "axioms": 0
+   },
+   "build_seconds": 160,
+   "lean_files": 20,
+   "lean_lines": 12669,
+   "toolchain": "leanprover/lean4:v4.29.0-rc6",
+   "mathlib": null,
    "axiom_count": 0
   }
  ],
@@ -3804,6 +4004,27 @@
    "axiom_count": 0
   }
  ],
+ "psuarezserrato/PositiveRoughRicci-Polytopes": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "7c37ab12dc072f6ce917a7e78fe459b6d0353122",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 14361,
+   "declarations": {
+    "theorems": 2976,
+    "definitions": 1506,
+    "types": 33,
+    "axioms": 0
+   },
+   "build_seconds": 4032,
+   "lean_files": 179,
+   "lean_lines": 230141,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  }
+ ],
  "pxwu24/additivity-of-classical-communication": [
   {
    "checked_at": "2026-10-30T13:51:27Z",
@@ -4289,6 +4510,27 @@
    "axiom_count": null
   }
  ],
+ "takayuki-koike-math/ueda-type-linearization-for-singular-curves": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "0409621b26163ebdd4a39d6f710a0d99fa247510",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 455,
+   "declarations": {
+    "theorems": 201,
+    "definitions": 38,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 22,
+   "lean_files": 33,
+   "lean_lines": 4860,
+   "toolchain": "leanprover/lean4:v4.37.0-rc1",
+   "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+   "axiom_count": 0
+  }
+ ],
  "tatashbar/cyclic-three-sided-small-instances": [
   {
    "checked_at": "2026-12-07T20:38:13Z",
@@ -4628,6 +4870,27 @@
    "lean_lines": 10135,
    "toolchain": "leanprover/lean4:v4.37.0-rc1",
    "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+   "axiom_count": 0
+  }
+ ],
+ "yoeldr/item-wf-lean": [
+  {
+   "checked_at": "2026-12-08T21:34:15Z",
+   "commit": "61af155fa219178ac2c76b928ca638bbb1b0f373",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 879,
+   "declarations": {
+    "theorems": 317,
+    "definitions": 105,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 42,
+   "lean_files": 17,
+   "lean_lines": 8480,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
   }
  ],
