@@ -648,6 +648,27 @@
    "axiom_count": 0
   }
  ],
+ "LeGenAI/intersection-coding-theory-cohomology": [
+  {
+   "checked_at": "2026-12-08T19:03:55Z",
+   "commit": "0c25412534413b8fad389010b6bf69a0b7621d4f",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 945,
+   "declarations": {
+    "theorems": 559,
+    "definitions": 191,
+    "types": 3,
+    "axioms": 0
+   },
+   "build_seconds": 108,
+   "lean_files": 98,
+   "lean_lines": 12109,
+   "toolchain": "leanprover/lean4:v4.29.0-rc6",
+   "mathlib": "1f3cdaa7a7f82a2e521d285b11e261110e1e1962",
+   "axiom_count": 0
+  }
+ ],
  "LeGenAI/llm_guided_EAQECC_search": [
   {
    "checked_at": "2026-11-02T06:31:11Z",
@@ -690,6 +711,25 @@
     "axioms": 0
    },
    "build_seconds": 21,
+   "lean_files": 9,
+   "lean_lines": 968,
+   "toolchain": "leanprover/lean4:v4.29.0-rc6",
+   "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T19:03:55Z",
+   "commit": "a50e612f9e635e04d0c79cb4a2c33c4f2d7df100",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 114,
+   "declarations": {
+    "theorems": 32,
+    "definitions": 34,
+    "types": 3,
+    "axioms": 0
+   },
+   "build_seconds": 31,
    "lean_files": 9,
    "lean_lines": 968,
    "toolchain": "leanprover/lean4:v4.29.0-rc6",
@@ -3270,6 +3310,25 @@
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T19:03:55Z",
+   "commit": "6061bbd99f2eb1a2e0be82a55ee0be69c05cb510",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9187,
+   "declarations": {
+    "theorems": 2430,
+    "definitions": 295,
+    "types": 16,
+    "axioms": 0
+   },
+   "build_seconds": 1623,
+   "lean_files": 682,
+   "lean_lines": 157517,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
   }
  ],
  "nitromannitol/FPP-variance": [
@@ -3352,6 +3411,25 @@
     "axioms": 0
    },
    "build_seconds": 887,
+   "lean_files": 1007,
+   "lean_lines": 149476,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T19:03:55Z",
+   "commit": "82e32bca635d248c1464af45f990ddc5e19602ac",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9407,
+   "declarations": {
+    "theorems": 5279,
+    "definitions": 1182,
+    "types": 46,
+    "axioms": 0
+   },
+   "build_seconds": 1023,
    "lean_files": 1007,
    "lean_lines": 149476,
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
@@ -3473,6 +3551,25 @@
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T19:03:55Z",
+   "commit": "c5c6137b5005aa7af830ed3ab8fe2084e207df79",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 5984,
+   "declarations": {
+    "theorems": 3229,
+    "definitions": 455,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 1556,
+   "lean_files": 637,
+   "lean_lines": 95808,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
   }
  ],
  "nitromannitol/stationary-harmonic-lean": [
@@ -3508,6 +3605,25 @@
     "axioms": 0
    },
    "build_seconds": 561,
+   "lean_files": 170,
+   "lean_lines": 76463,
+   "toolchain": "leanprover/lean4:v4.32.0",
+   "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T19:03:55Z",
+   "commit": "55c781d946807b35e7b972c8bc282338e2ad8372",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 8126,
+   "declarations": {
+    "theorems": 3916,
+    "definitions": 928,
+    "types": 32,
+    "axioms": 0
+   },
+   "build_seconds": 600,
    "lean_files": 170,
    "lean_lines": 76463,
    "toolchain": "leanprover/lean4:v4.32.0",
