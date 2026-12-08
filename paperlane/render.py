@@ -948,6 +948,11 @@ def lean_repo_html(r, papers, kept, base, built, lic=None, hist=None):
         rows.append(("challenge", f'{n} sorry warning{"s" if n != 1 else ""} in a statements-only file (the Palomar challenge named in <span class="mono">comparator.json</span>, or a file called Challenge or Statements), which states theorems with <code>sorry</code> on purpose. They are not counted, because other modules hold the proofs.'))
     if r["status"] in ("builds", "sorry"):
         rows.append(("axioms", axioms_html(r)))
+    if r.get("reports"):
+        ref = r.get("commit") or "HEAD"
+        kind = lambda a: "blob" if "." in a.rsplit("/", 1)[-1] else "tree"
+        links = ", ".join(f'<a class="mono" href="https://github.com/{esc(repo)}/{kind(a)}/{esc(ref)}/{esc(a)}" target="_blank" rel="noopener">{esc(a)}</a>' for a in r["reports"])
+        rows.append(("report", f'{links} <span class="mono faint">(the authors\' own verification report, not read by Paperlane)</span>'))
     if r.get("path"):
         rows.append(("folder", f'<span class="mono">{esc(r["path"])}</span>'))
     if size_html(r):
@@ -1025,7 +1030,7 @@ def lean_index_html(results, papers_of, kept, base, built):
 
 
 LEAN_FIELDS = ("status", "sorries", "theorems", "declarations", "axioms", "axiom_note", "reason", "lean_errors", "detail",
-               "commit", "source", "toolchain", "mathlib", "path", "assumptions", "lean_files", "lean_lines",
+               "commit", "source", "toolchain", "mathlib", "path", "assumptions", "reports", "lean_files", "lean_lines",
                "build_seconds", "checked_at", "run")
 
 
