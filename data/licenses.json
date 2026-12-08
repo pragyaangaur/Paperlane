@@ -125,6 +125,12 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/KoksalBerkay/bounded-integrated-discrepancy/blob/main/LICENSE"
  },
+ "LeGenAI/intersection-coding-theory-cohomology": {
+  "checked_at": "2026-12-08T19:03:57Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/LeGenAI/intersection-coding-theory-cohomology/blob/main/LICENSE"
+ },
  "LeGenAI/llm_guided_EAQECC_search": {
   "checked_at": "2026-11-19T15:39:44Z",
   "spdx": "MIT",
