@@ -1183,6 +1183,25 @@
    "toolchain": "leanprover/lean4:v4.33.1",
    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T07:22:45Z",
+   "commit": "fb5aa26314e572a948b386fb2610a8c143ce55d6",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 392,
+   "declarations": {
+    "theorems": 189,
+    "definitions": 70,
+    "types": 2,
+    "axioms": 0
+   },
+   "build_seconds": 24,
+   "lean_files": 27,
+   "lean_lines": 3641,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+   "axiom_count": 0
   }
  ],
  "anastasiosfragkosmath/Pointwise-Ergodic-Theorems-Along-floor-p-c-Palomar-Submission": [

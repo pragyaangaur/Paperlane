@@ -1037,11 +1037,11 @@
  "alexlegeartis/RudinConjecture": {
   "repo": "alexlegeartis/RudinConjecture",
   "path": "lean",
-  "commit": "cf80b3fe137d004675a69ae360ed6f1a9cf80534",
+  "commit": "fb5aa26314e572a948b386fb2610a8c143ce55d6",
   "toolchain": "leanprover/lean4:v4.33.1",
   "status": "builds",
   "sorries": 0,
-  "seconds": 134,
+  "seconds": 118,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -1049,21 +1049,21 @@
   "lean_errors": 0,
   "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
   "source": "default branch",
-  "theorems": 370,
+  "theorems": 392,
   "axioms": [],
   "axiom_note": "",
   "declarations": {
-   "theorems": 180,
-   "definitions": 69,
+   "theorems": 189,
+   "definitions": 70,
    "types": 2,
    "axioms": 0
   },
-  "lean_files": 26,
-  "lean_lines": 3230,
-  "build_seconds": 26,
+  "lean_files": 27,
+  "lean_lines": 3641,
+  "build_seconds": 24,
   "challenge_sorries": 0,
-  "checked_at": "2026-11-30T21:12:15Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46497091071"
+  "checked_at": "2026-12-08T07:22:45Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48009254481"
  },
  "anastasiosfragkosmath/Pointwise-Ergodic-Theorems-Along-floor-p-c-Palomar-Submission": {
   "repo": "anastasiosfragkosmath/Pointwise-Ergodic-Theorems-Along-floor-p-c-Palomar-Submission",
