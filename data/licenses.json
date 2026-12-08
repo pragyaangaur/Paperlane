@@ -5,6 +5,18 @@
   "name": "BSD 3-Clause \"New\" or \"Revised\" License",
   "url": "https://github.com/ANRGUSC/TINA/blob/main/LICENSE"
  },
+ "Aargau/petersen-asymptotic-rank": {
+  "checked_at": "2026-12-08T21:34:17Z",
+  "spdx": "other",
+  "name": "a licence GitHub could not identify",
+  "url": "https://github.com/Aargau/petersen-asymptotic-rank/blob/main/LICENSE"
+ },
+ "Altifina-Dev/conformability-lean": {
+  "checked_at": "2026-12-08T21:34:18Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
  "Apsiape/domain-nonembedding": {
   "checked_at": "2026-11-30T21:12:17Z",
   "spdx": "MIT",
@@ -22,6 +34,12 @@
   "spdx": "MIT",
   "name": "MIT License",
   "url": "https://github.com/Apsiape/perfect-play-arithmetical-hierarchy/blob/main/LICENSE-MIT.txt"
+ },
+ "Arno-Fehm/Fpt": {
+  "checked_at": "2026-12-08T21:34:18Z",
+  "spdx": null,
+  "name": null,
+  "url": null
  },
  "Arthur742Ramos/TopologicalComputationalPaths": {
   "checked_at": "2026-11-19T15:39:26Z",
@@ -88,6 +106,12 @@
   "spdx": null,
   "name": null,
   "url": null
+ },
+ "HamedMousaviMath/lean4-nil-bohr-szemeredi-formalization": {
+  "checked_at": "2026-12-08T21:34:18Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/HamedMousaviMath/lean4-nil-bohr-szemeredi-formalization/blob/main/LICENSE"
  },
  "HamedMousaviMath/lean4-paper-On-Distribution-of-Prime-Squares-formalization": {
   "checked_at": "2026-11-19T15:39:38Z",
@@ -179,6 +203,12 @@
   "name": "MIT License",
   "url": "https://github.com/MinjaePark-Math/antichain-lean/blob/main/LICENSE"
  },
+ "SR123/square-term-bijectivity": {
+  "checked_at": "2026-12-08T21:34:19Z",
+  "spdx": "other",
+  "name": "a licence GitHub could not identify",
+  "url": "https://github.com/SR123/square-term-bijectivity/blob/main/LICENSE.md"
+ },
  "TTony2019/OptPaper": {
   "checked_at": "2026-11-20T15:12:43Z",
   "spdx": null,
@@ -209,11 +239,23 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/XinyuanXie-hub/BooleanThreshold/blob/main/LICENSE"
  },
+ "YCL95/six-vertex-airy-lean": {
+  "checked_at": "2026-12-08T21:34:19Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
  "YinkaiYu/pi-base-b-irrationality-exponent": {
   "checked_at": "2026-12-07T20:38:16Z",
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/YinkaiYu/pi-base-b-irrationality-exponent/blob/main/LICENSE"
+ },
+ "YinkaiYu/pi-ridout-theorem": {
+  "checked_at": "2026-12-08T21:34:19Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/YinkaiYu/pi-ridout-theorem/blob/main/LICENSE"
  },
  "adamtilepe/Annular_Counterexamples_and_Skew-Shape_Block_Identities": {
   "checked_at": "2026-11-19T15:39:53Z",
@@ -227,6 +269,12 @@
   "name": null,
   "url": null
  },
+ "adamtilepe/Kahanes-Skew-Shape-Block-Conjecture-Exponential-Transfers-and-Diagonal-Bounds-for-Order-Polynomials": {
+  "checked_at": "2026-12-08T21:34:19Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
  "adamtilepe/RootedTrailTrapHeterogeneousBouquets": {
   "checked_at": "2026-11-19T15:39:57Z",
   "spdx": null,
@@ -235,6 +283,12 @@
  },
  "aguevara22/gluon-knot-lean": {
   "checked_at": "2026-11-19T15:39:58Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "ai-math-edu-lab/BurnsideOdd": {
+  "checked_at": "2026-12-08T21:34:20Z",
   "spdx": null,
   "name": null,
   "url": null
@@ -310,6 +364,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/chenle02/stratonovich-ham-second-moment-lean/blob/main/LICENSE"
+ },
+ "daizisheng/erdos-168": {
+  "checked_at": "2026-12-08T21:34:20Z",
+  "spdx": null,
+  "name": null,
+  "url": null
  },
  "david44hello/paper_erdos-1974-distance-product": {
   "checked_at": "2026-12-03T07:33:37Z",
@@ -653,6 +713,12 @@
   "name": "MIT License",
   "url": "https://github.com/pragyaangaur/Polyhex-Hull/blob/main/LICENSE"
  },
+ "psuarezserrato/PositiveRoughRicci-Polytopes": {
+  "checked_at": "2026-12-08T21:34:20Z",
+  "spdx": "other",
+  "name": "a licence GitHub could not identify",
+  "url": "https://github.com/psuarezserrato/PositiveRoughRicci-Polytopes/blob/main/LICENSE.md"
+ },
  "pxwu24/additivity-of-classical-communication": {
   "checked_at": "2026-11-19T15:41:38Z",
   "spdx": null,
@@ -736,6 +802,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/sun123zxy/ninegates-lean4/blob/master/LICENSE"
+ },
+ "takayuki-koike-math/ueda-type-linearization-for-singular-curves": {
+  "checked_at": "2026-12-08T21:34:21Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/takayuki-koike-math/ueda-type-linearization-for-singular-curves/blob/main/LICENSE"
  },
  "tatashbar/cyclic-three-sided-small-instances": {
   "checked_at": "2026-12-07T20:38:17Z",
@@ -826,6 +898,12 @@
   "spdx": null,
   "name": null,
   "url": null
+ },
+ "yoeldr/item-wf-lean": {
+  "checked_at": "2026-12-08T21:34:21Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/yoeldr/item-wf-lean/blob/main/LICENSE"
  },
  "ywatanabex/bp-degree-syzygies-lean": {
   "checked_at": "2026-11-19T15:42:11Z",
