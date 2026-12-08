@@ -585,14 +585,17 @@
  "LeGenAI/nmds-four-designs": {
   "repo": "LeGenAI/nmds-four-designs",
   "path": "lean",
-  "commit": "48a367aa11e45825ef4a25ccb4d7f8613aa8025e",
+  "commit": "1280bb307a5edf579c26fb914ecb304e5dfd9a9b",
   "toolchain": "leanprover/lean4:v4.29.0-rc6",
   "status": "builds",
   "sorries": 0,
-  "seconds": 479,
+  "seconds": 421,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
+  "reports": [
+   "verification"
+  ],
   "reason": null,
   "lean_errors": 0,
   "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
@@ -615,13 +618,10 @@
   },
   "lean_files": 46,
   "lean_lines": 15301,
-  "build_seconds": 288,
+  "build_seconds": 308,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-03T07:33:33Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/47045687873",
-  "reports": [
-   "verification"
-  ]
+  "checked_at": "2026-12-08T14:32:35Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48070174973"
  },
  "LexiaoLai/Nonsmooth-BFGS-Nonstationary": {
   "repo": "LexiaoLai/Nonsmooth-BFGS-Nonstationary",
@@ -2326,10 +2326,13 @@
   "toolchain": "leanprover/lean4:v4.24.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 3798,
+  "seconds": 3711,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
+  "reports": [
+   "lean/verification"
+  ],
   "reason": null,
   "lean_errors": 0,
   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
@@ -2345,10 +2348,10 @@
   },
   "lean_files": 2675,
   "lean_lines": 657387,
-  "build_seconds": 3682,
+  "build_seconds": 3604,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-01T12:22:49Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46634688607"
+  "checked_at": "2026-12-08T14:32:35Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48070174973"
  },
  "mtoenisk/hereditary-atomicity-and-accp": {
   "repo": "mtoenisk/hereditary-atomicity-and-accp",
@@ -2747,12 +2750,13 @@
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 182,
+  "seconds": 136,
   "detail": "",
   "minutes": 90,
   "assumptions": [
    "scripts/Axioms.lean"
   ],
+  "reports": [],
   "reason": null,
   "lean_errors": 0,
   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
@@ -2768,10 +2772,10 @@
   },
   "lean_files": 24,
   "lean_lines": 3395,
-  "build_seconds": 78,
+  "build_seconds": 63,
   "challenge_sorries": 3,
-  "checked_at": "2026-12-01T12:22:49Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46634688607"
+  "checked_at": "2026-12-08T14:32:35Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48070174973"
  },
  "pxwu24/additivity-of-classical-communication": {
   "repo": "pxwu24/additivity-of-classical-communication",

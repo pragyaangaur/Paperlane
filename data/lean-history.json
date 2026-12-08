@@ -735,6 +735,25 @@
    "toolchain": "leanprover/lean4:v4.29.0-rc6",
    "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
    "axiom_count": 6
+  },
+  {
+   "checked_at": "2026-12-08T14:32:35Z",
+   "commit": "1280bb307a5edf579c26fb914ecb304e5dfd9a9b",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1906,
+   "declarations": {
+    "theorems": 688,
+    "definitions": 126,
+    "types": 1,
+    "axioms": 6
+   },
+   "build_seconds": 308,
+   "lean_files": 46,
+   "lean_lines": 15301,
+   "toolchain": "leanprover/lean4:v4.29.0-rc6",
+   "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
+   "axiom_count": 6
   }
  ],
  "LexiaoLai/Nonsmooth-BFGS-Nonstationary": [
@@ -2869,6 +2888,25 @@
    "toolchain": "leanprover/lean4:v4.24.0",
    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T14:32:35Z",
+   "commit": "e38e63f9c312ca8189fef6e3f1f01899a9df18a4",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 62509,
+   "declarations": {
+    "theorems": 25158,
+    "definitions": 2201,
+    "types": 39,
+    "axioms": 0
+   },
+   "build_seconds": 3604,
+   "lean_files": 2675,
+   "lean_lines": 657387,
+   "toolchain": "leanprover/lean4:v4.24.0",
+   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+   "axiom_count": 0
   }
  ],
  "mtoenisk/hereditary-atomicity-and-accp": [
@@ -3624,6 +3662,25 @@
     "axioms": 0
    },
    "build_seconds": 78,
+   "lean_files": 24,
+   "lean_lines": 3395,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T14:32:35Z",
+   "commit": "5753f1dae48276a630db6d70a0ec6ec6280cd6fc",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 990,
+   "declarations": {
+    "theorems": 185,
+    "definitions": 62,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 63,
    "lean_files": 24,
    "lean_lines": 3395,
    "toolchain": "leanprover/lean4:v4.35.0",
