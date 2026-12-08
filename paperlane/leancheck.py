@@ -426,6 +426,30 @@ def assumption_files(src):
     return found[:MAX_ASSUMPTION_FILES]
 
 
+# The author's own verification report: a folder such as verification/ or comparator-report/, or a file
+# such as VERIFICATION.md. Paperlane links to it from the build page and does not read it.
+REPORT_DIR_RE = re.compile(r"(?i)^(verifications?|verification[-_]reports?|comparator([-_ ]?(reports?|receipts?|results?))?|audit|reports?)$")
+REPORT_FILE_RE = re.compile(r"(?i)^(verification|comparator[-_]?report|audit[-_]?report)\.(md|pdf|txt)$")
+MAX_REPORTS = 3
+
+
+def report_paths(src):
+    """Paths, relative to the repository, of the author's own verification reports (a folder or a file)."""
+    found = []
+    for root, dirs, files in os.walk(src):
+        rel = os.path.relpath(root, src)
+        depth = 0 if rel == "." else rel.count(os.sep) + 1
+        dirs[:] = sorted(d for d in dirs if not d.startswith(".") and d not in ("build", "node_modules") and d.lower() not in OLD_DIRS and depth < 2)
+        for d in dirs:
+            if REPORT_DIR_RE.match(d):
+                found.append(os.path.relpath(os.path.join(root, d), src).replace(os.sep, "/"))
+        for name in sorted(files):
+            if REPORT_FILE_RE.match(name):
+                found.append(os.path.relpath(os.path.join(root, name), src).replace(os.sep, "/"))
+    found.sort(key=lambda f: (f.count("/"), f))
+    return found[:MAX_REPORTS]
+
+
 def sh_retry(cmd, tries=3, wait=30, **kw):
     """sh() again after a pause when a download fails, since Lean's servers sometimes refuse a connection."""
     for i in range(tries):
@@ -471,6 +495,7 @@ def run(repo, path, out, build_minutes=60, url=None):
         return finish("error", "the repository could not be cloned")
     result["commit"] = subprocess.run(["git", "rev-parse", "HEAD"], cwd=src, capture_output=True, text=True).stdout.strip()
     result["assumptions"] = assumption_files(src)
+    result["reports"] = report_paths(src)
     proj = src / path if path else src
     tc = proj / "lean-toolchain"
     if not tc.is_file():
@@ -523,6 +548,7 @@ def clean(r):
         "detail": re.sub(r"[^\w .,:'()-]", "", str(r.get("detail") or ""))[:200],
         "minutes": max(0, min(int(r.get("minutes") or FIRST_MINUTES), 360)),
         "assumptions": [a for a in (r.get("assumptions") or []) if isinstance(a, str) and a and PATH_RE.match(a) and ".." not in a][:MAX_ASSUMPTION_FILES],
+        "reports": [a for a in (r.get("reports") or []) if isinstance(a, str) and a and PATH_RE.match(a) and ".." not in a][:MAX_REPORTS],
         "reason": r["reason"] if r.get("reason") in REASONS and r["status"] == "fails" else None,
         "lean_errors": max(0, min(int(r.get("lean_errors") or 0), 100000)) if r["status"] == "fails" else 0,
         "mathlib": r["mathlib"] if isinstance(r.get("mathlib"), str) and re.fullmatch(r"[0-9a-f]{7,40}", r["mathlib"]) else None,
