@@ -1198,6 +1198,25 @@
    "toolchain": "leanprover/lean4:v4.36.0",
    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T22:04:31Z",
+   "commit": "9b4e21975e43765af5216efa79ad3649b7512a94",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9687,
+   "declarations": {
+    "theorems": 5242,
+    "definitions": 1867,
+    "types": 28,
+    "axioms": 0
+   },
+   "build_seconds": 1469,
+   "lean_files": 873,
+   "lean_lines": 97075,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
   }
  ],
  "YinkaiYu/pi-ridout-theorem": [
@@ -1710,6 +1729,25 @@
    "toolchain": "leanprover/lean4:v4.19.0",
    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
    "axiom_count": 1
+  },
+  {
+   "checked_at": "2026-12-08T22:04:31Z",
+   "commit": "3ee27a2ae6848fc5420ec4d4ad4fecd9ced58150",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1639,
+   "declarations": {
+    "theorems": 375,
+    "definitions": 173,
+    "types": 25,
+    "axioms": 0
+   },
+   "build_seconds": 98,
+   "lean_files": 85,
+   "lean_lines": 16085,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": 1
   }
  ],
  "chenle02/stratonovich-ham-second-moment-lean": [
@@ -2135,6 +2173,25 @@
    "toolchain": "leanprover/lean4:v4.36.0",
    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T22:04:31Z",
+   "commit": "c4487f24f92b00d70eaec0fc8b60f154fc895d17",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 13229,
+   "declarations": {
+    "theorems": 841,
+    "definitions": 3351,
+    "types": 160,
+    "axioms": 0
+   },
+   "build_seconds": 885,
+   "lean_files": 576,
+   "lean_lines": 95226,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
   }
  ],
  "ehariri/optimal-matrix-completion": [
@@ -2435,6 +2492,25 @@
    "toolchain": "leanprover/lean4:v4.36.0",
    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T22:04:31Z",
+   "commit": "cb1cf26534e8203c1bca873de452a6da29081000",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 9423,
+   "declarations": {
+    "theorems": 4752,
+    "definitions": 1425,
+    "types": 41,
+    "axioms": 0
+   },
+   "build_seconds": 526,
+   "lean_files": 730,
+   "lean_lines": 164224,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
   }
  ],
  "jacopoborga/DLQG1-bipolar-triangulations-Lean": [
@@ -2642,6 +2718,25 @@
     "axioms": 0
    },
    "build_seconds": 97,
+   "lean_files": 2722,
+   "lean_lines": 719060,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T22:04:31Z",
+   "commit": "8ef5a94c5e4e969f129d42a097a1ea35baf4096f",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 807,
+   "declarations": {
+    "theorems": 329,
+    "definitions": 201,
+    "types": 10,
+    "axioms": 0
+   },
+   "build_seconds": 76,
    "lean_files": 2722,
    "lean_lines": 719060,
    "toolchain": "leanprover/lean4:v4.35.0",
@@ -4535,6 +4630,25 @@
   {
    "checked_at": "2026-12-07T20:38:13Z",
    "commit": "c19b5258095cee9c413292c2b63b3c78c1875308",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 129,
+   "declarations": {
+    "theorems": 33,
+    "definitions": 33,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 22,
+   "lean_files": 10,
+   "lean_lines": 1195,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": null,
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-08T22:04:31Z",
+   "commit": "26096ebed06383ef130cb458f2cb17471c94c7b1",
    "status": "builds",
    "sorries": 0,
    "theorems": 129,
