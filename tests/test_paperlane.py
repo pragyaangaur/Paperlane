@@ -478,3 +478,14 @@ class FinalCheckTest(unittest.TestCase):
 
     def test_stored_issue_passes(self):
         self.assertEqual(self.run_check(date(2026, 12, 8), ["2026-12-08"], [{"id": "2612.00001"}]), 0)
+
+
+class ReportPathsTest(unittest.TestCase):
+    def test_finds_verification_folder_and_file(self):
+        import tempfile, os
+        from paperlane import leancheck
+        with tempfile.TemporaryDirectory() as t:
+            for f in ("verification/README.md", "lean/ComparatorChallenges/X.json", "lean/A.lean", "VERIFICATION.md", "history/verification/old.md"):
+                os.makedirs(os.path.dirname(os.path.join(t, f)), exist_ok=True)
+                open(os.path.join(t, f), "w").close()
+            self.assertEqual(leancheck.report_paths(t), ["VERIFICATION.md", "verification"])
