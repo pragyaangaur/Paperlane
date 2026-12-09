@@ -753,14 +753,16 @@
  "LeGenAI/nmds-four-designs": {
   "repo": "LeGenAI/nmds-four-designs",
   "path": "lean",
-  "commit": "1280bb307a5edf579c26fb914ecb304e5dfd9a9b",
+  "commit": "bfab501f24fe9bc7505f185bef254854bde01b3a",
   "toolchain": "leanprover/lean4:v4.29.0-rc6",
   "status": "builds",
   "sorries": 0,
-  "seconds": 421,
+  "seconds": 262,
   "detail": "",
   "minutes": 90,
-  "assumptions": [],
+  "assumptions": [
+   "AXIOMS.md"
+  ],
   "reports": [
    "verification"
   ],
@@ -786,10 +788,10 @@
   },
   "lean_files": 46,
   "lean_lines": 15301,
-  "build_seconds": 308,
+  "build_seconds": 178,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-08T14:32:35Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48070174973"
+  "checked_at": "2026-12-09T05:29:35Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48233456801"
  },
  "LexiaoLai/Nonsmooth-BFGS-Nonstationary": {
   "repo": "LexiaoLai/Nonsmooth-BFGS-Nonstationary",
@@ -1973,10 +1975,11 @@
   "toolchain": "leanprover/lean4:v4.36.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 147,
+  "seconds": 178,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
+  "reports": [],
   "reason": null,
   "lean_errors": 0,
   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
@@ -1992,10 +1995,10 @@
   },
   "lean_files": 6,
   "lean_lines": 2579,
-  "build_seconds": 67,
+  "build_seconds": 88,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-01T12:22:49Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46634688607"
+  "checked_at": "2026-12-09T05:29:35Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48233456801"
  },
  "haruhisa-enomoto/third-brauer-thrall-conjecture": {
   "repo": "haruhisa-enomoto/third-brauer-thrall-conjecture",
@@ -2333,10 +2336,11 @@
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1256,
+  "seconds": 1263,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
+  "reports": [],
   "reason": null,
   "lean_errors": 0,
   "mathlib": null,
@@ -2352,10 +2356,10 @@
   },
   "lean_files": 872,
   "lean_lines": 149503,
-  "build_seconds": 1240,
+  "build_seconds": 1243,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-01T12:22:49Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46634688607"
+  "checked_at": "2026-12-09T05:29:35Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48233456801"
  },
  "liuweid95-hash/ctln-unbounded-thresholds": {
   "repo": "liuweid95-hash/ctln-unbounded-thresholds",
@@ -3915,12 +3919,13 @@
   "toolchain": "leanprover/lean4:v4.37.0-rc1",
   "status": "builds",
   "sorries": 0,
-  "seconds": 338,
+  "seconds": 353,
   "detail": "",
   "minutes": 90,
   "assumptions": [
    "SteinTomasCircle/Axioms.lean"
   ],
+  "reports": [],
   "reason": null,
   "lean_errors": 0,
   "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
@@ -3936,10 +3941,10 @@
   },
   "lean_files": 41,
   "lean_lines": 10135,
-  "build_seconds": 179,
+  "build_seconds": 182,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-01T12:22:49Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46634688607"
+  "checked_at": "2026-12-09T05:29:35Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48233456801"
  },
  "yoeldr/item-wf-lean": {
   "repo": "yoeldr/item-wf-lean",

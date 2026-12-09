@@ -887,6 +887,25 @@
    "toolchain": "leanprover/lean4:v4.29.0-rc6",
    "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
    "axiom_count": 6
+  },
+  {
+   "checked_at": "2026-12-09T05:29:35Z",
+   "commit": "bfab501f24fe9bc7505f185bef254854bde01b3a",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1906,
+   "declarations": {
+    "theorems": 688,
+    "definitions": 126,
+    "types": 1,
+    "axioms": 6
+   },
+   "build_seconds": 178,
+   "lean_files": 46,
+   "lean_lines": 15301,
+   "toolchain": "leanprover/lean4:v4.29.0-rc6",
+   "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
+   "axiom_count": 6
   }
  ],
  "LexiaoLai/Nonsmooth-BFGS-Nonstationary": [
@@ -2448,6 +2467,25 @@
    "toolchain": "leanprover/lean4:v4.36.0",
    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-09T05:29:35Z",
+   "commit": "10d366bd634746f171b52848dcc120b3027976a4",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 384,
+   "declarations": {
+    "theorems": 179,
+    "definitions": 63,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 88,
+   "lean_files": 6,
+   "lean_lines": 2579,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
   }
  ],
  "haruhisa-enomoto/third-brauer-thrall-conjecture": [
@@ -2886,6 +2924,25 @@
     "axioms": 0
    },
    "build_seconds": 1240,
+   "lean_files": 872,
+   "lean_lines": 149503,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": null,
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-09T05:29:35Z",
+   "commit": "3d638de1772cea16c6c4a9e111aa32e2c72282bf",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 16143,
+   "declarations": {
+    "theorems": 3487,
+    "definitions": 1244,
+    "types": 71,
+    "axioms": 0
+   },
+   "build_seconds": 1243,
    "lean_files": 872,
    "lean_lines": 149503,
    "toolchain": "leanprover/lean4:v4.35.0",
@@ -5008,6 +5065,25 @@
     "axioms": 0
    },
    "build_seconds": 179,
+   "lean_files": 41,
+   "lean_lines": 10135,
+   "toolchain": "leanprover/lean4:v4.37.0-rc1",
+   "mathlib": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-09T05:29:35Z",
+   "commit": "12acd609393af20280099a088e3b185a3d040720",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 934,
+   "declarations": {
+    "theorems": 447,
+    "definitions": 122,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 182,
    "lean_files": 41,
    "lean_lines": 10135,
    "toolchain": "leanprover/lean4:v4.37.0-rc1",
