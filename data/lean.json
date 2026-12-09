@@ -992,11 +992,11 @@
   "path": "erdos-distinct-cycle-lengths/asymptotic-constant/lean",
   "commit": "8c30e818ec8059ae048d1417c60ca17804f2076b",
   "toolchain": "leanprover/lean4:v4.34.1",
-  "status": "timeout",
+  "status": "builds",
   "sorries": 0,
-  "seconds": 5487,
-  "detail": "lake build ran for more than 90 minutes",
-  "minutes": 90,
+  "seconds": 11861,
+  "detail": "",
+  "minutes": 300,
   "assumptions": [],
   "reports": [
    "two-colour-crossing-complete-geometric-graphs/verification"
@@ -1007,14 +1007,14 @@
   "source": "default branch",
   "theorems": null,
   "axioms": null,
-  "axiom_note": "",
+  "axiom_note": "the axiom check could not run",
   "declarations": null,
   "lean_files": 8049,
   "lean_lines": 1999692,
-  "build_seconds": 5400,
+  "build_seconds": 11762,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-09T07:34:01Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48237246402"
+  "checked_at": "2026-12-09T12:02:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48253128033"
  },
  "RoryStolzenberg/sausage-conjecture-lean": {
   "repo": "RoryStolzenberg/sausage-conjecture-lean",
@@ -4072,11 +4072,11 @@
   "path": "",
   "commit": "b99042cf2807c231227751ef3cff767dba8ff084",
   "toolchain": "leanprover/lean4:v4.34.0",
-  "status": "timeout",
+  "status": "builds",
   "sorries": 0,
-  "seconds": 5412,
-  "detail": "lake build ran for more than 90 minutes",
-  "minutes": 90,
+  "seconds": 15901,
+  "detail": "",
+  "minutes": 300,
   "assumptions": [
    "validation/axioms.lean"
   ],
@@ -4085,16 +4085,21 @@
   "lean_errors": 0,
   "mathlib": null,
   "source": "default branch",
-  "theorems": null,
-  "axioms": null,
+  "theorems": 12472,
+  "axioms": [],
   "axiom_note": "",
-  "declarations": null,
+  "declarations": {
+   "theorems": 6293,
+   "definitions": 1454,
+   "types": 18,
+   "axioms": 0
+  },
   "lean_files": 2009,
   "lean_lines": 189446,
-  "build_seconds": 5400,
+  "build_seconds": 15854,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-09T07:34:01Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48237246402"
+  "checked_at": "2026-12-09T12:02:13Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48253128033"
  },
  "whyihaveyou/ising3d-critical-interval": {
   "repo": "whyihaveyou/ising3d-critical-interval",

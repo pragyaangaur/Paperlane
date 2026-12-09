@@ -1089,6 +1089,20 @@
    "toolchain": "leanprover/lean4:v4.34.1",
    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-09T12:02:13Z",
+   "commit": "8c30e818ec8059ae048d1417c60ca17804f2076b",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 11762,
+   "lean_files": 8049,
+   "lean_lines": 1999692,
+   "toolchain": "leanprover/lean4:v4.34.1",
+   "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+   "axiom_count": null
   }
  ],
  "RoryStolzenberg/sausage-conjecture-lean": [
@@ -5140,6 +5154,25 @@
    "toolchain": "leanprover/lean4:v4.34.0",
    "mathlib": null,
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-09T12:02:13Z",
+   "commit": "b99042cf2807c231227751ef3cff767dba8ff084",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 12472,
+   "declarations": {
+    "theorems": 6293,
+    "definitions": 1454,
+    "types": 18,
+    "axioms": 0
+   },
+   "build_seconds": 15854,
+   "lean_files": 2009,
+   "lean_lines": 189446,
+   "toolchain": "leanprover/lean4:v4.34.0",
+   "mathlib": null,
+   "axiom_count": 0
   }
  ],
  "whyihaveyou/ising3d-critical-interval": [
