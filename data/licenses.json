@@ -71,6 +71,12 @@
   "name": null,
   "url": null
  },
+ "DaidipyaMathur/ISP-LP": {
+  "checked_at": "2026-12-09T07:34:03Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/DaidipyaMathur/ISP-LP/blob/main/LICENSE"
+ },
  "DataDotFoundation/Hook-RH": {
   "checked_at": "2026-12-03T07:33:36Z",
   "spdx": "Apache-2.0",
@@ -100,6 +106,12 @@
   "spdx": "MIT",
   "name": "MIT License",
   "url": "https://github.com/FormalCert-AI/llm2cert/blob/main/LICENSE"
+ },
+ "Gabo-Naj/dyck-paths-mixing": {
+  "checked_at": "2026-12-09T07:34:03Z",
+  "spdx": null,
+  "name": null,
+  "url": null
  },
  "HamedMousaviMath/Lean-Formalization-Polynomial-Configurations-and-Pointwise-Averages-Along-Piatetski--Shapiro-Primes": {
   "checked_at": "2026-11-19T15:39:37Z",
@@ -203,6 +215,24 @@
   "name": "MIT License",
   "url": "https://github.com/MinjaePark-Math/antichain-lean/blob/main/LICENSE"
  },
+ "Myyura/math": {
+  "checked_at": "2026-12-09T07:34:04Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "RoryStolzenberg/sausage-conjecture-lean": {
+  "checked_at": "2026-12-09T07:34:04Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/RoryStolzenberg/sausage-conjecture-lean/blob/main/LICENSE"
+ },
+ "SChen720/RainbowOddCycles": {
+  "checked_at": "2026-12-09T07:34:05Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/SChen720/RainbowOddCycles/blob/main/LICENSE"
+ },
  "SR123/square-term-bijectivity": {
   "checked_at": "2026-12-08T21:34:19Z",
   "spdx": "other",
@@ -211,6 +241,18 @@
  },
  "TTony2019/OptPaper": {
   "checked_at": "2026-11-20T15:12:43Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "Theophilus1030/bessel-ray-uniqueness": {
+  "checked_at": "2026-12-09T07:34:05Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "Tian-qing-Zhu/kunneth-twisted-hall-lean4": {
+  "checked_at": "2026-12-09T07:34:05Z",
   "spdx": null,
   "name": null,
   "url": null
@@ -401,6 +443,12 @@
   "name": "MIT License",
   "url": "https://github.com/dglasscockUML/NSF_LEAPS/blob/main/LICENSE"
  },
+ "dmpellegrino/PeTe": {
+  "checked_at": "2026-12-09T07:34:06Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
  "drjanosch42/rational_quivers": {
   "checked_at": "2026-11-19T15:40:19Z",
   "spdx": "Apache-2.0",
@@ -433,6 +481,12 @@
  },
  "ewaingwynne/conjugate-branching-lean": {
   "checked_at": "2026-11-19T15:40:34Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "ewaingwynne/directed-distance-ust": {
+  "checked_at": "2026-12-09T07:34:06Z",
   "spdx": null,
   "name": null,
   "url": null
@@ -527,6 +581,12 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/lacey-gatech/CantorSzemeredi/blob/main/LICENSE"
  },
+ "lacey-gatech/Square-Functions-Lower-Bounds-": {
+  "checked_at": "2026-12-09T07:34:06Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/lacey-gatech/Square-Functions-Lower-Bounds-/blob/main/LICENSE"
+ },
  "lacey-gatech/restricted-polynomials-lean": {
   "checked_at": "2026-11-19T15:40:50Z",
   "spdx": "Apache-2.0",
@@ -563,6 +623,12 @@
   "name": "Apache License 2.0",
   "url": "https://github.com/lukasniebel/fast_dynamo_lean/blob/main/LICENSE"
  },
+ "luyongchun339-shu/Making-Every-Graph-Clustered": {
+  "checked_at": "2026-12-09T07:34:07Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
  "magbenji/discrete-modified-gradient-lean": {
   "checked_at": "2026-11-19T15:40:54Z",
   "spdx": "Apache-2.0",
@@ -598,6 +664,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/mcoiculescu/NonUniqueEuler/blob/main/LICENSE"
+ },
+ "michael-mulligan/compression-is-all-you-need": {
+  "checked_at": "2026-12-09T07:34:07Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/michael-mulligan/compression-is-all-you-need/blob/main/LICENSE"
  },
  "mit-zardini-lab/leanncd": {
   "checked_at": "2026-12-03T07:33:38Z",
@@ -820,6 +892,12 @@
   "spdx": "MIT",
   "name": "MIT License",
   "url": "https://github.com/tilenmarc/braid-bruhat-mutation-distance/blob/main/LICENSE"
+ },
+ "tmtpapers/random--rotar-trotter": {
+  "checked_at": "2026-12-09T07:34:08Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/tmtpapers/random--rotar-trotter/blob/main/LICENSE"
  },
  "tomhutchcroft/near-critical-diffusivity": {
   "checked_at": "2026-11-24T09:51:46Z",
