@@ -376,6 +376,27 @@
    "axiom_count": 0
   }
  ],
+ "DaidipyaMathur/ISP-LP": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "41e1b5f59ca6f42261d7bac57386c64f4826d052",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 838,
+   "declarations": {
+    "theorems": 298,
+    "definitions": 111,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 160,
+   "lean_files": 18,
+   "lean_lines": 7138,
+   "toolchain": "leanprover/lean4:v4.34.1",
+   "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+   "axiom_count": 0
+  }
+ ],
  "DataDotFoundation/Hook-RH": [
   {
    "checked_at": "2026-12-03T07:33:33Z",
@@ -506,6 +527,27 @@
    "toolchain": "leanprover/lean4:v4.32.2",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "Gabo-Naj/dyck-paths-mixing": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "0ae2784d036faf0461188c83c23f9ce319c96e10",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 3871,
+   "declarations": {
+    "theorems": 1518,
+    "definitions": 313,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 277,
+   "lean_files": 110,
+   "lean_lines": 29861,
+   "toolchain": "leanprover/lean4:v4.32.2",
+   "mathlib": "905b95818eb32af7874a58b427f50c1711a5e96c",
+   "axiom_count": 0
   }
  ],
  "HamedMousaviMath/Lean-Formalization-Polynomial-Configurations-and-Pointwise-Averages-Along-Piatetski--Shapiro-Primes": [
@@ -1033,6 +1075,59 @@
    "axiom_count": 0
   }
  ],
+ "Myyura/math": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "8c30e818ec8059ae048d1417c60ca17804f2076b",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 8049,
+   "lean_lines": 1999692,
+   "toolchain": "leanprover/lean4:v4.34.1",
+   "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+   "axiom_count": null
+  }
+ ],
+ "RoryStolzenberg/sausage-conjecture-lean": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": null,
+   "status": "error",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": null,
+   "lean_lines": null,
+   "toolchain": null,
+   "mathlib": null,
+   "axiom_count": null
+  }
+ ],
+ "SChen720/RainbowOddCycles": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "1974dd44eab8aa171560f6abf7cfd5d4482547a0",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 776,
+   "declarations": {
+    "theorems": 242,
+    "definitions": 86,
+    "types": 7,
+    "axioms": 0
+   },
+   "build_seconds": 42,
+   "lean_files": 20,
+   "lean_lines": 6883,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "cedb8afa01aa10d8483a3740b748a59502bb8c7e",
+   "axiom_count": 0
+  }
+ ],
  "SR123/square-term-bijectivity": [
   {
    "checked_at": "2026-12-08T21:34:15Z",
@@ -1091,6 +1186,48 @@
    "lean_lines": 386816,
    "toolchain": "leanprover/lean4:v4.30.0-rc2",
    "mathlib": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
+   "axiom_count": 0
+  }
+ ],
+ "Theophilus1030/bessel-ray-uniqueness": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "8fd5f05943d73665796577cf594f7d90ed35868a",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 601,
+   "declarations": {
+    "theorems": 301,
+    "definitions": 46,
+    "types": 4,
+    "axioms": 0
+   },
+   "build_seconds": 76,
+   "lean_files": 34,
+   "lean_lines": 4903,
+   "toolchain": "leanprover/lean4:v4.34.0-rc2",
+   "mathlib": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+   "axiom_count": 0
+  }
+ ],
+ "Tian-qing-Zhu/kunneth-twisted-hall-lean4": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "952fb4d364d79848155f364fef9640c419b0bf85",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 293,
+   "declarations": {
+    "theorems": 100,
+    "definitions": 194,
+    "types": 18,
+    "axioms": 0
+   },
+   "build_seconds": 45,
+   "lean_files": 14,
+   "lean_lines": 6976,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
   }
  ],
@@ -2166,6 +2303,27 @@
    "axiom_count": null
   }
  ],
+ "dmpellegrino/PeTe": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "7543b18ebe2ca04ee57716e7d451cbac4e40fbfe",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 389,
+   "declarations": {
+    "theorems": 283,
+    "definitions": 67,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 378,
+   "lean_files": 2,
+   "lean_lines": 9039,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": null,
+   "axiom_count": 0
+  }
+ ],
  "drjanosch42/rational_quivers": [
   {
    "checked_at": "2026-10-30T13:51:27Z",
@@ -2374,6 +2532,27 @@
    "toolchain": "leanprover/lean4:v4.36.0-rc2",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "ewaingwynne/directed-distance-ust": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "49cf5c9dcbece126310025e939167ad77e093ec4",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 11055,
+   "declarations": {
+    "theorems": 4807,
+    "definitions": 880,
+    "types": 50,
+    "axioms": 0
+   },
+   "build_seconds": 618,
+   "lean_files": 570,
+   "lean_lines": 108865,
+   "toolchain": "leanprover/lean4:v4.36.0-rc2",
+   "mathlib": "9d581dfff2e41de989072ea63abf3daf69311520",
+   "axiom_count": 0
   }
  ],
  "eyusd/recaman-growth": [
@@ -2864,6 +3043,27 @@
    "axiom_count": 0
   }
  ],
+ "lacey-gatech/Square-Functions-Lower-Bounds-": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "74b10cb27fd17af7b2cceb5af2a1cbc5dff7ce19",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1418,
+   "declarations": {
+    "theorems": 899,
+    "definitions": 124,
+    "types": 7,
+    "axioms": 0
+   },
+   "build_seconds": 171,
+   "lean_files": 29,
+   "lean_lines": 15642,
+   "toolchain": "leanprover/lean4:v4.34.1",
+   "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+   "axiom_count": 0
+  }
+ ],
  "lacey-gatech/restricted-polynomials-lean": [
   {
    "checked_at": "2026-11-03T14:20:46Z",
@@ -3046,6 +3246,27 @@
    "axiom_count": 0
   }
  ],
+ "luyongchun339-shu/Making-Every-Graph-Clustered": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "e1bd70abbb1e21ca62210d7036a21fe48aadd1ac",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 2084,
+   "declarations": {
+    "theorems": 561,
+    "definitions": 240,
+    "types": 15,
+    "axioms": 0
+   },
+   "build_seconds": 179,
+   "lean_files": 118,
+   "lean_lines": 13280,
+   "toolchain": "leanprover/lean4:v4.32.0",
+   "mathlib": "81a5d257c8e410db227a6665ed08f64fea08e997",
+   "axiom_count": 0
+  }
+ ],
  "magbenji/discrete-modified-gradient-lean": [
   {
    "checked_at": "2026-11-13T08:09:51Z",
@@ -3192,6 +3413,27 @@
    "lean_lines": 170857,
    "toolchain": "leanprover/lean4:v4.34.0-rc2",
    "mathlib": "85e3a25e006c35636f0e53b0e9296caca2685bc0",
+   "axiom_count": 0
+  }
+ ],
+ "michael-mulligan/compression-is-all-you-need": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "0abc0b5a8622b4914187b62bb74d350c5460168f",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 6,
+   "declarations": {
+    "theorems": 1,
+    "definitions": 24,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 3,
+   "lean_files": 7,
+   "lean_lines": 957,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": null,
    "axiom_count": 0
   }
  ],
@@ -4767,6 +5009,27 @@
    "axiom_count": null
   }
  ],
+ "tmtpapers/random--rotar-trotter": [
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "2c2849c5235bcad2dbd7a63d0737e9483aaca622",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 235,
+   "declarations": {
+    "theorems": 77,
+    "definitions": 36,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 53,
+   "lean_files": 11,
+   "lean_lines": 7304,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  }
+ ],
  "tomhutchcroft/near-critical-diffusivity": [
   {
    "checked_at": "2026-11-24T09:51:43Z",
@@ -4863,6 +5126,20 @@
    "toolchain": "leanprover/lean4:v4.34.0",
    "mathlib": null,
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-09T07:34:01Z",
+   "commit": "b99042cf2807c231227751ef3cff767dba8ff084",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 2009,
+   "lean_lines": 189446,
+   "toolchain": "leanprover/lean4:v4.34.0",
+   "mathlib": null,
+   "axiom_count": null
   }
  ],
  "whyihaveyou/ising3d-critical-interval": [
