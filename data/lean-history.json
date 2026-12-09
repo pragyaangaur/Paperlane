@@ -1171,6 +1171,20 @@
    "toolchain": null,
    "mathlib": null,
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-09T23:25:43Z",
+   "commit": null,
+   "status": "error",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": null,
+   "lean_lines": null,
+   "toolchain": null,
+   "mathlib": null,
+   "axiom_count": null
   }
  ],
  "SChen720/RainbowOddCycles": [
@@ -1603,6 +1617,25 @@
     "axioms": 0
    },
    "build_seconds": 3103,
+   "lean_files": 702,
+   "lean_lines": 196170,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-09T23:25:43Z",
+   "commit": "3b6130f424ce3748fd507bf686d123bf47768882",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 29914,
+   "declarations": {
+    "theorems": 5371,
+    "definitions": 1260,
+    "types": 98,
+    "axioms": 0
+   },
+   "build_seconds": 2420,
    "lean_files": 702,
    "lean_lines": 196170,
    "toolchain": "leanprover/lean4:v4.35.0",
@@ -2460,6 +2493,25 @@
    "build_seconds": 885,
    "lean_files": 576,
    "lean_lines": 95226,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-09T23:25:43Z",
+   "commit": "0619b68a3a5208f307c95342c996e4c9c473eb1b",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 13530,
+   "declarations": {
+    "theorems": 854,
+    "definitions": 3492,
+    "types": 169,
+    "axioms": 0
+   },
+   "build_seconds": 1244,
+   "lean_files": 589,
+   "lean_lines": 97834,
    "toolchain": "leanprover/lean4:v4.36.0",
    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0

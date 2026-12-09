@@ -1025,9 +1025,9 @@
   "sorries": 0,
   "seconds": 0,
   "detail": "the build machine stopped before the build finished",
-  "checked_at": "2026-12-09T22:04:58Z",
-  "tries": 2,
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48409427646"
+  "checked_at": "2026-12-09T23:25:43Z",
+  "tries": 3,
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48422745809"
  },
  "SChen720/RainbowOddCycles": {
   "repo": "SChen720/RainbowOddCycles",
@@ -1485,11 +1485,11 @@
  "ai-math-edu-lab/BurnsideOdd": {
   "repo": "ai-math-edu-lab/BurnsideOdd",
   "path": "",
-  "commit": "bbc11672f5efd803257e02ed103f8b1320585f98",
+  "commit": "3b6130f424ce3748fd507bf686d123bf47768882",
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 3217,
+  "seconds": 2506,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -1512,10 +1512,10 @@
   },
   "lean_files": 702,
   "lean_lines": 196170,
-  "build_seconds": 3103,
+  "build_seconds": 2420,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-08T21:34:15Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48135866542"
+  "checked_at": "2026-12-09T23:25:43Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48422745809"
  },
  "akuncu/MaxCoeff": {
   "repo": "akuncu/MaxCoeff",
@@ -2053,11 +2053,11 @@
  "dxogrp/morew": {
   "repo": "dxogrp/morew",
   "path": "",
-  "commit": "c4487f24f92b00d70eaec0fc8b60f154fc895d17",
+  "commit": "0619b68a3a5208f307c95342c996e4c9c473eb1b",
   "toolchain": "leanprover/lean4:v4.36.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 982,
+  "seconds": 1332,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -2066,21 +2066,21 @@
   "lean_errors": 0,
   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
   "source": "default branch",
-  "theorems": 13229,
+  "theorems": 13530,
   "axioms": [],
   "axiom_note": "",
   "declarations": {
-   "theorems": 841,
-   "definitions": 3351,
-   "types": 160,
+   "theorems": 854,
+   "definitions": 3492,
+   "types": 169,
    "axioms": 0
   },
-  "lean_files": 576,
-  "lean_lines": 95226,
-  "build_seconds": 885,
+  "lean_files": 589,
+  "lean_lines": 97834,
+  "build_seconds": 1244,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-08T22:04:31Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48155895064"
+  "checked_at": "2026-12-09T23:25:43Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48422745809"
  },
  "ehariri/optimal-matrix-completion": {
   "repo": "ehariri/optimal-matrix-completion",
