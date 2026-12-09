@@ -747,11 +747,11 @@
  "LeGenAI/intersection-coding-theory-cohomology": {
   "repo": "LeGenAI/intersection-coding-theory-cohomology",
   "path": "",
-  "commit": "0c25412534413b8fad389010b6bf69a0b7621d4f",
+  "commit": "1614f147938d5514cfb58ce666aa6ca2171c04ab",
   "toolchain": "leanprover/lean4:v4.29.0-rc6",
   "status": "builds",
   "sorries": 0,
-  "seconds": 198,
+  "seconds": 197,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -775,19 +775,19 @@
   },
   "lean_files": 98,
   "lean_lines": 12109,
-  "build_seconds": 108,
+  "build_seconds": 101,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-08T19:03:55Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48130209115"
+  "checked_at": "2026-12-09T22:04:58Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48409427646"
  },
  "LeGenAI/llm_guided_EAQECC_search": {
   "repo": "LeGenAI/llm_guided_EAQECC_search",
   "path": "formal/eaqecc",
-  "commit": "a50e612f9e635e04d0c79cb4a2c33c4f2d7df100",
+  "commit": "8647047b6415cbfb306130ca652f14427f3369b8",
   "toolchain": "leanprover/lean4:v4.29.0-rc6",
   "status": "builds",
   "sorries": 0,
-  "seconds": 160,
+  "seconds": 101,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -809,10 +809,10 @@
   },
   "lean_files": 9,
   "lean_lines": 968,
-  "build_seconds": 31,
+  "build_seconds": 21,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-08T19:03:55Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48130209115"
+  "checked_at": "2026-12-09T22:04:58Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48409427646"
  },
  "LeGenAI/nmds-four-designs": {
   "repo": "LeGenAI/nmds-four-designs",
@@ -1025,9 +1025,9 @@
   "sorries": 0,
   "seconds": 0,
   "detail": "the build machine stopped before the build finished",
-  "checked_at": "2026-12-09T07:34:01Z",
-  "tries": 1,
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48237246402"
+  "checked_at": "2026-12-09T22:04:58Z",
+  "tries": 2,
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48409427646"
  },
  "SChen720/RainbowOddCycles": {
   "repo": "SChen720/RainbowOddCycles",
@@ -3330,11 +3330,11 @@
  "nitromannitol/Centrally-Excited-Random-Walk": {
   "repo": "nitromannitol/Centrally-Excited-Random-Walk",
   "path": "",
-  "commit": "6061bbd99f2eb1a2e0be82a55ee0be69c05cb510",
+  "commit": "09caeca699e356d7f9eb1fc84ec351d9b98bed9a",
   "toolchain": "leanprover/lean4:v4.35.0-rc2",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1721,
+  "seconds": 1768,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -3356,19 +3356,19 @@
   },
   "lean_files": 682,
   "lean_lines": 157517,
-  "build_seconds": 1623,
+  "build_seconds": 1666,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-08T19:03:55Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48130209115"
+  "checked_at": "2026-12-09T22:04:58Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48409427646"
  },
  "nitromannitol/FPP-variance": {
   "repo": "nitromannitol/FPP-variance",
   "path": "",
-  "commit": "82e32bca635d248c1464af45f990ddc5e19602ac",
+  "commit": "95ee324efc21343ba0149ef092418dffaf728ace",
   "toolchain": "leanprover/lean4:v4.35.0-rc2",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1129,
+  "seconds": 794,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -3393,19 +3393,19 @@
   },
   "lean_files": 1007,
   "lean_lines": 149476,
-  "build_seconds": 1023,
+  "build_seconds": 710,
   "challenge_sorries": 20,
-  "checked_at": "2026-12-08T19:03:55Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48130209115"
+  "checked_at": "2026-12-09T22:04:58Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48409427646"
  },
  "nitromannitol/critical-long-range-conductance": {
   "repo": "nitromannitol/critical-long-range-conductance",
   "path": "",
-  "commit": "c5c6137b5005aa7af830ed3ab8fe2084e207df79",
+  "commit": "7fc3f99fa81967b52df4e114ef7a74b4e0d4dade",
   "toolchain": "leanprover/lean4:v4.35.0-rc2",
   "status": "builds",
   "sorries": 0,
-  "seconds": 1677,
+  "seconds": 1621,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -3425,19 +3425,19 @@
   },
   "lean_files": 637,
   "lean_lines": 95808,
-  "build_seconds": 1556,
+  "build_seconds": 1501,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-08T19:03:55Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48130209115"
+  "checked_at": "2026-12-09T22:04:58Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48409427646"
  },
  "nitromannitol/stationary-harmonic-lean": {
   "repo": "nitromannitol/stationary-harmonic-lean",
   "path": "",
-  "commit": "55c781d946807b35e7b972c8bc282338e2ad8372",
+  "commit": "c270326da5623d4fd6b21f8691adde3d8334025e",
   "toolchain": "leanprover/lean4:v4.32.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 690,
+  "seconds": 696,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -3457,10 +3457,10 @@
   },
   "lean_files": 170,
   "lean_lines": 76463,
-  "build_seconds": 600,
+  "build_seconds": 599,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-08T19:03:55Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48130209115"
+  "checked_at": "2026-12-09T22:04:58Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48409427646"
  },
  "oasisss6666/pure-semisimplicity-lean": {
   "repo": "oasisss6666/pure-semisimplicity-lean",
