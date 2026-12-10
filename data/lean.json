@@ -381,11 +381,11 @@
  "DaidipyaMathur/ISP-LP": {
   "repo": "DaidipyaMathur/ISP-LP",
   "path": "",
-  "commit": "41e1b5f59ca6f42261d7bac57386c64f4826d052",
+  "commit": "e69ff7878850c2b378f82650f6fc91d2da71a9ff",
   "toolchain": "leanprover/lean4:v4.34.1",
   "status": "builds",
   "sorries": 0,
-  "seconds": 307,
+  "seconds": 284,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -404,11 +404,11 @@
    "axioms": 0
   },
   "lean_files": 18,
-  "lean_lines": 7138,
-  "build_seconds": 160,
-  "challenge_sorries": 4,
-  "checked_at": "2026-12-09T07:34:01Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48237246402"
+  "lean_lines": 7153,
+  "build_seconds": 166,
+  "challenge_sorries": 8,
+  "checked_at": "2026-12-10T07:43:59Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48497116184"
  },
  "DataDotFoundation/Hook-RH": {
   "repo": "DataDotFoundation/Hook-RH",
@@ -3070,11 +3070,11 @@
  "michael-mulligan/compression-is-all-you-need": {
   "repo": "michael-mulligan/compression-is-all-you-need",
   "path": "extract",
-  "commit": "0abc0b5a8622b4914187b62bb74d350c5460168f",
+  "commit": "d0dd72395c3f1e431a2a068138d665417a03ff22",
   "toolchain": "leanprover/lean4:v4.33.1",
   "status": "builds",
   "sorries": 0,
-  "seconds": 15,
+  "seconds": 13,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -3096,8 +3096,8 @@
   "lean_lines": 957,
   "build_seconds": 3,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-09T07:34:01Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48237246402"
+  "checked_at": "2026-12-10T07:43:59Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48497116184"
  },
  "mit-zardini-lab/leanncd": {
   "repo": "mit-zardini-lab/leanncd",
