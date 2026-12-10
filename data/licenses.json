@@ -17,6 +17,18 @@
   "name": null,
   "url": null
  },
+ "Altifina-Dev/overfull-lean": {
+  "checked_at": "2026-12-10T07:36:01Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "AndreasHorlaender/Cont-Reform-with-CQ": {
+  "checked_at": "2026-12-10T07:36:01Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
  "Apsiape/domain-nonembedding": {
   "checked_at": "2026-11-30T21:12:17Z",
   "spdx": "MIT",
@@ -349,6 +361,12 @@
  },
  "alexlegeartis/RudinConjecture": {
   "checked_at": "2026-11-30T21:12:20Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "algebraity/matrix-bdrs": {
+  "checked_at": "2026-12-10T07:36:01Z",
   "spdx": null,
   "name": null,
   "url": null
@@ -695,6 +713,12 @@
   "name": null,
   "url": null
  },
+ "muchenju-math/kravitz-lean": {
+  "checked_at": "2026-12-10T07:36:01Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
  "muchenju-math/positivity-lean": {
   "checked_at": "2026-11-19T15:41:07Z",
   "spdx": null,
@@ -718,6 +742,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/na0b/phigherorder-lean/blob/main/LICENSE"
+ },
+ "nandoripeter-coder/finite-horizon-billiards": {
+  "checked_at": "2026-12-10T07:36:02Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/nandoripeter-coder/finite-horizon-billiards/blob/main/LICENSE"
  },
  "nawafbourabee/breaking-resonance-lean": {
   "checked_at": "2026-11-25T06:17:59Z",
@@ -763,6 +793,12 @@
  },
  "oasisss6666/pure-semisimplicity-lean": {
   "checked_at": "2026-11-19T15:41:34Z",
+  "spdx": null,
+  "name": null,
+  "url": null
+ },
+ "okcd00/primes-between-cubes": {
+  "checked_at": "2026-12-10T07:36:02Z",
   "spdx": null,
   "name": null,
   "url": null
@@ -845,6 +881,12 @@
   "name": null,
   "url": null
  },
+ "sergioconti/rigidity": {
+  "checked_at": "2026-12-10T07:36:02Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/sergioconti/rigidity/blob/main/LICENSE"
+ },
  "skypher/szkraw": {
   "checked_at": "2026-11-19T15:41:54Z",
   "spdx": null,
@@ -892,6 +934,12 @@
   "spdx": "MIT",
   "name": "MIT License",
   "url": "https://github.com/tilenmarc/braid-bruhat-mutation-distance/blob/main/LICENSE"
+ },
+ "tkchan-math/invariant-projections-lean": {
+  "checked_at": "2026-12-10T07:36:02Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/tkchan-math/invariant-projections-lean/blob/main/LICENSE"
  },
  "tmtpapers/random--rotar-trotter": {
   "checked_at": "2026-12-09T07:34:08Z",
