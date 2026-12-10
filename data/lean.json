@@ -3368,9 +3368,9 @@
   "toolchain": "leanprover/lean4:v4.33.0-rc1",
   "status": "timeout",
   "sorries": 0,
-  "seconds": 5499,
-  "detail": "lake build ran for more than 90 minutes",
-  "minutes": 90,
+  "seconds": 18116,
+  "detail": "lake build ran for more than 300 minutes",
+  "minutes": 300,
   "assumptions": [],
   "reports": [
    "verification"
@@ -3385,10 +3385,10 @@
   "declarations": null,
   "lean_files": 5669,
   "lean_lines": 1141368,
-  "build_seconds": 5400,
+  "build_seconds": 18000,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-10T07:35:59Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48483459262"
+  "checked_at": "2026-12-10T12:40:26Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48497050536"
  },
  "nawafbourabee/breaking-resonance-lean": {
   "repo": "nawafbourabee/breaking-resonance-lean",

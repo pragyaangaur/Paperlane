@@ -3981,6 +3981,20 @@
    "toolchain": "leanprover/lean4:v4.33.0-rc1",
    "mathlib": "1f8806b67d6f09e6d2552c031e6d3a3171016116",
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-10T12:40:26Z",
+   "commit": "fcde684154fcb24b5efb69a3e1c14ca7194d42e5",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 18000,
+   "lean_files": 5669,
+   "lean_lines": 1141368,
+   "toolchain": "leanprover/lean4:v4.33.0-rc1",
+   "mathlib": "1f8806b67d6f09e6d2552c031e6d3a3171016116",
+   "axiom_count": null
   }
  ],
  "nawafbourabee/breaking-resonance-lean": [
