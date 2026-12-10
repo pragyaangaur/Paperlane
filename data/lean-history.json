@@ -99,6 +99,48 @@
    "axiom_count": 0
   }
  ],
+ "Altifina-Dev/overfull-lean": [
+  {
+   "checked_at": "2026-12-10T07:35:59Z",
+   "commit": "318aa42fafb03caed4bfacd8c680791283c40fe3",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 12170,
+   "declarations": {
+    "theorems": 4052,
+    "definitions": 1923,
+    "types": 133,
+    "axioms": 0
+   },
+   "build_seconds": 729,
+   "lean_files": 857,
+   "lean_lines": 115229,
+   "toolchain": "leanprover/lean4:v4.34.1",
+   "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+   "axiom_count": 0
+  }
+ ],
+ "AndreasHorlaender/Cont-Reform-with-CQ": [
+  {
+   "checked_at": "2026-12-10T07:35:59Z",
+   "commit": "8cc0ec4bc55acb46dfc186dedf62f33c95c94be7",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 275,
+   "declarations": {
+    "theorems": 166,
+    "definitions": 95,
+    "types": 4,
+    "axioms": 0
+   },
+   "build_seconds": 41,
+   "lean_files": 22,
+   "lean_lines": 3558,
+   "toolchain": "leanprover/lean4:v4.34.0",
+   "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+   "axiom_count": 0
+  }
+ ],
  "Apsiape/domain-nonembedding": [
   {
    "checked_at": "2026-11-30T21:12:15Z",
@@ -986,6 +1028,25 @@
    "toolchain": "leanprover/lean4:v4.29.0-rc6",
    "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
    "axiom_count": 6
+  },
+  {
+   "checked_at": "2026-12-10T07:35:59Z",
+   "commit": "a620e148bf856f217ff55ae1e7631ff9378e321b",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1906,
+   "declarations": {
+    "theorems": 688,
+    "definitions": 126,
+    "types": 1,
+    "axioms": 6
+   },
+   "build_seconds": 191,
+   "lean_files": 46,
+   "lean_lines": 15301,
+   "toolchain": "leanprover/lean4:v4.29.0-rc6",
+   "mathlib": "1ea3462986d06c85c98fb18c10082274043405e4",
+   "axiom_count": 6
   }
  ],
  "LexiaoLai/Nonsmooth-BFGS-Nonstationary": [
@@ -1742,6 +1803,22 @@
    "toolchain": "leanprover/lean4:v4.33.1",
    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
    "axiom_count": 0
+  }
+ ],
+ "algebraity/matrix-bdrs": [
+  {
+   "checked_at": "2026-12-10T07:35:59Z",
+   "commit": "8a161008e4ba67f99becf36f12c89db2772c051b",
+   "status": "fails",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": 973,
+   "lean_lines": 205748,
+   "toolchain": "leanprover/lean4:v4.35.0",
+   "mathlib": null,
+   "axiom_count": null
   }
  ],
  "anastasiosfragkosmath/Pointwise-Ergodic-Theorems-Along-floor-p-c-Palomar-Submission": [
@@ -3729,6 +3806,27 @@
    "axiom_count": 0
   }
  ],
+ "muchenju-math/kravitz-lean": [
+  {
+   "checked_at": "2026-12-10T07:35:59Z",
+   "commit": "9344d4adc49006688905705b503d45142c9826b0",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 201,
+   "declarations": {
+    "theorems": 38,
+    "definitions": 12,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 17,
+   "lean_files": 10,
+   "lean_lines": 1699,
+   "toolchain": "leanprover/lean4:v4.34.0",
+   "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+   "axiom_count": 0
+  }
+ ],
  "muchenju-math/positivity-lean": [
   {
    "checked_at": "2026-10-27T11:41:41Z",
@@ -3829,6 +3927,22 @@
    "toolchain": "leanprover/lean4:v4.33.0",
    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
    "axiom_count": 0
+  }
+ ],
+ "nandoripeter-coder/finite-horizon-billiards": [
+  {
+   "checked_at": "2026-12-10T07:35:59Z",
+   "commit": "fcde684154fcb24b5efb69a3e1c14ca7194d42e5",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 5669,
+   "lean_lines": 1141368,
+   "toolchain": "leanprover/lean4:v4.33.0-rc1",
+   "mathlib": "1f8806b67d6f09e6d2552c031e6d3a3171016116",
+   "axiom_count": null
   }
  ],
  "nawafbourabee/breaking-resonance-lean": [
@@ -4463,6 +4577,27 @@
    "axiom_count": null
   }
  ],
+ "okcd00/primes-between-cubes": [
+  {
+   "checked_at": "2026-12-10T07:35:59Z",
+   "commit": "973a756b73d2f8ef42b6bb815d110f1be346d8be",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 6,
+   "declarations": {
+    "theorems": 1,
+    "definitions": 2,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 4,
+   "lean_files": 1,
+   "lean_lines": 147,
+   "toolchain": "leanprover/lean4:v4.35.0-rc3",
+   "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+   "axiom_count": 0
+  }
+ ],
  "pedrotradacete/DSTBL3": [
   {
    "checked_at": "2026-10-27T10:51:24Z",
@@ -5008,6 +5143,27 @@
    "axiom_count": null
   }
  ],
+ "sergioconti/rigidity": [
+  {
+   "checked_at": "2026-12-10T07:35:59Z",
+   "commit": "948111210667ef2910222880488b99cb174ea266",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 2154,
+   "declarations": {
+    "theorems": 1224,
+    "definitions": 230,
+    "types": 6,
+    "axioms": 0
+   },
+   "build_seconds": 266,
+   "lean_files": 127,
+   "lean_lines": 45454,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  }
+ ],
  "skypher/szkraw": [
   {
    "checked_at": "2026-11-03T14:20:46Z",
@@ -5201,6 +5357,27 @@
    "toolchain": "leanprover/lean4:v4.34.1",
    "mathlib": null,
    "axiom_count": null
+  }
+ ],
+ "tkchan-math/invariant-projections-lean": [
+  {
+   "checked_at": "2026-12-10T07:35:59Z",
+   "commit": "2a25be875892f6ee4d0b4e5201d52d31d90256ea",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1512,
+   "declarations": {
+    "theorems": 395,
+    "definitions": 142,
+    "types": 6,
+    "axioms": 0
+   },
+   "build_seconds": 609,
+   "lean_files": 108,
+   "lean_lines": 10516,
+   "toolchain": "leanprover/lean4:v4.34.1",
+   "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+   "axiom_count": 0
   }
  ],
  "tmtpapers/random--rotar-trotter": [
