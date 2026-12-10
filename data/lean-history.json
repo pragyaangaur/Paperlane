@@ -2127,6 +2127,25 @@
    "toolchain": "leanprover/lean4:v4.19.0",
    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
    "axiom_count": 1
+  },
+  {
+   "checked_at": "2026-12-10T23:34:29Z",
+   "commit": "8452633fbac949cf56141a1b5b17b0a2897cdf5b",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 1639,
+   "declarations": {
+    "theorems": 375,
+    "definitions": 173,
+    "types": 25,
+    "axioms": 0
+   },
+   "build_seconds": 82,
+   "lean_files": 85,
+   "lean_lines": 16085,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": 1
   }
  ],
  "chenle02/stratonovich-ham-second-moment-lean": [
@@ -4533,6 +4552,25 @@
    "toolchain": "leanprover/lean4:v4.35.0-rc2",
    "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-10T23:34:29Z",
+   "commit": "b8f7c967d01cbeb2746dee5efa13fc89ea264a95",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 6010,
+   "declarations": {
+    "theorems": 3238,
+    "definitions": 459,
+    "types": 8,
+    "axioms": 0
+   },
+   "build_seconds": 794,
+   "lean_files": 637,
+   "lean_lines": 98353,
+   "toolchain": "leanprover/lean4:v4.35.0-rc2",
+   "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+   "axiom_count": 0
   }
  ],
  "nitromannitol/stationary-harmonic-lean": [
@@ -4840,6 +4878,20 @@
    "lean_files": null,
    "lean_lines": null,
    "toolchain": "leanprover/lean4:v4.34.0",
+   "mathlib": null,
+   "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-10T23:34:29Z",
+   "commit": "436afa790fc0fef7cf85305444356717f49bf671",
+   "status": "error",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": null,
+   "lean_lines": null,
+   "toolchain": null,
    "mathlib": null,
    "axiom_count": null
   }
