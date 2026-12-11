@@ -665,6 +665,20 @@
    "toolchain": "leanprover/lean4:v4.19.0",
    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-11T14:14:04Z",
+   "commit": "f380ec1d8b00074b8de0bd8fc92b8289fe05556d",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 18000,
+   "lean_files": 4598,
+   "lean_lines": 629665,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": null
   }
  ],
  "HamedMousaviMath/Lean-Formalization-Polynomial-Configurations-and-Pointwise-Averages-Along-Piatetski--Shapiro-Primes": [
@@ -2871,6 +2885,20 @@
    "toolchain": "leanprover/lean4:v4.33.1",
    "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-11T14:14:04Z",
+   "commit": "720a050918451cb8af34bba19b358ba8ee392a0d",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 18000,
+   "lean_files": 1395,
+   "lean_lines": 143895,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+   "axiom_count": null
   }
  ],
  "ewaingwynne/complex-sle": [
@@ -3395,6 +3423,25 @@
    "toolchain": "leanprover/lean4:v4.24.0",
    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-11T14:14:04Z",
+   "commit": "5f8e24d7d4fb8be78f568010981f7af3530f838c",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 13543,
+   "declarations": {
+    "theorems": 7998,
+    "definitions": 3741,
+    "types": 92,
+    "axioms": 0
+   },
+   "build_seconds": 14249,
+   "lean_files": 728,
+   "lean_lines": 190418,
+   "toolchain": "leanprover/lean4:v4.24.0",
+   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+   "axiom_count": 1
   }
  ],
  "lacey-gatech/CantorSzemeredi": [

@@ -608,9 +608,9 @@
   "toolchain": "leanprover/lean4:v4.19.0",
   "status": "timeout",
   "sorries": 0,
-  "seconds": 5466,
-  "detail": "lake build ran for more than 90 minutes",
-  "minutes": 90,
+  "seconds": 18081,
+  "detail": "lake build ran for more than 300 minutes",
+  "minutes": 300,
   "assumptions": [],
   "reports": [],
   "reason": null,
@@ -623,10 +623,10 @@
   "declarations": null,
   "lean_files": 4598,
   "lean_lines": 629665,
-  "build_seconds": 5400,
+  "build_seconds": 18000,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-11T09:09:02Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48729773985"
+  "checked_at": "2026-12-11T14:14:04Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48751380358"
  },
  "HamedMousaviMath/Lean-Formalization-Polynomial-Configurations-and-Pointwise-Averages-Along-Piatetski--Shapiro-Primes": {
   "repo": "HamedMousaviMath/Lean-Formalization-Polynomial-Configurations-and-Pointwise-Averages-Along-Piatetski--Shapiro-Primes",
@@ -2294,9 +2294,9 @@
   "toolchain": "leanprover/lean4:v4.33.1",
   "status": "timeout",
   "sorries": 0,
-  "seconds": 5489,
-  "detail": "lake build ran for more than 90 minutes",
-  "minutes": 90,
+  "seconds": 18096,
+  "detail": "lake build ran for more than 300 minutes",
+  "minutes": 300,
   "assumptions": [],
   "reports": [
    "VERIFICATION.md",
@@ -2312,10 +2312,10 @@
   "declarations": null,
   "lean_files": 1395,
   "lean_lines": 143895,
-  "build_seconds": 5400,
+  "build_seconds": 18000,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-11T09:09:02Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48729773985"
+  "checked_at": "2026-12-11T14:14:04Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48751380358"
  },
  "ewaingwynne/complex-sle": {
   "repo": "ewaingwynne/complex-sle",
@@ -2767,11 +2767,11 @@
   "path": "",
   "commit": "5f8e24d7d4fb8be78f568010981f7af3530f838c",
   "toolchain": "leanprover/lean4:v4.24.0",
-  "status": "timeout",
+  "status": "builds",
   "sorries": 0,
-  "seconds": 5491,
-  "detail": "lake build ran for more than 90 minutes",
-  "minutes": 90,
+  "seconds": 14365,
+  "detail": "",
+  "minutes": 300,
   "assumptions": [],
   "reports": [
    "tools/audit"
@@ -2780,16 +2780,23 @@
   "lean_errors": 0,
   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
   "source": "default branch",
-  "theorems": null,
-  "axioms": null,
+  "theorems": 13543,
+  "axioms": [
+   "Lean.ofReduceBool"
+  ],
   "axiom_note": "",
-  "declarations": null,
+  "declarations": {
+   "theorems": 7998,
+   "definitions": 3741,
+   "types": 92,
+   "axioms": 0
+  },
   "lean_files": 728,
   "lean_lines": 190418,
-  "build_seconds": 5400,
+  "build_seconds": 14249,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-11T09:09:02Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48729773985"
+  "checked_at": "2026-12-11T14:14:04Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48751380358"
  },
  "lacey-gatech/CantorSzemeredi": {
   "repo": "lacey-gatech/CantorSzemeredi",
