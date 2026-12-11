@@ -47,6 +47,12 @@
   "name": "MIT License",
   "url": "https://github.com/Apsiape/perfect-play-arithmetical-hierarchy/blob/main/LICENSE-MIT.txt"
  },
+ "Arendelle-ftl/twilight-moving-window-lean4": {
+  "checked_at": "2026-12-11T09:09:04Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/Arendelle-ftl/twilight-moving-window-lean4/blob/main/LICENSE"
+ },
  "Arno-Fehm/Fpt": {
   "checked_at": "2026-12-08T21:34:18Z",
   "spdx": null,
@@ -124,6 +130,12 @@
   "spdx": null,
   "name": null,
   "url": null
+ },
+ "Gruznov/zimin-f42": {
+  "checked_at": "2026-12-11T09:09:05Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/Gruznov/zimin-f42/blob/main/LICENSE"
  },
  "HamedMousaviMath/Lean-Formalization-Polynomial-Configurations-and-Pointwise-Averages-Along-Piatetski--Shapiro-Primes": {
   "checked_at": "2026-11-19T15:39:37Z",
@@ -491,6 +503,12 @@
   "name": "MIT License",
   "url": "https://github.com/erenup/bds-ternary-pythagoras-numbers/blob/main/LICENSE"
  },
+ "erenup/ogg-ces-rational-torsion": {
+  "checked_at": "2026-12-11T09:09:05Z",
+  "spdx": "MIT",
+  "name": "MIT License",
+  "url": "https://github.com/erenup/ogg-ces-rational-torsion/blob/main/LICENSE"
+ },
  "ewaingwynne/complex-sle": {
   "checked_at": "2026-11-19T15:40:29Z",
   "spdx": null,
@@ -514,6 +532,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/eyusd/recaman-growth/blob/main/LICENSE"
+ },
+ "google-deepmind/formal-papers-2026": {
+  "checked_at": "2026-12-11T09:09:05Z",
+  "spdx": "Apache-2.0",
+  "name": "Apache License 2.0",
+  "url": "https://github.com/google-deepmind/formal-papers-2026/blob/main/LICENSE"
  },
  "hanyi162013-Yihan/Poisson_Statistic_1dAndersonBernoulli": {
   "checked_at": "2026-11-19T15:40:36Z",
@@ -592,6 +616,12 @@
   "spdx": "Apache-2.0",
   "name": "Apache License 2.0",
   "url": "https://github.com/johnamcleod/reflective-lattices-real-quadratic/blob/main/LICENSE"
+ },
+ "johnngy44/nahm-degree-reduction-lean": {
+  "checked_at": "2026-12-11T09:09:06Z",
+  "spdx": null,
+  "name": null,
+  "url": null
  },
  "lacey-gatech/CantorSzemeredi": {
   "checked_at": "2026-11-19T15:40:49Z",
@@ -862,6 +892,12 @@
   "spdx": "MIT",
   "name": "MIT License",
   "url": "https://github.com/rtyu-1/coded-sorting-lean/blob/main/LICENSE"
+ },
+ "s17765152890-gif/conway-guy-rigidity": {
+  "checked_at": "2026-12-11T09:09:06Z",
+  "spdx": "other",
+  "name": "a licence GitHub could not identify",
+  "url": "https://github.com/s17765152890-gif/conway-guy-rigidity/blob/main/LICENSE"
  },
  "samyama-ai/gw-speed-certificate": {
   "checked_at": "2026-11-19T15:41:50Z",
