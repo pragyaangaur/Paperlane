@@ -698,11 +698,11 @@ def archive_html(days, numbers, built, base):
             f'<span class="mono c">{st["papers"]} papers{f" · {st['lean']} with Lean" if st["lean"] else ""}</span></a></li>'
         )
     body = f"""<div class="wrap">
-  <header class="issue-head"><p class="kicker mono">archive</p><h1>Three months of <em>issues</em></h1>
-  <p class="lede small">Each issue stays online for three months. To open any paper, including an older one, paste its arXiv link or id into the box at the top.</p></header>
+  <header class="issue-head"><p class="kicker mono">archive</p><h1>Three weeks of <em>issues</em></h1>
+  <p class="lede small">Only the last three weeks of issues stay online, so older issues and their paper pages are removed. To open any paper, including an older one, paste its arXiv link or id into the box at the top.</p></header>
   <ol class="toc archive-toc">{''.join(rows)}</ol>
 </div>"""
-    return page("Archive · Paperlane", body, "", built, "The last three months of Paperlane, one issue per weekday.", base, "archive", "archive", "archive.html")
+    return page("Archive · Paperlane", body, "", built, "The last three weeks of Paperlane, one issue per weekday.", base, "archive", "archive", "archive.html")
 
 
 def mine_html(base, built):
@@ -817,7 +817,7 @@ def about_html(days, base, built):
   <p>With no search, papers sit under their main field, largest field first, and the fields you picked move to the top. You can also list them newest first or shortest first. Paperlane never ranks a paper by who wrote it.</p>
 
   <h2>What Paperlane does for <em>your AI</em></h2>
-  <p>One night of mathematics is about 57,000 words of abstracts, the length of a short novel. Paperlane reads it once and hands your assistant an index of about 7,500 words, so the answer is fast and cheap. Some answers also need real work, such as checking every linked repository for a Lean project, and Paperlane does that once for everyone. Each issue stays in the archive for three months, so you can look back and see when a paper was revised.</p>
+  <p>One night of mathematics is about 57,000 words of abstracts, the length of a short novel. Paperlane reads it once and hands your assistant an index of about 7,500 words, so the answer is fast and cheap. Some answers also need real work, such as checking every linked repository for a Lean project, and Paperlane does that once for everyone. Only the last three weeks of issues stay online, so you can look back a little and see when a paper was revised. Older issues and their paper pages are removed, and the box on the lookup page still opens any arXiv paper.</p>
 
   <h2 id="tags">What the tags mean</h2>
   <dl class="glossary">
