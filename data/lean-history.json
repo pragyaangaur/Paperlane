@@ -279,6 +279,27 @@
    "axiom_count": null
   }
  ],
+ "Arendelle-ftl/twilight-moving-window-lean4": [
+  {
+   "checked_at": "2026-12-11T09:09:02Z",
+   "commit": "cb969c1abb0673578c8ce93bce79f38ae1bfc7a8",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 4799,
+   "declarations": {
+    "theorems": 1742,
+    "definitions": 584,
+    "types": 30,
+    "axioms": 0
+   },
+   "build_seconds": 526,
+   "lean_files": 404,
+   "lean_lines": 49578,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
+  }
+ ],
  "Arno-Fehm/Fpt": [
   {
    "checked_at": "2026-12-08T21:34:15Z",
@@ -611,6 +632,22 @@
    "axiom_count": 0
   }
  ],
+ "Gruznov/zimin-f42": [
+  {
+   "checked_at": "2026-12-11T09:09:02Z",
+   "commit": "f380ec1d8b00074b8de0bd8fc92b8289fe05556d",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 4598,
+   "lean_lines": 629665,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": null
+  }
+ ],
  "HamedMousaviMath/Lean-Formalization-Polynomial-Configurations-and-Pointwise-Averages-Along-Piatetski--Shapiro-Primes": [
   {
    "checked_at": "2026-11-10T15:47:17Z",
@@ -820,6 +857,20 @@
    "lean_lines": 102021,
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-11T09:09:02Z",
+   "commit": null,
+   "status": "error",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": null,
+   "lean_lines": null,
+   "toolchain": null,
+   "mathlib": null,
    "axiom_count": null
   }
  ],
@@ -2754,6 +2805,22 @@
    "axiom_count": null
   }
  ],
+ "erenup/ogg-ces-rational-torsion": [
+  {
+   "checked_at": "2026-12-11T09:09:02Z",
+   "commit": "720a050918451cb8af34bba19b358ba8ee392a0d",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 1395,
+   "lean_lines": 143895,
+   "toolchain": "leanprover/lean4:v4.33.1",
+   "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d",
+   "axiom_count": null
+  }
+ ],
  "ewaingwynne/complex-sle": [
   {
    "checked_at": "2026-11-05T07:06:21Z",
@@ -2844,6 +2911,27 @@
    "lean_lines": 1264,
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+   "axiom_count": 0
+  }
+ ],
+ "google-deepmind/formal-papers-2026": [
+  {
+   "checked_at": "2026-12-11T09:09:02Z",
+   "commit": "c246d1e245a0861a8d634a5f65ae431adfae14a0",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 150,
+   "declarations": {
+    "theorems": 76,
+    "definitions": 3,
+    "types": 0,
+    "axioms": 0
+   },
+   "build_seconds": 49,
+   "lean_files": 3,
+   "lean_lines": 3654,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
   }
  ],
@@ -3239,6 +3327,22 @@
    "toolchain": "leanprover/lean4:v4.35.0",
    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
    "axiom_count": 0
+  }
+ ],
+ "johnngy44/nahm-degree-reduction-lean": [
+  {
+   "checked_at": "2026-12-11T09:09:02Z",
+   "commit": "5f8e24d7d4fb8be78f568010981f7af3530f838c",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 728,
+   "lean_lines": 190418,
+   "toolchain": "leanprover/lean4:v4.24.0",
+   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+   "axiom_count": null
   }
  ],
  "lacey-gatech/CantorSzemeredi": [
@@ -5061,6 +5165,27 @@
    "build_seconds": 2835,
    "lean_files": 432,
    "lean_lines": 198463,
+   "toolchain": "leanprover/lean4:v4.19.0",
+   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+   "axiom_count": 0
+  }
+ ],
+ "s17765152890-gif/conway-guy-rigidity": [
+  {
+   "checked_at": "2026-12-11T09:09:02Z",
+   "commit": "eb0c1f76dffaf2b79ca42d50ee62325c4e0017fe",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 417,
+   "declarations": {
+    "theorems": 72,
+    "definitions": 30,
+    "types": 1,
+    "axioms": 0
+   },
+   "build_seconds": 43,
+   "lean_files": 6,
+   "lean_lines": 1329,
    "toolchain": "leanprover/lean4:v4.19.0",
    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
    "axiom_count": 0
