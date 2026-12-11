@@ -1255,7 +1255,7 @@ def json_day(day, base):
 
 # Each issue stays online for this many days, which keeps the site under the 1 GB Pages limit.
 # Older papers fall through to 404.html, which sends /p/<id> to the arXiv lookup. The JSON stays in data/days.
-KEEP_DAYS = 92
+KEEP_DAYS = 21
 
 
 def build(days, out, base, built_dt=None, goatcounter=None, kit_form=None, lean=None, licences=None, history=None):
