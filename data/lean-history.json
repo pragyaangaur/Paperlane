@@ -2630,6 +2630,25 @@
    "toolchain": "leanprover/lean4:v4.36.0",
    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
    "axiom_count": 0
+  },
+  {
+   "checked_at": "2026-12-11T00:48:18Z",
+   "commit": "c88f317fff934c6189351a58c1e058ac611a7008",
+   "status": "builds",
+   "sorries": 0,
+   "theorems": 14052,
+   "declarations": {
+    "theorems": 896,
+    "definitions": 3772,
+    "types": 183,
+    "axioms": 0
+   },
+   "build_seconds": 737,
+   "lean_files": 605,
+   "lean_lines": 101368,
+   "toolchain": "leanprover/lean4:v4.36.0",
+   "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+   "axiom_count": 0
   }
  ],
  "ehariri/optimal-matrix-completion": [
