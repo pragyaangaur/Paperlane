@@ -823,9 +823,9 @@
   "toolchain": "leanprover/lean4:v4.35.0",
   "status": "timeout",
   "sorries": 0,
-  "seconds": 5508,
-  "detail": "lake build ran for more than 90 minutes",
-  "minutes": 90,
+  "seconds": 18107,
+  "detail": "lake build ran for more than 300 minutes",
+  "minutes": 300,
   "assumptions": [],
   "reports": [
    "verification",
@@ -841,10 +841,10 @@
   "declarations": null,
   "lean_files": 357,
   "lean_lines": 102021,
-  "build_seconds": 5400,
+  "build_seconds": 18000,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-11T10:44:45Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48739368262"
+  "checked_at": "2026-12-11T19:19:06Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48766870631"
  },
  "KoksalBerkay/bounded-integrated-discrepancy": {
   "repo": "KoksalBerkay/bounded-integrated-discrepancy",
