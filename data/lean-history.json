@@ -1633,6 +1633,20 @@
    "toolchain": "leanprover/lean4:v4.24.0",
    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
    "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-12T01:22:40Z",
+   "commit": "19a6f99b72aba77183325faea0dc28b352db9f13",
+   "status": "timeout",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": 5400,
+   "lean_files": 3341,
+   "lean_lines": 561705,
+   "toolchain": "leanprover/lean4:v4.24.0",
+   "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+   "axiom_count": null
   }
  ],
  "YinkaiYu/pi-base-b-irrationality-exponent": [
@@ -5158,6 +5172,20 @@
   {
    "checked_at": "2026-12-10T23:34:29Z",
    "commit": "436afa790fc0fef7cf85305444356717f49bf671",
+   "status": "error",
+   "sorries": 0,
+   "theorems": null,
+   "declarations": null,
+   "build_seconds": null,
+   "lean_files": null,
+   "lean_lines": null,
+   "toolchain": null,
+   "mathlib": null,
+   "axiom_count": null
+  },
+  {
+   "checked_at": "2026-12-12T01:22:40Z",
+   "commit": "48497dd8324bf5638a7e851df8d90c5e8788ae09",
    "status": "error",
    "sorries": 0,
    "theorems": null,

@@ -1418,13 +1418,13 @@
  "YCL95/six-vertex-airy-lean": {
   "repo": "YCL95/six-vertex-airy-lean",
   "path": "",
-  "commit": "9e6b8dd11ea50337a49209352a9624c0ba61f7a5",
+  "commit": "19a6f99b72aba77183325faea0dc28b352db9f13",
   "toolchain": "leanprover/lean4:v4.24.0",
-  "status": "builds",
+  "status": "timeout",
   "sorries": 0,
-  "seconds": 7873,
-  "detail": "",
-  "minutes": 300,
+  "seconds": 5491,
+  "detail": "lake build ran for more than 90 minutes",
+  "minutes": 90,
   "assumptions": [],
   "reports": [
    "verification"
@@ -1435,14 +1435,14 @@
   "source": "default branch",
   "theorems": null,
   "axioms": null,
-  "axiom_note": "the axiom check could not run",
+  "axiom_note": "",
   "declarations": null,
   "lean_files": 3341,
-  "lean_lines": 561704,
-  "build_seconds": 7790,
+  "lean_lines": 561705,
+  "build_seconds": 5400,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-09T02:39:34Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48166740780"
+  "checked_at": "2026-12-12T01:22:40Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48900855319"
  },
  "YinkaiYu/pi-base-b-irrationality-exponent": {
   "repo": "YinkaiYu/pi-base-b-irrationality-exponent",
@@ -3930,11 +3930,11 @@
  "pxwu24/additivity-of-classical-communication": {
   "repo": "pxwu24/additivity-of-classical-communication",
   "path": "Lean",
-  "commit": "436afa790fc0fef7cf85305444356717f49bf671",
+  "commit": "48497dd8324bf5638a7e851df8d90c5e8788ae09",
   "toolchain": null,
   "status": "error",
   "sorries": 0,
-  "seconds": 0,
+  "seconds": 1,
   "detail": "no lean-toolchain in Lean",
   "minutes": 90,
   "assumptions": [],
@@ -3954,9 +3954,9 @@
   "lean_lines": null,
   "build_seconds": null,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-10T23:34:29Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48670679802",
-  "tries": 1
+  "checked_at": "2026-12-12T01:22:40Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48900855319",
+  "tries": 2
  },
  "pxwu24/superadditivity-of-classical-communication": {
   "repo": "pxwu24/superadditivity-of-classical-communication",
