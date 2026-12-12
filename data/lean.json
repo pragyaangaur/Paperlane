@@ -2409,11 +2409,11 @@
  "google-deepmind/formal-papers-2026": {
   "repo": "google-deepmind/formal-papers-2026",
   "path": "arxiv/2601.00032",
-  "commit": "c246d1e245a0861a8d634a5f65ae431adfae14a0",
+  "commit": "704d409a167f1834d9c4b31e8c03bba27373ed83",
   "toolchain": "leanprover/lean4:v4.36.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 730,
+  "seconds": 685,
   "detail": "",
   "minutes": 90,
   "assumptions": [
@@ -2439,10 +2439,10 @@
   },
   "lean_files": 3,
   "lean_lines": 3654,
-  "build_seconds": 49,
+  "build_seconds": 40,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-11T09:09:02Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48729773985"
+  "checked_at": "2026-12-12T09:45:48Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48957948138"
  },
  "hanyi162013-Yihan/Poisson_Statistic_1dAndersonBernoulli": {
   "repo": "hanyi162013-Yihan/Poisson_Statistic_1dAndersonBernoulli",
@@ -2615,14 +2615,15 @@
  "janhubicka/lean-BANANA": {
   "repo": "janhubicka/lean-BANANA",
   "path": "",
-  "commit": "0cdbf99cbc208e9f8a50ed46af255540993f91e4",
+  "commit": "82869088322989f12f8c9c3c9f24a62ae75928b6",
   "toolchain": "leanprover/lean4:v4.35.0-rc3",
   "status": "builds",
   "sorries": 0,
-  "seconds": 521,
+  "seconds": 766,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
+  "reports": [],
   "reason": null,
   "lean_errors": 0,
   "mathlib": "5bd58ac291422a21f412ae354c91e7d172255a2c",
@@ -2638,10 +2639,10 @@
   },
   "lean_files": 903,
   "lean_lines": 72404,
-  "build_seconds": 439,
+  "build_seconds": 672,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-01T12:22:49Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/46634688607"
+  "checked_at": "2026-12-12T09:45:48Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48957948138"
  },
  "jfairfaxball-348/Inverse-Greedy": {
   "repo": "jfairfaxball-348/Inverse-Greedy",
@@ -4078,11 +4079,11 @@
  "s17765152890-gif/conway-guy-rigidity": {
   "repo": "s17765152890-gif/conway-guy-rigidity",
   "path": "",
-  "commit": "eb0c1f76dffaf2b79ca42d50ee62325c4e0017fe",
+  "commit": "f94feb57aa9fdc6fe9a113f0dffbc4fb153dd6fa",
   "toolchain": "leanprover/lean4:v4.19.0",
   "status": "builds",
   "sorries": 0,
-  "seconds": 130,
+  "seconds": 144,
   "detail": "",
   "minutes": 90,
   "assumptions": [],
@@ -4091,21 +4092,21 @@
   "lean_errors": 0,
   "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
   "source": "default branch",
-  "theorems": 417,
+  "theorems": 899,
   "axioms": [],
   "axiom_note": "",
   "declarations": {
-   "theorems": 72,
-   "definitions": 30,
+   "theorems": 157,
+   "definitions": 59,
    "types": 1,
    "axioms": 0
   },
-  "lean_files": 6,
-  "lean_lines": 1329,
-  "build_seconds": 43,
+  "lean_files": 354,
+  "lean_lines": 21072,
+  "build_seconds": 51,
   "challenge_sorries": 0,
-  "checked_at": "2026-12-11T09:09:02Z",
-  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48729773985"
+  "checked_at": "2026-12-12T09:45:48Z",
+  "run": "https://github.com/pragyaangaur/Paperlane/actions/runs/48957948138"
  },
  "samyama-ai/gw-speed-certificate": {
   "repo": "samyama-ai/gw-speed-certificate",
